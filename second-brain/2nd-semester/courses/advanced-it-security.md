@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "2027-04-05"
 credits: "TBD"
 language: "English"
-source_count: 11
+source_count: 13
 status: active
-last_updated: 2026-11-12
+last_updated: 2026-11-14
 prerequisites: []
 ---
 
@@ -42,6 +42,7 @@ Overview pages:
 - [[advanced-it-security-exercise-2]] — Sheet 2: cryptography, the adversary, hash functions
 - [[advanced-it-security-lecture-3]] — Lecture 3: security games, symmetric ciphers, one-time pad
 - [[advanced-it-security-exercise-3]] — Sheet 3: hash functions and symmetric cryptography
+- [[advanced-it-security-exercise-4]] — Sheet 4: attack models and classical ciphers
 
 | # | Topic | Source | Status |
 |---|-------|--------|--------|
@@ -54,7 +55,8 @@ Overview pages:
 | E1 | Terminology, attacker classification, the faulty sensor, policy/mechanism/assurance | `AdvITSEC_Übung_1.pdf` + `Exercise_1_with_solutions.pdf` (official answers) | ingested → [[advanced-it-security-exercise-1]] |
 | E2 | Cryptography and the adversary; hash functions (pre-image / 2nd pre-image / collision, MDC vs MAC, 32-bit digest arithmetic) — discussion 05.11.2026 | `Advanced_IT_Sec_Exercise_2.pdf` | ingested → [[advanced-it-security-exercise-2]] | + official solutions (three extra tasks)
 
-| E3 | Hash functions, birthday work, symmetric encryption and relay confidentiality — discussion 12.11.2026 | `Advanced_IT_Sec_Exercise_3.pdf` | task overview → [[advanced-it-security-exercise-3]] |
+| E3 | Hash functions, birthday work, symmetric encryption and relay confidentiality — discussion 12.11.2026 | `Advanced_IT_Sec_Exercise_3.pdf` + `Exercise_3_with_solutions.pdf` | answered + officially cross-checked → [[advanced-it-security-exercise-3]]; solution PDF adds questions absent from the task sheet |
+| E4 | Attack models, substitution, Caesar, Vigenère and transposition — discussion 19.11.2026 | `Advanced_IT_Sec_Exercise_4.pdf` | ingested and solved → [[advanced-it-security-exercise-4]]; no official solution PDF in `raw/` |
 
 ## The Course Agenda
 

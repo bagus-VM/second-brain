@@ -2,9 +2,9 @@
 title: "Cryptographic Security Games"
 tags: [concept, cryptography, semester-2, advanced-it-security]
 course: "Advanced IT Security"
-source_count: 1
+source_count: 2
 status: current
-last_updated: 2026-11-12
+last_updated: 2026-11-14
 prerequisites: ["[[symmetric-encryption]]"]
 ---
 
@@ -27,6 +27,8 @@ A game-based definition specifies (1) adversary input, (2) an oracle modeling pe
 
 ## Worked Example
 For the lecture's conventional-encryption indistinguishability game, an attacker submits a message x. In one case the oracle returns its encryption under a fixed random key; in the other it returns an encryption of an unrelated random message. The attacker wins by telling the cases apart. Security requires that an efficient attacker cannot distinguish them substantially better than guessing. This is the lecture's intuition, not a full modern IND-CPA definition.
+
+**Exercise 4 applies the labels to concrete access patterns.** Seeing only intercepted ciphertexts is ciphertext-only; knowing an announcement and its ciphertext is known-plaintext; submitting messages to an encryption service is chosen-plaintext; choosing each next message after seeing prior results is adaptive chosen-plaintext; submitting ciphertexts to a decryption service is chosen-ciphertext. The full scenario answers are in [[advanced-it-security-exercise-4]].
 
 ## Common Pitfalls
 - Saying “the algorithm is secure” without naming the attack model or winning condition.

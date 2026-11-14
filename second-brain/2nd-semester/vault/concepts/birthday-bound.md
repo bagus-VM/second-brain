@@ -2,9 +2,9 @@
 title: "The Birthday Bound for Hash Collisions"
 tags: [concept, advanced-it-security, semester-2, cryptography]
 course: "Advanced IT Security"
-source_count: 2
+source_count: 4
 status: current
-last_updated: 2026-11-07
+last_updated: 2026-11-14
 prerequisites: ["[[cryptographic-hash-functions]]", "basic probability"]
 ---
 
@@ -91,6 +91,8 @@ identical-prefix collisions (Wang, Feng, Lai, Yu 2004) gave "two 128-byte messag
 collisions (Stephens et al. 2006) allowed "two arbitrary (same-length) files; append 716 'random'
 bytes to make them collide"; and the theoretical pre-image attack of 2009 was O(2^123.4) — far above
 the birthday bound, which is why MD5 died from collisions, not from pre-images.
+
+**Exercise 3 confirms the same contrast for larger digests:** 64 bits gives about `2^64` pre-image work and `2^32` collision work; 128 bits gives about `2^128` and `2^64`. The exercise and its official solution state these as approximate generic attack complexities, not exact probabilities.
 
 ## Common Pitfalls
 

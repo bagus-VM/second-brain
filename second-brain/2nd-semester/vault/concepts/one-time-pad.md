@@ -2,9 +2,9 @@
 title: "One-Time Pad"
 tags: [concept, cryptography, semester-2, advanced-it-security]
 course: "Advanced IT Security"
-source_count: 1
+source_count: 2
 status: current
-last_updated: 2026-11-12
+last_updated: 2026-11-14
 prerequisites: ["[[symmetric-encryption]]"]
 ---
 
@@ -26,6 +26,8 @@ For bit strings x and K of equal length n, encryption is c = x XOR K and decrypt
 
 ## Worked Example
 Let x = 0110010 and K = 1011001. Bitwise XOR gives c = 1101011. Decryption repeats the same operation: 1101011 XOR 1011001 = 0110010. Each key bit flips or preserves its corresponding message bit.
+
+The official exercise-3 solution includes an 8-bit XOR example and states the reuse failure explicitly: `c₁ ⊕ c₂ = m₁ ⊕ m₂`. Reusing the same key therefore leaks a relation between the two plaintexts, even when neither plaintext is immediately recovered. This is supplementary material in the solution PDF, not a question in the original exercise sheet.
 
 ## Common Pitfalls
 - “One-time” is literal: using the same pad twice breaks the stated secrecy guarantee.

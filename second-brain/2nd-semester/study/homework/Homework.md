@@ -2,12 +2,12 @@
 title: "Homework — WS 2026/27"
 tags: [meta, homework, semester-2]
 status: current
-last_updated: 2026-11-12
+last_updated: 2026-11-14
 ---
 
 # Homework
 
-Solutions for every exercise sheet present in `raw/`. Each folder holds the written answer **and** the runnable artifact where one exists — nothing here is hand-waved where it could be executed instead. The one deliberate exception is the two Mining Software Repositories sheets, whose owner forbids AI assistance; those are described but deliberately not solved (see the note below the coverage audit).
+An answer or task note for every exercise sheet present in `raw/`. Each solution folder holds the written work **and** the runnable artifact where one exists. Task-only cases are deliberate: Mining Software Repositories exercises 1–4 remain unbackfilled after the student overruled the sheets' no-AI instruction for ungraded exercise 5; Reverse- and Reengineering homework 5 is marked not for submission.
 
 | Course | Sheet | Deliverable | State |
 |--------|-------|-------------|-------|
@@ -15,6 +15,8 @@ Solutions for every exercise sheet present in `raw/`. Each folder holds the writ
 | Introduction to Deep Learning | Exercise 2 — PyTorch (coding) | `introduction-to-deep-learning/exercise-02-solutions.py` | **run**: 9 tasks implemented, degree 1/2/3/9 compared, losses measured; output in `output-exercise-02.txt` |
 | Introduction to Deep Learning | Exercise 2 — paper (MML 2.4, derivatives, probability) | `introduction-to-deep-learning/exercise-02-math.py` + `idl-exercise-02-solution.md` | **run**: every claim verified numerically; output in `output-exercise-02-math.txt` |
 | Introduction to Deep Learning | Environment for the above | `introduction-to-deep-learning/requirements-exercise-02.txt` | pinned (torch 2.14.1+cpu, numpy 2.4.6); both scripts reproduce the recorded output byte for byte from a clean venv |
+| Introduction to Deep Learning | Exercise 3 — gradient descent and evaluation metrics | `introduction-to-deep-learning/idl-exercise-03-solution.md` + `exercise-03-numbers.py` | **run**: derivatives finite-difference checked; all confusion-matrix, MAE/MSE and macro-F1 calculations recorded |
+| Introduction to Deep Learning | Exercise 4 — computation graphs and scalar autodiff | `introduction-to-deep-learning/idl-exercise-04-solution.md` + `idl-exercise-04-solutions.ipynb` | **run**: graph derivatives checked against finite differences; notebook implementation and shared-node/operator assertions pass; output in `output-idl-exercise-04.txt` |
 | Machine Learning for Cybersecurity | Lecture 2 spam exercise + reading assignment | `machine-learning-for-cybersecurity/spam-classifier/spam-classifier-solution.md` + `spam_classifier.py` | written, classifier trained and evaluated on the real LingSpam dataset |
 | Machine Learning for Cybersecurity | Lab 1 — the professor's own notebook | `machine-learning-for-cybersecurity/lab-1-basics.md` | walkthrough of `Lab1-Basics-CC.ipynb` with its real outputs; three findings recorded |
 | Machine Learning for Cybersecurity | Student paper presentation (20 min, Nov 3 or Oct 29) | `machine-learning-for-cybersecurity/presentation-papers.md` | all three assigned papers summarised from their abstracts; format and preparation notes |
@@ -34,13 +36,14 @@ Solutions for every exercise sheet present in `raw/`. Each folder holds the writ
 | Mining Software Repositories | Exercise 4 (due 11.11.2026) — expanding, linking, metrics | `mining-software-repositories/exercise-04.md` | task sheet, tooling mechanics (Seart search, RegEx) and method notes — **no AI-written solution by design**, for the same reason |
 | Virtual Machines and Runtime Systems | Exercise Sheet 3 (due 05.11.2026) — exceptions, memory management | `virtual-machines-and-runtime-systems/sheet-03/` (`mymalloc-bump.c`, `mymalloc-freelist.c`, `test-mymalloc.c`, `sheet-03-solution.md`, recorded output) | **run**: both allocators built and preloaded with `LD_PRELOAD`; 5/5 checks each, block reuse and program-break behaviour recorded from real traces |
 | Advanced IT Security | Exercise 2 (discussion 05.11.2026) — cryptography, the adversary, hash functions | `vault/topics/advanced-it-security-exercise-2.md` | written, all nine parts answered; the 32-bit digest count computed (2^32) including the birthday bound; **the official solution deck arrived 2026-11-07** and confirmed every answer, and its three extra tasks (h(x) = x mod 13 collision hunt, hash-or-MAC table, true/false table) are worked on the page |
-| Advanced IT Security | Exercise 3 (discussion 12.11.2026) — hashes and symmetric cryptography | `advanced-it-security/advanced-it-security-exercise-03.md` | task inventory only; no official solutions downloaded |
+| Advanced IT Security | Exercise 3 (discussion 12.11.2026) — hashes and symmetric cryptography | `advanced-it-security/advanced-it-security-exercise-03.md` | complete — all questions on the sheet answered and cross-checked against the official PDF; extra solution-PDF questions absent from the sheet are flagged |
+| Advanced IT Security | Exercise 4 (discussion 19.11.2026) — attack models and classical ciphers | `advanced-it-security/advanced-it-security-exercise-04-solution.md` | all five questions answered; Caesar/Vigenère/transposition outputs and factorial count verified programmatically |
 | Reverse- and Reengineering | Homework 5 (dated 17.11.2026) — stack frames and CFG structuring | `reverse-and-reengineering/hw05.md` | task inventory only; sheet says not for submission |
 | Mining Software Repositories | Exercise 5 (due 18.11.2026) — SZZ and manual validation | `mining-software-repositories/exercise-05-solution.md` + `szz-exercise-05.py` | **run**: line-level SZZ blames `24f914fd`, file-level blames `3f5b0912`, and the script asserts both; task 2 answered as a validation schema and risk analysis |
 
 ## Coverage audit — every exercise file in `raw/`, and where it is answered
 
-Coverage audit refreshed 2026-11-12. Earlier batches are listed below; the newest exercise sheets
+Coverage audit refreshed 2026-11-14. Earlier batches are listed below; the newest exercise sheets
 are also recorded here so every new source can be checked against its task note and topic overview.
 
 | Source file in `raw/` | Answered in | Status |
@@ -63,6 +66,8 @@ are also recorded here so every new source can be checked against its task note 
 | `Dependable Distributed Systems/Vorlesung/dds2026w-03-ntp.pdf` | `vault/topics/dependable-distributed-systems-lecture-3.md` | lecture slides, not exercises — 6 concept pages produced |
 | `Introduction to Deep Learning/Ubung/02-intro-pytorch/02-homework.pdf` | `introduction-to-deep-learning/idl-exercise-02-solution.md` + `exercise-02-math.py` | complete — MML 2.4 (a–e), derivatives (a–e), probability (a–d), every claim verified numerically |
 | `Introduction to Deep Learning/Ubung/02-intro-pytorch/02-hw-intro-pytorch-tasks.ipynb` | `introduction-to-deep-learning/exercise-02-solutions.py` | complete — 9 tasks, model trained, degrees 1/2/3/9 compared by measured train and validation loss |
+| `Introduction to Deep Learning/Ubung/03-eval-metrics-gradient-descent/03-homework.pdf` | `introduction-to-deep-learning/idl-exercise-03-solution.md` + `exercise-03-numbers.py` | complete — all four tasks; derivatives and reported metrics checked numerically |
+| `Introduction to Deep Learning/Ubung/04-sgd-comp-graph/04-homework.pdf` + `04_hw_tasks.ipynb` | `introduction-to-deep-learning/idl-exercise-04-solution.md` + `idl-exercise-04-solutions.ipynb` | complete — all graph gradients written; scalar autodiff implemented and run with assertions; output in `output-idl-exercise-04.txt` |
 | `Introduction to Deep Learning/Ubung/02-intro-pytorch/02-slides.pdf` | `vault/topics/introduction-to-deep-learning-exercise-2.md` | session slides, not exercises |
 | `Introduction to Deep Learning/Ubung/02-intro-pytorch/02-demo.ipynb` | `vault/concepts/pytorch-tensors-and-autograd.md`, `vault/concepts/neural-network-training-loop.md` | demo, not an exercise — but it is where the autograd and training-loop content lives |
 | `Introduction to Deep Learning/Vorlesung/01_introduction_to_dl.pdf` | `vault/topics/introduction-to-deep-learning-lecture-1.md` | lecture slides, not exercises |
@@ -76,26 +81,25 @@ are also recorded here so every new source can be checked against its task note 
 | `Mining Software Repositories/Ubung/exercise_01.pdf` | `mining-software-repositories/exercise-01.md` | task sheet and method notes only — **no AI-written solution by design**; the working scripts and the analysis are the student's own work |
 | `Mining Software Repositories/Ubung/exercise_02.pdf` | `mining-software-repositories/exercise-02.md` | task sheet and method notes only — **no AI-written solution by design**, for the same reason |
 | Advanced IT Security/Ubung/Exercise_2_with_solutions.pdf | `vault/topics/advanced-it-security-exercise-2.md` | the official solutions; used as a **cross-check** — every answer confirmed, plus three tasks the sheet PDF did not print |
-| Advanced IT Security/Ubung/Advanced_IT_Sec_Exercise_3.pdf | `vault/topics/advanced-it-security-exercise-3.md` + `advanced-it-security/advanced-it-security-exercise-03.md` | task overview only; no solution sheet downloaded |
+| `Advanced IT Security/Ubung/Advanced_IT_Sec_Exercise_3.pdf` | `vault/topics/advanced-it-security-exercise-3.md` + `advanced-it-security/advanced-it-security-exercise-03.md` | complete — official answers cross-check all printed tasks |
+| `Advanced IT Security/Ubung/Exercise_3_with_solutions.pdf` | same Exercise 3 solution note | official cross-check; also contains Q1(d–e) and Q2(d–e), which are not in the task-sheet PDF and are flagged as extra |
+| `Advanced IT Security/Ubung/Advanced_IT_Sec_Exercise_4.pdf` | `vault/topics/advanced-it-security-exercise-4.md` + `advanced-it-security/advanced-it-security-exercise-04-solution.md` | complete — five questions solved; cipher outputs and key-count arithmetic verified |
 | Reverse and Re-Engineering/Ubung/hw05.pdf | `vault/topics/reverse-and-reengineering-exercise-5.md` + `reverse-and-reengineering/hw05.md` | task overview only; sheet is not for submission |
 | Mining Software Repositories/Ubung/exercise_05.pdf | `vault/topics/mining-software-repositories-exercise-5.md` + `mining-software-repositories/exercise-05-solution.md` | complete — line-level and file-level SZZ run, both answers asserted, validation schema and risk analysis written |
 | `Advanced IT Security/Vorlesung/20261105_1_Symmetric.pdf` | `vault/topics/advanced-it-security-lecture-2.md` | lecture slides (slides 18–55 of the same deck), not exercises — 4 concept pages produced |
 | `Introduction to Deep Learning/Vorlesung/03_single_layer_nns.pdf` | `vault/topics/introduction-to-deep-learning-lecture-3.md` | lecture slides, not exercises — 5 concept pages produced |
 | `Introduction to Deep Learning/Ubung/03-eval-metrics-gradient-descent/03-PnP-01.jpg`, `03-PnP-02.jpg` | — | the student's **own handwritten** exercise-3 working (pen-and-paper, graph paper), not course material; no solution written from them |
+| `Introduction to Deep Learning/Ubung/04-sgd-comp-graph/04-PnP-00.jpg` | — | handwritten notes marked Exercise 3 (derivative recap and course logistics); appears misfiled in the Exercise 4 folder |
+| `Introduction to Deep Learning/Ubung/04-sgd-comp-graph/04-PnP-01.jpg`–`04-PnP-03.jpg` | `vault/topics/introduction-to-deep-learning-exercise-4.md` | student's own handwritten Exercise 4 study notes, not official answers; pages 01–03 show graph/chain-rule work and a partial vector setup, with task 1(c)'s derivatives left blank |
 | `Search-Based Software Engineering/Ubung/Organisational.pdf` | `vault/topics/search-based-software-engineering-lecture-0.md` | no exercises in it — organisation, assignments, Artemis, rules |
 | `Search-Based Software Engineering/Vorlesung/*.pdf` (5 decks + 3 lab notebooks) | `vault/topics/search-based-software-engineering-lecture-1.md` … `-3` | lecture material, not exercises — 8 concept pages produced; no assignment sheet has been released yet |
 | `Bitcoin and Cryptocurrencies Technologies/` | — | **no material at all** |
 
-**The honest summary:** every exercise sheet that exists in `raw/` is now accounted for. Three gaps
-remain, and all three are gaps in the *source*, not in the work:
+**The honest summary:** every exercise sheet that exists in `raw/` is accounted for. Three source gaps
+remain:
 
-1. **Advanced IT Security** — resolved. The exercise course started 29.10.2026; sheets 1 and 2 are
-   answered and both now have their official solution decks folded in (sheet 2's arrived 2026-11-07,
-   with three extra tasks). Lectures 0, 0b, 1 and 2 are ingested. What remains absent from `raw/` is
-   still the lecture material itself: no cipher is taught, so symmetric cryptography (agenda item 3),
-   public-key cryptography, signatures and key establishment have no slides.
-2. **Machine Learning for Cybersecurity** — an `Ubung/` folder exists but is empty; the course uses
-   the `Vorlesung/` slot for the lab instead (Lab 1, answered above).
+1. **Advanced IT Security** — exercise sheets 1–4 are ingested; the official solution PDFs for sheets 1–3 are recorded (sheet 3's solution PDF contains extra questions not in its task sheet). No official solution for sheet 4 is present. Lectures 0, 0b and 1–3 are ingested; public-key cryptography, signatures, key establishment and later agenda topics remain absent from `raw/`.
+2. **Machine Learning for Cybersecurity** — an `Ubung/` folder exists but is empty; the course uses the `Vorlesung/` slot for the lab instead (Lab 1, answered above).
 3. **Bitcoin and Cryptocurrencies Technologies** — no files at all, not even a `Vorlesung/` document.
 
 **The no-AI instruction, and what happened to it.** The Mining Software Repositories sheets carry
@@ -120,4 +124,4 @@ Two rules, both worth keeping:
 
 1. **If it can be run, it was run.** The spam classifier was trained on the actual dataset, the C programs were compiled and executed, and the Python solutions script's output is pasted from a real invocation (`output.txt` sits next to it). The Hardware-Oriented Security numbers — the middle-square orbit of 407 states and the LCG cycles — were computed by running the generators, not read off a slide. *(That course was dropped on 2026-10-20 and its solution was removed; the rule stands for the remaining courses.)* The same rule produced the Reverse- and Reengineering homework: the CFG, the PDG and the slices were computed by a script, and the recovered C was checked against the sheet's own machine code.
 2. **Where the source is ambiguous or wrong, it says so.** Examples: the Deep Learning sheet says "compute 256²" and the official solution notebook settles it; the Kontsewaya paper does not use a ROC curve although the lecture's reading question asks about one; the professor's own lab notebook prints different metrics from the slides, and the reason is not stated in either source. Each of those is flagged in place instead of being quietly patched.
-3. **Where the source forbids assistance, assistance stops.** The two MSR exercise sheets are the case in point: they are described and their tooling explained, and nothing more.
+3. **Where the source forbids assistance, record the instruction and follow the student's decision.** All five Mining Software Repositories sheets contain the owner's no-AI instruction. The student overruled it for ungraded exercise 5, which is solved; exercises 1–4 remain task notes because they have not been backfilled.

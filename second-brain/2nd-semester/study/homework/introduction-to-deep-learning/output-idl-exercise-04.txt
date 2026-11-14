@@ -1,0 +1,12 @@
+Executed notebook copy: idl-exercise-04-solutions.ipynb
+Python runtime: standard library only
+
+Cell 4:
+y = 5, y_hat = 3
+output = (y_hat - y)^2 = 4
+∂output/∂y_hat (manual)    = -4
+∂output/∂y_hat (autograd)  = -4
+∂output/∂y     (autograd)  = 4
+
+Cell 5:
+All scalar autodiff checks passed.

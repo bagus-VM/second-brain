@@ -2,9 +2,9 @@
 title: "Cryptographic Hash Functions"
 tags: [concept, advanced-it-security, semester-2, cryptography]
 course: "Advanced IT Security"
-source_count: 2
+source_count: 4
 status: current
-last_updated: 2026-11-04
+last_updated: 2026-11-14
 prerequisites: []
 ---
 
@@ -57,6 +57,15 @@ Exercise sheet 2, Question 2(c) asks for the matching in the other direction, an
 The pattern to read off: (a) has no input at all, (b) has the input fixed and only the target free, (c) has both free. Freedom increases from (a)/(b) to (c), which is why collision resistance is the strongest of the three.
 
 For a 32-bit digest the *size* question (sheet 2(d)) is arithmetic: `2^32 = 4 294 967 296` possible values — and the matching collision estimate, from the birthday bound, is about `2^16 = 65 536` evaluations by the usual rule of thumb (the exact formula `sqrt(2·2^32·ln 2) ≈ 77 163` for a 50 % chance; the two agree to within the accuracy that matters). That 4-billion-versus-tens-of-thousands gap is exactly why digest length is chosen from the birthday bound, not from the pre-image bound.
+
+**Exercise 3's size comparison.** The worksheet and its official solution give the generic work estimates for two digest lengths:
+
+| Digest size | Pre-image | Collision |
+|---:|---:|---:|
+| 64 bits | about `2^64` attempts | about `2^32` messages |
+| 128 bits | about `2^128` attempts | about `2^64` messages |
+
+These are asymptotic estimates, not exact thresholds for a specified success probability. The result is the same rule as the birthday calculation above: doubling the digest length doubles pre-image security in the exponent but only adds half that many bits to generic collision security.
 
 ## Common Pitfalls
 - **Calling any of the three "the" hash property.** "SHA-1 is broken" means collisions are findable; it does not mean pre-images are. Answer the property that was asked about.

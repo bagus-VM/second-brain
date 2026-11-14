@@ -2,9 +2,9 @@
 title: "MDC vs MAC"
 tags: [concept, advanced-it-security, semester-2, cryptography]
 course: "Advanced IT Security"
-source_count: 2
+source_count: 3
 status: current
-last_updated: 2026-11-04
+last_updated: 2026-11-14
 prerequisites: ["[[cryptographic-hash-functions]]"]
 ---
 
@@ -47,6 +47,8 @@ attacker intercepts   m,   h(m)
 attacker sends        m',  h(m')        // m' is the attacker's own message
 receiver verifies     h(m') == h(m')    // true — and proves nothing about the sender
 ```
+
+The official solution to exercise 3 adds the same point in a shared-key setting: a public hash can be recomputed by an attacker, while a MAC depends on the secret `k`; once `k` is exposed, an attacker can create valid tags. It also asks about a hash published beside a file on a compromised site: both can be replaced, so the expected digest must be signed or delivered through a trusted independent channel. Those questions are extra material in the solution PDF, not in the task-sheet PDF.
 
 ## Common Pitfalls
 - **Believing a digest "travels safely" with its message.** If both come over the same untrusted channel, the digest is decoration; the attack above is two lines of work.

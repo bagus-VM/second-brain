@@ -2,9 +2,9 @@
 title: "Computation Graphs and the Forward/Backward Pass"
 tags: [concept, introduction-to-deep-learning, semester-2, autodiff]
 course: "Introduction to Deep Learning"
-source_count: 2
+source_count: 4
 status: current
-last_updated: 2026-11-07
+last_updated: 2026-11-14
 prerequisites: ["[[binary-cross-entropy]]", "the chain rule"]
 ---
 
@@ -102,6 +102,8 @@ the cross-entropy case.
 operations (+, −, ·, square, σ), which is why an autodiff system can supply them; a coarse graph
 needs a hand-derived derivative per node but has fewer nodes.
 
+**Exercise 4 makes shared-node accumulation explicit.** Its scalar autodiff notebook first visits parent nodes in topological order, then propagates gradients backward. If a node feeds two later operations, its gradient is the sum of both paths; for example, `t = x*x` has `∂t/∂x = x + x = 2x`, not just one `x` contribution. The implementation also combines local derivatives when the same node appears twice as an operation's input.
+
 ## Worked Example
 
 **Recompute the lecture's table by hand, in full, to see why the order matters.**
@@ -151,12 +153,12 @@ order visits each node once, given that the forward values were stored.
   here.
 - [[introduction-to-deep-learning-lecture-3]] — section 3.5, and the preview of lecture 4's
   backpropagation.
+- [[introduction-to-deep-learning-exercise-4]] — the scalar implementation that exposes the local-derivative and reverse-accumulation mechanics.
 - [[neural-network-training-loop]] — where the two passes sit inside an epoch.
 
 ## Open Questions
 
-- **The backward pass is explicitly a preview** — "→ lecture 4" — so the general algorithm
-  (including how a node with several consumers sums its gradients) is not derived here.
+- **Exercise 4 supplies the concrete reverse-pass algorithm absent from the lecture preview:** topologically order parents before outputs, traverse backward, and add downstream contributions at shared nodes. The implementation and its operator tests are in `study/homework/introduction-to-deep-learning/idl-exercise-04-solutions.ipynb`. The vector exercise still leaves the upstream scalar objective unspecified; its general vector-Jacobian form is recorded on the exercise solution page.
 - **The dynamic-programming argument is asserted**: no complexity comparison between stored-value
   and recompute variants is given.
 - **Nothing is said about memory cost**, which is the practical limit of storing every intermediate

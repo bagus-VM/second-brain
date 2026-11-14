@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "TBD"
 credits: "TBD"
 language: "English"
-source_count: 11
+source_count: 13
 status: active
-last_updated: 2026-11-07
+last_updated: 2026-11-14
 prerequisites: []
 ---
 
@@ -54,6 +54,8 @@ Overview pages:
 - [[introduction-to-deep-learning-lecture-2]] — Lecture 2: Foundations of Machine Learning
 - [[introduction-to-deep-learning-lecture-3]] — Lecture 3: Single-layer neural networks (linear regression, gradient descent, perceptron, logistic regression, computation graphs)
 - [[introduction-to-deep-learning-exercise-2]] — Exercise 2: Introduction to PyTorch
+- [[introduction-to-deep-learning-exercise-3]] — Exercise 3: evaluation metrics and gradient descent
+- [[introduction-to-deep-learning-exercise-4]] — Exercise 4: computation graphs and backpropagation
 - [[introduction-to-deep-learning-exercise-1]] — Python on-ramp
 - [[deep-learning-course-roadmap]] — the whole 15-week schedule
 
@@ -68,6 +70,8 @@ Overview pages:
 | E2 | PyTorch: tensors, autograd, the training loop | `02-slides.pdf`, `02-demo.ipynb` | ingested → [[pytorch-tensors-and-autograd]], [[neural-network-training-loop]] |
 | E2 | Paper homework: MML 2.4, derivatives, probability | `02-homework.pdf` | solved → `study/homework/introduction-to-deep-learning/idl-exercise-02-solution.md` |
 | E2 | Coding homework: polynomial regression | `02-hw-intro-pytorch-tasks.ipynb` | solved and **run** → [[polynomial-regression-and-overfitting]] |
+| E3 | Evaluation metrics and gradient descent, pen-and-paper | `03-homework.pdf` + `derivatives_cheat_sheet.pdf` | solved and numerically checked → `study/homework/introduction-to-deep-learning/idl-exercise-03-solution.md` |
+| E4 | Computation graphs, backpropagation and scalar automatic differentiation | `04-homework.pdf` + `04_hw_tasks.ipynb` | solved; graph gradients checked and notebook implemented and run → [[introduction-to-deep-learning-exercise-4]] |
 
 ## The Exam Is Now Specified
 
@@ -171,5 +175,4 @@ The 12 concept pages this lecture produced are listed on
   is not specified. Exercise 2 is the only concrete coding evidence so far.
 - Exercise 1's material said the course covers "the first (!) and last (!) lecture" for the exam
   before lecture 1 had even been read; that is now confirmed by the lecture slides themselves.
-- PyTorch material is now in `raw/` (session 2), as is lecture 2's deck (`02_foundations_of_ml.pdf`).
-  Lecture 3 and exercise session 3 onward are not.
+- Exercise sessions 3 and 4 are now in `raw/` and ingested. Later exercise sheets are not present yet; the provisional course roadmap does not fix the contents or dates after the listed sessions.

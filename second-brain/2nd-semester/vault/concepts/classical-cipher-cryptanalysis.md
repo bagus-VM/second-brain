@@ -2,9 +2,9 @@
 title: "Classical Cipher Cryptanalysis"
 tags: [concept, cryptography, semester-2, advanced-it-security]
 course: "Advanced IT Security"
-source_count: 1
+source_count: 2
 status: current
-last_updated: 2026-11-12
+last_updated: 2026-11-14
 prerequisites: ["[[symmetric-encryption]]"]
 ---
 
@@ -27,6 +27,8 @@ Cryptanalysis is the recovery of plaintext or key information without the secret
 
 ## Worked Example
 With a Vigenère key of length four, group ciphertext characters by positions 1, 5, 9, …; 2, 6, 10, …; and so on. Each group uses a fixed Caesar shift, so frequency analysis can attack the groups separately. This illustrates why knowing the period changes the attack, not a full recovered plaintext.
+
+The exercise-4 sheet gives `26!` possible monoalphabetic keys, but applying two such substitutions is still only one substitution: `π₂ ∘ π₁` is another permutation. It also provides hand checks for Caesar (`k=7` decrypts to “MEET ME AFTER THE LECTURE”), Vigenère and a width-4 transposition; the worked ciphertexts are filed in [[advanced-it-security-exercise-04-solution]].
 
 ## Common Pitfalls
 - Equating a large key space with a secure cipher.

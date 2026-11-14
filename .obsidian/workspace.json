@@ -1,22 +1,24 @@
 {
   "main": {
-    "id": "07a217138044403d",
+    "id": "7de96ac6c2e7791f",
     "type": "split",
     "children": [
       {
-        "id": "d43a3d1178c4d217",
+        "id": "30ab0a9026e2ba7e",
         "type": "tabs",
         "children": [
           {
-            "id": "06fc1fbb4a619570",
+            "id": "2dfc2120a5313936",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "second-brain/2nd-semester/projects/Seminar/main.pdf"
+                "file": "second-brain/2nd-semester/projects/prompt1.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "main"
+              "icon": "lucide-file",
+              "title": "prompt1"
             }
           }
         ]
@@ -25,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "a86dc3094ef1e040",
+    "id": "1341f20d212f9910",
     "type": "split",
     "children": [
       {
-        "id": "211f22fae530e2e2",
+        "id": "4ae7e2414a024d1a",
         "type": "tabs",
         "children": [
           {
-            "id": "edb0ff6369dbe039",
+            "id": "d6c3d96eed578c48",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -48,7 +50,7 @@
             }
           },
           {
-            "id": "fea4727d6f2b6ec3",
+            "id": "9e915206a819b5b8",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -65,7 +67,7 @@
             }
           },
           {
-            "id": "7f969bb2c622ad12",
+            "id": "fa9f88a54230ec05",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -84,19 +86,20 @@
     "width": 300
   },
   "right": {
-    "id": "8bea9ba9768e33a1",
+    "id": "d0c0ea4ce926a7d1",
     "type": "split",
     "children": [
       {
-        "id": "ffd31edf2192b4d8",
+        "id": "dd4f5d08e98db639",
         "type": "tabs",
         "children": [
           {
-            "id": "03c41620b80fc5be",
+            "id": "90eca86b60f0bbc4",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "second-brain/2nd-semester/projects/prompt1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -110,11 +113,12 @@
             }
           },
           {
-            "id": "23e483b156520256",
+            "id": "eb6f67026375e17e",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "second-brain/2nd-semester/projects/prompt1.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -123,7 +127,7 @@
             }
           },
           {
-            "id": "959174a1d53a45cb",
+            "id": "175775c808cefdb5",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -138,7 +142,7 @@
             }
           },
           {
-            "id": "ffa5ae299749f61a",
+            "id": "ba16598bda9701a4",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -152,11 +156,12 @@
             }
           },
           {
-            "id": "787c6217c3c637cc",
+            "id": "b096200a4d3b2ae8",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
+                "file": "second-brain/2nd-semester/projects/prompt1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -180,14 +185,11 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "bases:Create new base": false
     }
   },
-  "active": "06fc1fbb4a619570",
+  "active": "2dfc2120a5313936",
   "lastOpenFiles": [
-    "second-brain/2nd-semester/projects/Seminar/build-plan.md",
-    "Excalidraw/Drawing 2026-11-08 15.00.07.excalidraw.md",
-    "Excalidraw"
+    "second-brain/2nd-semester/projects/prompt1.md"
   ]
 }

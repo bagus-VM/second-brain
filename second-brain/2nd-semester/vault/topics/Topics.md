@@ -2,7 +2,7 @@
 title: "Topics — Semester 2"
 tags: [meta, vault, semester-2]
 status: current
-last_updated: 2026-11-12
+last_updated: 2026-11-14
 ---
 
 # Topics — Semester 2
@@ -37,6 +37,7 @@ one used in `courses/<slug>.md`, so both layers sort together.
 | Introduction to Deep Learning | Exercise 1 — Python | [[introduction-to-deep-learning-exercise-1]] | 4 |
 | Introduction to Deep Learning | Exercise 2 — PyTorch | [[introduction-to-deep-learning-exercise-2]] | 4 |
 | Introduction to Deep Learning | Exercise 3 — evaluation metrics, gradient descent by hand | [[introduction-to-deep-learning-exercise-3]] | 3 |
+| Introduction to Deep Learning | Exercise 4 — computation graphs and scalar autodiff | [[introduction-to-deep-learning-exercise-4]] | 2 updated |
 | Machine Learning for Cybersecurity | L1 Organisation, Security, ML basics | [[machine-learning-for-cybersecurity-lecture-1]] | 5 |
 | Machine Learning for Cybersecurity | L2 Simple classification, spam | [[machine-learning-for-cybersecurity-lecture-2]] | 3 |
 | Machine Learning for Cybersecurity | L3 Metrics, ROC, KNN, regressions | [[machine-learning-for-cybersecurity-lecture-3]] | 5 |
@@ -88,7 +89,8 @@ one used in `courses/<slug>.md`, so both layers sort together.
 | Reverse- and Reengineering | Homework 3 — x86 shifts and the max CFG | [[reverse-and-reengineering-exercise-3]] | — |
 | Reverse- and Reengineering | Homework 4 — x86-64 swap recovery and control-flow flattening | [[reverse-and-reengineering-exercise-4]] | — |
 | Advanced IT Security | L3 — security games and symmetric ciphers | [[advanced-it-security-lecture-3]] | 3 |
-| Advanced IT Security | Exercise 3 — hash functions and symmetric cryptography | [[advanced-it-security-exercise-3]] | — |
+| Advanced IT Security | Exercise 3 — hash functions and symmetric cryptography | [[advanced-it-security-exercise-3]] | 4 updated |
+| Advanced IT Security | Exercise 4 — attack models and classical ciphers | [[advanced-it-security-exercise-4]] | 2 updated |
 | Reverse- and Reengineering | L5 — decompilation and structural analysis | [[reverse-and-reengineering-lecture-5]] | 2 |
 | Reverse- and Reengineering | Homework 5 — stack frames and CFG structuring | [[reverse-and-reengineering-exercise-5]] | — |
 | Mining Software Repositories | Exercise 5 — SZZ and manual validation (task overview only; no AI solution) | [[mining-software-repositories-exercise-5]] | — |

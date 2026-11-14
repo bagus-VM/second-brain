@@ -2,9 +2,9 @@
 title: "Advanced IT Security — Exercise 3 Overview (Hash Functions and Symmetric Cryptography)"
 tags: [topic, advanced-it-security, semester-2, exercise, cryptography]
 course: "Advanced IT Security"
-source_count: 1
+source_count: 2
 status: current
-last_updated: 2026-11-12
+last_updated: 2026-11-14
 prerequisites: ["[[advanced-it-security-lecture-2]]", "[[advanced-it-security-lecture-3]]"]
 ---
 
@@ -36,9 +36,9 @@ Exercise 3 (discussion date printed: 12 Nov 2026)
 
 ## Exercise Structure
 
-Question 1 has three parts: explain why CRCs are not cryptographic hashes; explain why finite-output hash functions necessarily have collisions without concluding that they are automatically insecure; and compare approximate pre-image and birthday-collision attempts for 64-bit and 128-bit outputs. Question 2 asks for the symmetric-encryption principle and notation, analyzes an interceptor who lacks the key (including whether they can block delivery and what key compromise changes), then considers Alice sending to Charlie through Bob when Alice and Bob, and Bob and Charlie, hold different shared keys. The final part asks how Alice could keep plaintext confidential from Bob.
+Question 1 has three parts: explain why CRCs are not cryptographic hashes; explain why finite-output hash functions necessarily have collisions without concluding that they are automatically insecure; and compare approximate pre-image and birthday-collision attempts for 64-bit and 128-bit outputs. Question 2 asks for the symmetric-encryption principle and notation, analyzes an interceptor who lacks the key (including whether they can block delivery and what key compromise changes), then considers Alice sending to Charlie through Bob when Alice and Bob, and Bob and Charlie, hold different shared keys. The final part asks how Alice could keep plaintext confidential from Bob. The official solution file agrees on these questions and includes additional Q1(d–e) and Q2(d–e) that do not appear in the exercise-sheet PDF; their assignment status is unclear.
 
-This page records the task scope only; it does not provide answers or computations.
+The complete answers are in `study/homework/advanced-it-security/advanced-it-security-exercise-03.md`. The official PDF cross-checks the sheet answers; its extra questions and the source mismatch are called out there rather than being passed off as assigned tasks.
 
 ## Exam-Relevant Points
 
@@ -59,5 +59,5 @@ This page records the task scope only; it does not provide answers or computatio
 ## Open Questions
 
 - The discussion date is stated as 12 November 2026; a submission deadline is not stated.
-- No official solution file was present among today's downloaded sources.
+- The official `Exercise_3_with_solutions.pdf` is now present. It confirms the answers to the printed sheet and adds Q1(d–e) and Q2(d–e), which are absent from `Advanced_IT_Sec_Exercise_3.pdf`; the source does not say whether those extras were assigned.
 - The sheet asks approximately how many attempts but does not specify success-probability conventions or a computational rate; it is an order-of-magnitude exercise.

@@ -2,9 +2,9 @@
 title: "PyTorch Tensors and Automatic Differentiation"
 tags: [concept, deep-learning, semester-2]
 course: "Introduction to Deep Learning"
-source_count: 1
+source_count: 3
 status: current
-last_updated: 2026-10-20
+last_updated: 2026-11-14
 prerequisites: ["[[python-for-deep-learning]]", "[[linear-algebra-for-deep-learning]]"]
 ---
 
@@ -49,6 +49,7 @@ where $t+1$ indicates the weight update (one time step) and $\alpha$ is the lear
 - **Install the right build.** CUDA for NVIDIA GPUs, ROCm for AMD. `torch.cuda.is_available()` reports whether GPU support is compiled in and a GPU is present; the demo's run prints `False`.
 - **Only leaf tensors store gradients.** A leaf is a tensor with no further dependencies. The notebook explains why: "The gradient of the loss w.r.t. the weights of the NN is what the optimizer needs. Intermediate computations have no further use once they are propagated back to the input". `a.grad` on a non-leaf prints `None`; `.retain_grad()` is the escape hatch if you truly need it.
 - **`backward()` computes, it does not update.** After `loss.backward()` the weight is unchanged: "backward only computes the gradients, it never updates the parameters!"
+- **The scalar exercise reimplements that mechanism.** Each arithmetic node stores its parents and local derivatives during the forward pass; a reverse topological walk accumulates each path's contribution into the parent gradient. The completed implementation is in `study/homework/introduction-to-deep-learning/idl-exercise-04-solutions.ipynb`.
 - **Recording is not free.** "Also, the recording is not free: it takes up memory." `torch.no_grad()` — context manager or function decorator — turns recording off, which is what evaluation needs.
 - **The module API.** `nn.Linear(n_features, 1, bias=True)` registers its parameters automatically as trainable (`requires_grad=True`); `named_parameters()` yields `linear.weight` and `linear.bias`; `forward()` defines how input becomes output. `super().__init__()` must come first.
 

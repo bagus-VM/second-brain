@@ -2,14 +2,14 @@
 title: "Semester 2 — Master Index"
 tags: [meta, index, semester-2]
 status: current
-last_updated: 2026-11-12
+last_updated: 2026-11-14
 ---
 
 # Semester 2 — Master Index
 
 > Maintained by Professor White. Generated from note frontmatter; re-run `vault/tools/generate_index.py` after an ingest.
 
-**Courses:** 10 registered · **Concept pages:** 151 · **Topic pages:** 65
+**Courses:** 10 registered · **Concept pages:** 151 · **Topic pages:** 67
 
 ---
 
@@ -51,7 +51,7 @@ last_updated: 2026-11-12
 | [[binary-cross-entropy]] | Binary cross-entropy is the negative log-likelihood of a Bernoulli model — L = −y log ŷ − (1−y) log(1−ŷ) — and it is the right loss for a… | 1 | current |
 | [[class-imbalance]] | When the positive class is rare, accuracy is a base-rate artefact rather than a result — the classifier that never says "positive" scores… | 1 | current |
 | [[clustering-and-dimensionality-reduction]] | Unsupervised learning works on the features alone, and the lecture names three jobs for it — grouping similar instances, compressing them… | 1 | current |
-| [[computation-graphs]] | A computation graph decomposes a loss into atomic assignments over input, parameter and compute nodes; the forward pass evaluates it to g… | 2 | current |
+| [[computation-graphs]] | A computation graph decomposes a loss into atomic assignments over input, parameter and compute nodes; the forward pass evaluates it to g… | 4 | current |
 | [[cross-validation]] | One train/test split gives one noisy number; k-fold cross-validation rotates which fold is held out, scores k times, and averages — so th… | 1 | current |
 | [[decision-trees]] | Ask one attribute at a time, greedily from the top, and let the leaves carry the class labels — a model you can read out loud, and the ba… | 1 | current |
 | [[deep-learning-history-timeline]] | Deep learning is eighty years of slow progress, one long winter, one rebranding in 2006, and a data-and-hardware-driven explosion from 20… | 1 | current |
@@ -71,7 +71,7 @@ last_updated: 2026-11-12
 | [[polynomial-regression-and-overfitting]] | Polynomial regression fits a linear model to the powers of the features, so it is linear regression on transformed inputs — and the degre… | 1 | current |
 | [[python-environment-management]] | A virtual environment is a per-project box holding one Python interpreter and one exact set of packages; `uv` creates that box, installs… | 2 | current |
 | [[python-for-deep-learning]] | Python is the lingua franca of machine learning not because it is fast, but because it is readable, dynamically typed, garbage-collected,… | 1 | current |
-| [[pytorch-tensors-and-autograd]] | PyTorch gives you NumPy-style array arithmetic on tensors that remember the function they were produced by, so that gradients of any comp… | 1 | current |
+| [[pytorch-tensors-and-autograd]] | PyTorch gives you NumPy-style array arithmetic on tensors that remember the function they were produced by, so that gradients of any comp… | 3 | current |
 | [[regression-evaluation-metrics]] | MAE reports the average size of the error and MSE squares it before averaging, so MSE treats one large error as worse than several small… | 1 | current |
 | [[representation-learning]] | Representation learning is machine learning in which the features are not handed over but learned from data; deep learning is the part of… | 1 | current |
 | [[soft-classification-and-calibration]] | A hard classifier returns a label and throws the confidence away; a soft classifier returns a probability, which is only useful if it is… | 1 | current |
@@ -153,16 +153,16 @@ last_updated: 2026-11-12
 
 | Page | Summary | Sources | Status |
 |------|---------|---------|--------|
-| [[birthday-bound]] | For an n-bit hash, finding a pre-image costs about 2ⁿ work but finding *a* collision costs only about 2^(n/2) — the birthday paradox — so… | 2 | current |
+| [[birthday-bound]] | For an n-bit hash, finding a pre-image costs about 2ⁿ work but finding *a* collision costs only about 2^(n/2) — the birthday paradox — so… | 4 | current |
 | [[cell-phone-opsec]] | The closing slides argue that a device which is uniquely identified, geo-trackable, a listening device, a secret store, a behaviour monit… | 2 | current |
-| [[classical-cipher-cryptanalysis]] | Classical ciphers can have many possible keys yet remain insecure when their transformations preserve patterns that ciphertext analysis c… | 1 | current |
-| [[cryptographic-hash-functions]] | A function that compresses an arbitrary-length input to a fixed-length digest, is cheap to compute, and is hard to invert — with three di… | 2 | current |
-| [[cryptographic-security-games]] | A cryptographic security game makes a security claim precise by specifying what an attacker knows, what queries it may make, how it wins,… | 1 | current |
+| [[classical-cipher-cryptanalysis]] | Classical ciphers can have many possible keys yet remain insecure when their transformations preserve patterns that ciphertext analysis c… | 2 | current |
+| [[cryptographic-hash-functions]] | A function that compresses an arbitrary-length input to a fixed-length digest, is cheap to compute, and is hard to invert — with three di… | 4 | current |
+| [[cryptographic-security-games]] | A cryptographic security game makes a security claim precise by specifying what an attacker knows, what queries it may make, how it wins,… | 2 | current |
 | [[gsm-security-political-constraints]] | GSM's weak points are not oversights: they are the direct consequence of export-control law and lawful-interception regulation, so a fix… | 1 | current |
 | [[integrity-definition-landscape]] | Integrity has at least six competing standard definitions, and they disagree along two axes — property or state, and detection or prevent… | 1 | current |
-| [[mdc-vs-mac]] | An MDC is an *unkeyed* digest and can only detect that something changed; a MAC is a *keyed* digest and can additionally attest *who* pro… | 2 | current |
+| [[mdc-vs-mac]] | An MDC is an *unkeyed* digest and can only detect that something changed; a MAC is a *keyed* digest and can additionally attest *who* pro… | 3 | current |
 | [[merkle-damgard-construction]] | Hash functions of arbitrary input length are built by iterating a fixed-size compression function over padded input blocks, so hᵢ = f(xᵢ… | 2 | current |
-| [[one-time-pad]] | A one-time pad encrypts each message bit by XORing it with a uniformly random secret key bit, giving perfect secrecy only when the key is… | 1 | current |
+| [[one-time-pad]] | A one-time pad encrypts each message bit by XORing it with a uniformly random secret key bit, giving perfect secrecy only when the key is… | 2 | current |
 | [[risk-perception-and-dread-risk]] | People judge risk by feeling, not by statistics — so the numbers that should govern a security decision are systematically the numbers th… | 1 | current |
 | [[security-approaches-taxonomy]] | The Basics deck maps security onto five sub-fields of computer science and eleven example approaches from a SIGARCH piece, and Exercise S… | 2 | current |
 | [[security-cost-benefit-optimum]] | The optimal security level is the point where the cost of security-enhancing mechanisms and the expected cost of violations cross — and i… | 1 | current |
@@ -229,7 +229,8 @@ last_updated: 2026-11-12
 | [[advanced-it-security-exercise-0]] | The only Advanced IT Security material in `raw/` is the exercise introduction: Thursdays from 29.10.2026, English, no credit points, but… | 1 | current |
 | [[advanced-it-security-exercise-1]] | The first real exercise sheet: match the security vocabulary, put it in a relation diagram, explain the three elements of a security solu… | 2 | current |
 | [[advanced-it-security-exercise-2]] | The first cryptography sheet: name the three-way terminology split, compare the old and the new paradigm and say why a TTP appears, separ… | 3 | current |
-| [[advanced-it-security-exercise-3]] | Exercise 3 asks students to explain cryptographic hashes versus CRCs, compare pre-image and birthday collision work, and reason about con… | 1 | current |
+| [[advanced-it-security-exercise-3]] | Exercise 3 asks students to explain cryptographic hashes versus CRCs, compare pre-image and birthday collision work, and reason about con… | 2 | current |
+| [[advanced-it-security-exercise-4]] | Exercise 4 tests how an attacker's access changes the security question, then makes substitution, Vigenère and transposition ciphers conc… | 1 | current |
 | [[advanced-it-security-lecture-0]] | The lecture that fixes the vocabulary: what "secure" means, what a security solution is made of, what risk actually is — and why every on… | 1 | current |
 | [[advanced-it-security-lecture-0b]] | The second half of the Basics material: the security properties that sit *beyond* the CIA triad, the three classes of attacker, the catal… | 1 | current |
 | [[advanced-it-security-lecture-1]] | The deck that opens cryptography proper: what cryptology is and is not, the old and the new paradigm (mutually trusting parties vs commer… | 2 | current |
@@ -249,6 +250,7 @@ last_updated: 2026-11-12
 | [[introduction-to-deep-learning-exercise-1]] | The first session is not deep learning: it is the Python on-ramp the whole course stands on, plus an opinionated toolchain (`uv`, VS Code… | 5 | current |
 | [[introduction-to-deep-learning-exercise-2]] | The first week in which the course stops being about Python: PyTorch's tensors and autograd on one side, the fact that a network's loss c… | 3 | current |
 | [[introduction-to-deep-learning-exercise-3]] | The session the last one promised: gradient descent in detail, done by hand on paper, and the evaluation metrics — MAE/MSE for regressors… | 3 | current |
+| [[introduction-to-deep-learning-exercise-4]] | Exercise 4 turns the chain rule into a reverse traversal of an explicit computation graph, then asks for a small scalar automatic-differe… | 2 | current |
 | [[introduction-to-deep-learning-lecture-1]] | The opening lecture: what deep learning is, how the field got here in eighty years, and what is still unsolved — plus the course organisa… | 1 | current |
 | [[introduction-to-deep-learning-lecture-2]] | The classical machine-learning course the deep-learning course assumes you already had: what a task is, what training actually minimises,… | 1 | current |
 | [[introduction-to-deep-learning-lecture-3]] | One lecture builds the whole single-layer stack in order — linear regression, gradient descent, perceptron, logistic regression, computat… | 2 | current |
@@ -296,12 +298,12 @@ last_updated: 2026-11-12
 - Bitcoin and Cryptocurrencies Technologies: `raw/` folder empty, no page.
 - Search-Based Software Engineering (new registration, first ingested 2026-11-07, replacing Energy Informatics 1): organisation deck + lecture 1 (introduction, search spaces and fitness landscapes), lecture 2 (hill climbing, tabu search, simulated annealing, statistical evaluation) and the two Jupyter lab notebooks; lecture 3 is the evolutionary-algorithms deck, its Part 1 stopping at the history of evolutionary computation. Registration closed 2026-11-03 and is binding. Four Java assignments (Artemis, individual work) and a written-or-oral exam are the assessment.
 - Dropped on 2026-11-07: Energy Informatics 1 — course page, 6 concept pages, 1 lecture page, 1 tutorial page and the 4 raw PDFs removed (raw was git-tracked, so recoverable).
-- Introduction to Deep Learning: lectures 1-3 and exercise sets 1-3 ingested; lecture 3 (single-layer networks) arrived 2026-11-07.
+- Introduction to Deep Learning: lectures 1-3 and exercise sets 1-4 ingested; exercise 4 arrived 2026-11-11 and covers computation graphs, backpropagation and scalar automatic differentiation.
 - Dropped on 2026-10-20: Hardware-Oriented Security — all pages and raw sources removed.
 - Reverse- and Reengineering was dropped on 2026-10-20 and has since been re-registered; lectures 1-5 and homework 1-5 are ingested (lecture 5 and homework 5 arrived 2026-11-12). The Term 2 exam timeframe is printed as '22.03.-09.04.2025' and is flagged as a typo on the course page.
 - Mining Software Repositories (new registration, ingested 2026-10-22): 9 lecture decks and 5 exercise sheets (exercise 5 arrived 2026-11-12 and is solved; the student overruled the sheets' no-AI instruction on 2026-11-12 because they are ungraded).
 - Dropped on 2026-10-21: Scaling Database Systems — all pages and raw sources removed.
-- Advanced IT Security: lectures 0, 0b, 1-3 and exercise sheets 0-3 are ingested. The 2026-11-10 continuation covers security games, symmetric ciphers and the one-time pad; public-key cryptography, signatures, key establishment and later agenda topics remain absent.
+- Advanced IT Security: lectures 0, 0b, 1-3 and exercise sheets 0-4 are ingested; official solution PDFs for sheets 1-3 are recorded, and sheet 4 has no official solution in `raw/`. The sheet-3 solution PDF includes questions absent from its task sheet. Public-key cryptography, signatures, key establishment and later agenda topics remain absent.
 - Virtual Machines and Runtime Systems: lectures 0-3, the `s02` example programs, and exercise sheets 1-3 are ingested. Lecture 3 introduces C abstract-machine semantics and the Prolog/WAM execution model.
 - Dependable Distributed Systems: lectures 1-5 and exercises 1-5 ingested; official exercise-3 solutions cross-checked (their 3.3(a) arithmetic is wrong: the mean is 04:00, not 05:00). The semester plan is preliminary, so topics 6-12 have no slides in `raw/` yet; lecture 5 introduces broadcast and consensus but the separately announced consensus/failure-detectors topic is still forthcoming.
 - The five Mining Software Repositories exercise sheets carry an instruction from their owner against AI assistance; the student overruled it for this course on 2026-11-12 (ungraded), so exercise 5 is solved and 1-4 remain task notes.

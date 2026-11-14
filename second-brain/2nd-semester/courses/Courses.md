@@ -2,7 +2,7 @@
 title: "Courses — Semester 2"
 tags: [meta, semester-2]
 status: current
-last_updated: 2026-11-12
+last_updated: 2026-11-14
 ---
 
 # Courses — WS 2026/27
@@ -17,16 +17,16 @@ it is a paper-writing course with no lecture slides and an explicit no-AI-genera
 
 Concept counts below are **concept pages in `vault/concepts/` whose `course:` frontmatter names
 the course** — the only reliable filter, since page names do not carry the course slug. Counts and
-coverage were refreshed after the 2026-11-12 ingest.
+coverage were refreshed after the 2026-11-14 ingest.
 
 | Course | Professor | Exam | Material in raw/ | Concepts | Lecture pages |
 |--------|-----------|------|------------------|----------|---------------|
-| [[advanced-it-security]] | Posegga | 05.04.2027 (written) | lectures 0, 0b, 1–3 + exercise intro + sheets 1–3 (official solutions for 1–2) | 20 | [[advanced-it-security-lecture-0]], [[advanced-it-security-lecture-0b]], [[advanced-it-security-lecture-1]], [[advanced-it-security-exercise-0]], [[advanced-it-security-exercise-1]], [[advanced-it-security-exercise-2]], [[advanced-it-security-lecture-2]], [[advanced-it-security-lecture-3]], [[advanced-it-security-exercise-3]] |
+| [[advanced-it-security]] | Posegga | 05.04.2027 (written) | lectures 0, 0b, 1–3 + exercise intro + sheets 1–4 (official solutions for 1–3; no official solution for 4) | 20 | [[advanced-it-security-lecture-0]], [[advanced-it-security-lecture-0b]], [[advanced-it-security-lecture-1]], [[advanced-it-security-exercise-0]], [[advanced-it-security-exercise-1]], [[advanced-it-security-exercise-2]], [[advanced-it-security-lecture-2]], [[advanced-it-security-lecture-3]], [[advanced-it-security-exercise-3]], [[advanced-it-security-exercise-4]] |
 | Bitcoin and Cryptocurrencies Technologies | — | — | none | 0 | — |
 | [[dependable-distributed-systems]] | Reiser | TBD | lectures 1–4 + exercise sheets 1–4 (+ official solutions for 1–2) | 24 | [[dependable-distributed-systems-lecture-1]], [[dependable-distributed-systems-lecture-2]], [[dependable-distributed-systems-lecture-3]], [[dependable-distributed-systems-lecture-4]], [[dependable-distributed-systems-exercise-1]], [[dependable-distributed-systems-exercise-2]], [[dependable-distributed-systems-exercise-3]], [[dependable-distributed-systems-exercise-4]] |
-| [[introduction-to-deep-learning]] | Lemmerich | TBD (written, 90 min) | lectures 1–3 + exercise sets 1–3 (+ the professor's own solutions for 1–2) | 30 | [[introduction-to-deep-learning-lecture-1]], [[introduction-to-deep-learning-lecture-2]], [[introduction-to-deep-learning-exercise-1]], [[introduction-to-deep-learning-exercise-2]], [[introduction-to-deep-learning-exercise-3]], [[introduction-to-deep-learning-lecture-3]], [[deep-learning-course-roadmap]] |
+| [[introduction-to-deep-learning]] | Lemmerich | TBD (written, 90 min) | lectures 1–3 + exercise sets 1–4 (+ the professor's own solutions for 1–2) | 30 | [[introduction-to-deep-learning-lecture-1]], [[introduction-to-deep-learning-lecture-2]], [[introduction-to-deep-learning-exercise-1]], [[introduction-to-deep-learning-exercise-2]], [[introduction-to-deep-learning-exercise-3]], [[introduction-to-deep-learning-exercise-4]], [[introduction-to-deep-learning-lecture-3]], [[deep-learning-course-roadmap]] |
 | [[machine-learning-for-cybersecurity]] | Reiser | portfolio | L1 + L2 + L3 + Lab 1 | 13 | [[machine-learning-for-cybersecurity-lecture-1]], [[machine-learning-for-cybersecurity-lecture-2]], [[machine-learning-for-cybersecurity-lecture-3]] |
-| [[mining-software-repositories]] | Herbold | 10.02.2027 / 22.03.2027 (both preliminary) | L0–L8 + exercise sheets 1–5 (no AI solutions by the sheets' instruction) | 19 | [[mining-software-repositories-lecture-0]], [[mining-software-repositories-lecture-1]], [[mining-software-repositories-lecture-2]], [[mining-software-repositories-lecture-3]], [[mining-software-repositories-lecture-4]], [[mining-software-repositories-lecture-5]], [[mining-software-repositories-lecture-6]], [[mining-software-repositories-lecture-7]], [[mining-software-repositories-lecture-8]], [[mining-software-repositories-exercise-1]], [[mining-software-repositories-exercise-2]], [[mining-software-repositories-exercise-3]], [[mining-software-repositories-exercise-4]], [[mining-software-repositories-exercise-5]] |
+| [[mining-software-repositories]] | Herbold | 10.02.2027 / 22.03.2027 (both preliminary) | L0–L8 + exercise sheets 1–5 (all carry a no-AI instruction; the student overruled it for ungraded E5, while E1–4 remain task-only) | 19 | [[mining-software-repositories-lecture-0]], [[mining-software-repositories-lecture-1]], [[mining-software-repositories-lecture-2]], [[mining-software-repositories-lecture-3]], [[mining-software-repositories-lecture-4]], [[mining-software-repositories-lecture-5]], [[mining-software-repositories-lecture-6]], [[mining-software-repositories-lecture-7]], [[mining-software-repositories-lecture-8]], [[mining-software-repositories-exercise-1]], [[mining-software-repositories-exercise-2]], [[mining-software-repositories-exercise-3]], [[mining-software-repositories-exercise-4]], [[mining-software-repositories-exercise-5]] |
 | [[search-based-software-engineering]] | Fraser (lecture) / Feldmeier (exercises) | written or oral, depends on participants — no date stated | L0 organisation + L1 introduction + L2 local search (+ its two lab notebooks) + L3 evolutionary algorithms; no assignment sheets in `raw/` yet (A1 releases 2026-11-10) | 8 | [[search-based-software-engineering-lecture-0]], [[search-based-software-engineering-lecture-1]], [[search-based-software-engineering-lecture-2]], [[search-based-software-engineering-lecture-3]] |
 | [[reverse-and-reengineering]] | Hammer | two dates via Campus Portal (90 points / 90 min) | lectures 1–5 (lecture 3 as `.key` + PDF export) + homework 1–5 | 20 | [[reverse-and-reengineering-lecture-1]], [[reverse-and-reengineering-lecture-2]], [[reverse-and-reengineering-lecture-3]], [[reverse-and-reengineering-lecture-4]], [[reverse-and-reengineering-lecture-5]], [[reverse-and-reengineering-exercise-1]], [[reverse-and-reengineering-exercise-2]], [[reverse-and-reengineering-exercise-3]], [[reverse-and-reengineering-exercise-4]], [[reverse-and-reengineering-exercise-5]] |
 | [[virtual-machines-and-runtime-systems]] | Größlinger | 11.02.2027 / 01.04.2027 | s00–s03 + the `s02` example programs + exercise sheets 1–3 | 16 | [[virtual-machines-and-runtime-systems-lecture-0]], [[virtual-machines-and-runtime-systems-lecture-1]], [[virtual-machines-and-runtime-systems-lecture-2]], [[virtual-machines-and-runtime-systems-lecture-3]], [[virtual-machines-and-runtime-systems-exercise-1]], [[virtual-machines-and-runtime-systems-exercise-2]], [[virtual-machines-and-runtime-systems-exercise-3]] |
@@ -59,9 +59,10 @@ Docker server application deadline of 19 Oct. Nothing from it is in scope for ex
 ## Standing gaps
 
 - **Bitcoin and Cryptocurrencies Technologies** — folder exists in `raw/lectures/`, no files. No page created; nothing to synthesize.
-- **Advanced IT Security** — lectures 0, 0b and 1–3 and exercise sheets 1–3 are ingested. The
-  2026-11-10 continuation covers symmetric ciphers and the one-time pad; public-key cryptography,
-  signatures, key establishment and the later agenda topics remain absent from `raw/`.
+- **Advanced IT Security** — lectures 0, 0b and 1–3 and exercise sheets 1–4 are ingested. Official
+  solutions for sheets 1–3 are recorded; sheet 3's solution PDF includes extra questions not printed
+  in the task sheet. No official solution for sheet 4 is in `raw/`. Public-key cryptography,
+  signatures, key establishment and later agenda topics remain absent from the source material.
 - **Reverse- and Reengineering** — lectures 1–5 and homework 1–5 are ingested. Lecture 5 covers
   decompilation, intermediate representation and structural CFG analysis. Automatic refactoring is
   still promised by the outline but not taught; lecture 4's obfuscation coverage has no lab or sample binary. The
