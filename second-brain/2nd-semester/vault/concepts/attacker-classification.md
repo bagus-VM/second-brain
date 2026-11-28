@@ -1,7 +1,7 @@
 ---
 title: "Attacker Classification: Clever Outsiders, Knowledgeable Insiders, Funded Organisations"
 tags: [concept, ml-security, semester-2, threat-model]
-course: "Machine Learning for Cybersecurity"
+course: "Advanced IT Security"
 source_count: 1
 status: current
 last_updated: 2026-10-19

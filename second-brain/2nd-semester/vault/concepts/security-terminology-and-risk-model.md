@@ -1,7 +1,7 @@
 ---
 title: "Security Terminology and the Risk Model"
 tags: [concept, ml-security, security-basics, semester-2]
-course: "Machine Learning for Cybersecurity"
+course: "Advanced IT Security"
 source_count: 1
 status: current
 last_updated: 2026-10-19

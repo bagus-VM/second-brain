@@ -48,9 +48,7 @@ Exercise 1 (14 Oct 2026) — six tasks
 
 This is not a practice sheet. The lecture slides state that in the exercise classes the student
 "shall try to answer all questions on your own . . . and then present your solutions", so the
-preparation and the presentation are both part of the exercise class. This is the same
-obligation, in a different shape, as the paper presentation in
-[[machine-learning-for-cybersecurity]].
+preparation and the presentation are both part of the exercise class. The obligation is the sheet's own, not the lecture's.
 
 ## Key Concepts at a Glance
 
@@ -118,8 +116,6 @@ and hardware cost are real but are not solved by a distributed algorithm.
 - [[dependable-distributed-systems-lecture-1]] — the lecture this sheet tests.
 - [[dependable-distributed-systems-exercise-2]] — the follow-up sheet.
 - [[dependable-distributed-systems-lecture-2]] — where the models and the clock material live.
-- [[machine-learning-for-cybersecurity]] — the same "present in class" obligation, and the
-  same instructor.
 
 ## Open Questions
 

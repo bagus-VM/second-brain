@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "TBD"
 credits: "TBD"
 language: "English"
-source_count: 11
+source_count: 15
 status: active
-last_updated: 2026-11-10
+last_updated: 2026-11-28
 prerequisites: []
 ---
 
@@ -55,11 +55,13 @@ fault-tolerant, and must be secure. **Main focus: distributed algorithms.**
 11. Distributed coordination services (Zookeeper) and data storage (GFS etc.)
 12. Decentralized self-organizing systems (P2P systems)
 
-Items 1–5 now have lecture material in `raw/`; topics 6–12 are announced but not yet delivered.
+Items 1–7 now have lecture material in `raw/`; topics 8–12 are announced but not yet delivered.
+Lecture 7 covers topics 6 and 7 in one deck — state machine replication and Paxos — and adds the
+passive-replication (primary-backup) design that the plan does not name separately.
 Item 3 was delivered as NTP only — the deck's own section 5, "Other algorithms", has no slides, so
 **PTP is not in the ingested material** despite being promised by this plan. Lecture 5 extends topic
 4 (group communication) into Byzantine reliable broadcast and atomic broadcast, and introduces
-consensus; the semester plan's topic 5 is still forthcoming.
+consensus; the semester plan's topic 5 (consensus and failure detectors) is lecture 6.
 
 ## Lecture Index
 
@@ -78,6 +80,11 @@ Overview pages:
 - [[dependable-distributed-systems-exercise-3]] — Exercise 3 (28 Oct 2026)
 - [[dependable-distributed-systems-exercise-4]] — Exercise 4 (04 Nov 2026)
 - [[dependable-distributed-systems-exercise-5]] — Exercise 5 (11 Nov 2026)
+- [[dependable-distributed-systems-lecture-6]] — Consensus theory (FLP impossibility) and failure detection (Chandra&Toueg hierarchy, ⋄S)
+- [[dependable-distributed-systems-exercise-6]] — Exercise 6 (18 Nov 2026)
+- [[dependable-distributed-systems-lecture-7]] — State machine replication, replica determinism,
+  passive replication, Paxos (quorums, view change, safety/liveness)
+- [[dependable-distributed-systems-exercise-7]] — Exercise 7 (25 Nov 2026)
 
 | # | Topic | Source | Status |
 |---|-------|--------|--------|
@@ -88,12 +95,16 @@ Overview pages:
 | E1 | Official solutions to exercise 1 | `dds26-exercise01-sol.pdf` | cross-checked against the written answer — see below |
 | E2 | Exercise 2: models, logical clocks, fault tolerance | `dds26-exercise02.pdf` | ingested → [[dependable-distributed-systems-exercise-2]] |
 | E2 | Official solutions to exercise 2 | `dds26-exercise02-sol.pdf` | cross-checked against the written answer — see below |
-|| E3 | Exercise 3: clock measurement, CNV simulation, transport choice | `dds26-exercise03.pdf` | solved → [[dependable-distributed-systems-exercise-3]], `study/homework/…/dds-exercise-03-solution.md` |
-|| E3 | Official solutions to exercise 3 | `dds26-exercise03-sol.pdf` | cross-checked; one arithmetic error in official solution 3.3(a) recorded on the answer page |
-|| 4 | Lecture 4: broadcast semantics and algorithms | `Vorlesung/dds2026w-04-bcast.pdf` | ingested → [[dependable-distributed-systems-lecture-4]] |
-|| E4 | Exercise 4: broadcast semantics and algorithms | `dds26-exercise04.pdf` | solved → [[dependable-distributed-systems-exercise-4]] |
-|| 5 | Lecture 5: Byzantine broadcast, atomic broadcast, consensus | `Vorlesung/dds2026w-05-bcast2.pdf` | ingested → [[dependable-distributed-systems-lecture-5]] |
-|| E5 | Exercise 5: consensus, Bracha proof, broadcast costs | `dds26-exercise05.pdf` | solved → [[dependable-distributed-systems-exercise-5]], `study/homework/…/dds-exercise-05-solution.md` |
+| E3 | Exercise 3: clock measurement, CNV simulation, transport choice | `dds26-exercise03.pdf` | solved → [[dependable-distributed-systems-exercise-3]], `study/homework/…/dds-exercise-03-solution.md` |
+| E3 | Official solutions to exercise 3 | `dds26-exercise03-sol.pdf` | cross-checked; one arithmetic error in official solution 3.3(a) recorded on the answer page |
+| 4 | Lecture 4: broadcast semantics and algorithms | `Vorlesung/dds2026w-04-bcast.pdf` | ingested → [[dependable-distributed-systems-lecture-4]] |
+| E4 | Exercise 4: broadcast semantics and algorithms | `dds26-exercise04.pdf` | solved → [[dependable-distributed-systems-exercise-4]] |
+| 5 | Lecture 5: Byzantine broadcast, atomic broadcast, consensus | `Vorlesung/dds2026w-05-bcast2.pdf` | ingested → [[dependable-distributed-systems-lecture-5]] |
+| E5 | Exercise 5: consensus, Bracha proof, broadcast costs | `dds26-exercise05.pdf` | solved → [[dependable-distributed-systems-exercise-5]], `study/homework/…/dds-exercise-05-solution.md` |
+| 6 | Consensus: FLP impossibility, univalent/bivalent configurations, failure detectors, the Chandra&Toueg hierarchy, consensus with ⋄S | `Vorlesung/dds2026w-06-consensus.pdf` | ingested → [[dependable-distributed-systems-lecture-6]] |
+| E6 | Exercise 6: consensus with one pre-start crash and in a synchronous model, failure detectors, rbcast with a perfect vs eventually perfect FD | `dds26-exercise06.pdf` | solved → [[dependable-distributed-systems-exercise-6]], `study/homework/.../dds-exercise-06-solution.md` |
+| 7 | State machine replication (active and passive), replica determinism, atomic broadcast as the ordering layer, Paxos: quorums, view change, safety and liveness | `Vorlesung/dds26w-07-repl-paxos.pdf` | ingested → [[dependable-distributed-systems-lecture-7]] |
+| E7 | Exercise 7: consensus with `S` and `⋄S` (round analysis, two proofs, one counterexample), leader election from `P`, eventual leader election from `⋄P`, Paxos quorum arithmetic | `dds26-exercise07.pdf` | solved → [[dependable-distributed-systems-exercise-7]], `study/homework/.../dds-exercise-07-solution.md` |
 
 ## The official solutions, and what they changed
 
@@ -131,6 +142,9 @@ answer keys. The exercise-3 PDF exposes one clear arithmetic error:
 | [[byzantine-reliable-broadcast]] | Bracha's echo/ready thresholds ensure correct processes accept one common value, all-or-none |
 | [[atomic-broadcast]] | Sequencers, tokens, communication history and consensus are four ways to impose total order |
 | [[consensus]] | Termination, agreement, validity and integrity define the shared-decision problem |
+| [[state-machine-replication]] | Same start plus same command order gives the same state — replicate the order, not the state |
+| [[paxos]] | A leader numbers requests, a majority accepts each number, a new leader must first learn what a majority accepted |
+| [[leader-election]] | Suspicion lists become one name; the detector class decides whether that name may be wrong |
 | [[lamport-logical-clocks]] | A counter per process that orders events without a clock, and only where it must |
 | [[vector-clocks]] | One counter per process: exact causal order, paid for in message size |
 | [[clock-synchronization-problem]] | Physical clocks drift, and a consistent checkpoint is the first thing that breaks |
@@ -151,12 +165,10 @@ answer keys. The exercise-3 PDF exposes one clear arithmetic error:
 | Exercise 2 (21 Oct 2026) | `study/homework/dependable-distributed-systems/dds-exercise-02-solution.md` + `logical-clocks.py` | **run**: Lamport and vector timestamps computed and verified over all 175 linear extensions; **cross-checked** against `dds26-exercise02-sol.pdf` |
 | Exercise 3 (28 Oct 2026) | `study/homework/dependable-distributed-systems/dds-exercise-03-solution.md` + `clock-sync.py` | written, simulated; official solution cross-checked (3.3(a) answer corrected: 04:00, not 05:00) |
 | Exercise 5 (11 Nov 2026) | `study/homework/dependable-distributed-systems/dds-exercise-05-solution.md` | written: coordinator consensus, Bracha Lemmas 2–4, broadcast cost analysis |
+| Exercise 7 (25 Nov 2026) | `study/homework/dependable-distributed-systems/dds-exercise-07-solution.md` + `consensus-rounds.py` | **run**: round table, quorum disjointness and the 7.1(d) counterexample enumerated over all vote patterns; 7.1–7.4 answered |
 
 ## Connections
 
-- [[machine-learning-for-cybersecurity]] — the same instructor, the same chair, the same Stud.IP
-  culture; that course is a portfolio with in-class presentations, this one has a weekly
-  presentation obligation built into the exercise format.
 - [[security-relationship-model]] — the security vocabulary from the Advanced IT Security course,
   which this lecture's dependability taxonomy sits next to.
 - [[cia-triad]] — the Semester 1 availability definition, which this lecture re-derives as a
@@ -187,6 +199,14 @@ answer keys. The exercise-3 PDF exposes one clear arithmetic error:
 - **`exercise2-cnv.py` is referenced by exercise 3 but is not in `raw/`.** Task 3.2 asks for
   modifications to that file, so it can only be answered from an independent implementation — which
   is what `clock-sync.py` does, with the substitution recorded on the sheet.
+- **Lecture 7 names two Paxos variants without expanding them.** "AVS" and "PSB" appear only as
+  column headers in the terminology table on slide 26; PSB is attributable to Kirsch and Amir's
+  *Paxos for System Builders*, AVS to nothing in the extracted text. The deck's own title is
+  "State machine replication and Paxos", not "Replicated Paxos": replication (both active and
+  passive) is half the deck, Paxos the other half.
+- **The Paxos performance slides carry no numbers.** Slides 38–40 (throughput without and with
+  aggregation, latency) are figures; the extraction yields titles only, so Kirsch and Amir's
+  measurements cannot be quoted or checked.
 - **Exam format for this course is still unknown**, unlike Introduction to Deep Learning, where
-  lecture 1 specified a 90-minute written exam. Nothing in the three lectures or three exercise
-  sheets gives a date, a length, a weighting, or whether the exercise presentations count.
+  lecture 1 specified a 90-minute written exam. No lecture or exercise sheet gives a date, a length,
+  a weighting, or whether the exercise presentations count.

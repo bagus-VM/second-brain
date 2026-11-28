@@ -1,0 +1,73 @@
+workbooks
+  exercise_06_01.xlsx :: sheet 'exercise_06_01': 20 data rows, columns ['url', 'coded label']
+  exercise_06_02.xlsx :: sheet 'rater B': 30 data rows, columns ['url', 'issue type (rater B; you)']
+  exercise_06_02.xlsx :: sheet 'rater A': 30 data rows, columns ['url', 'issue type (rater A)']
+
+2.2  20 URLs, 'coded label' column empty in the sheet: 20 unlabelled
+  seed keywords ['vulnerab', 'cve', 'exploit', 'security', 'xss', 'injection', 'attack'] match 15/20 rows: the query is precise about vocabulary, not about meaning
+  jqlang/jq#2496                         issue VULN        [vulnerab,exploit    ] fuzzing found possibly exploitable crashes; asks how to disclose
+  nuxt/nuxt#9284                         issue ADVISORY    [vulnerab,cve        ] table of obsolete sub-dependencies with CVEs
+  bigbluebutton/bigbluebutton#15522      issue HARDENING   [security            ] installer sets no CSP/HSTS/X-Frame-Options
+  balderdashy/sails#6944                 issue VULN        [                    ] response of one request delivered to another user
+  getsentry/sentry-capacitor#234         issue VULN        [security            ] Snyk reports security errors in the plugin, screenshot only
+  vz-risk/VCDB#10072                     issue OUT-OF-SCOPE [                    ] news link inside a breach database, not a software issue
+  hackforla/food-oasis#324               issue HARDENING   [security            ] epic for security requirements, audit, authz review
+  eclipse/jkube#1927                     PR    VULN        [vulnerab,cve        ] PR fixing temp-file information disclosure
+  vz-risk/VCDB#19288                     issue OUT-OF-SCOPE [                    ] news link inside a breach database, not a software issue
+  elastic/cloudbeat#619                  issue TOOLING     [vulnerab            ] make the vulnerability-management scanner scan faster
+  wazuh/wazuh-qa#3498                    PR    TOOLING     [vulnerab            ] PR adding tests for the vulnerability detector
+  raspiblitz/raspiblitz#1681             issue HARDENING   [security            ] asks for a hardening guide for operators
+  wazuh/wazuh-puppet#360                 issue TOOLING     [vulnerab            ] vulnerability-detector provider missing from the puppet module
+  vz-risk/VCDB#13136                     issue OUT-OF-SCOPE [security            ] news link inside a breach database, not a software issue
+  vz-risk/VCDB#15751                     issue OUT-OF-SCOPE [                    ] news link inside a breach database, not a software issue
+  brave/brave-browser#18025              issue OUT-OF-SCOPE [                    ] 37 GB of traffic, i.e. data volume; 'data leak' is a homonym
+  kyma-project/test-infra#6307           issue HARDENING   [security            ] rotate and delete old service-account keys
+  stackrox/scanner#748                   PR    TOOLING     [vulnerab,security   ] PR adding a Rocky Linux advisory feed
+  weaveworks/weave-gitops#1484           issue TOOLING     [security            ] spike on which security scanners to run in CI
+  lyft/presto-gateway#188                PR    VULN        [vulnerab,cve        ] PR fixing temp-file information disclosure
+  round 1 (VULN/ADVISORY/HARDENING): 10 coded, 10 unmatched
+  round 2 adds TOOLING + OUT-OF-SCOPE: 20 coded
+    VULN          5  (25%)  a concrete security weakness in this project's code or configuration, incl. the PR that fixes it
+    ADVISORY      1  (5%)  tracking of vulnerable third-party dependencies / CVEs, no project code touched
+    HARDENING     4  (20%)  request for security practice or feature that is not a defect
+    TOOLING       5  (25%)  security tooling, scanner, detector or CI work; the security artefact is the subject, not a defect
+    OUT-OF-SCOPE  5  (25%)  matched a security keyword but is not this project's security issue at all
+  pull requests in the sheet: 4/20
+  not this project's security issue at all: 5/20
+
+2.3  30 issues, rater B column empty in the sheet; rater A: 7 BUG / 23 NON-BUG
+  IGNITE-3514  A=BUG      B=BUG      CPP: JVM crash on "Failed to start SPI" exception.           | JVM crash on invalid configuration
+  IGNITE-2610  A=NON-BUG  B=BUG      Excessive memory usage in GridCacheTtlManager.               | old entry kept in pendingEntries, memory grows
+  IGNITE-3507  A=NON-BUG  B=NON-BUG  misspelling and broken URL on Ignite features page           | typo and broken link on the website
+  IGNITE-8985  A=NON-BUG  B=BUG      Node segmented itself after connRecoveryTimeout              | node segments itself although GC pause < failure timeout
+  IGNITE-4828  A=NON-BUG  B=NON-BUG  Improve the distribution of keys within partitions           | asks to improve key distribution, current behaviour as designed
+  IGNITE-18460 A=NON-BUG  B=NON-BUG  [ducktests] Bump python packages and LATEST ignite versions  | bump test dependencies
+  IGNITE-12540 A=NON-BUG  B=NON-BUG  Update versions of vulnerable dependencies                   | bump dependencies to drop CVEs
+  IGNITE-9923  A=NON-BUG  B=NON-BUG  Fix unused imprts according to inspections profile           | remove unused imports
+  IGNITE-8507  A=NON-BUG  B=NON-BUG  SQL: Print a warning if SQL index inline size is not suffici | add a warning, new behaviour
+  IGNITE-14204 A=BUG      B=BUG      cpp thin client transaction :Transaction with id 1 not found | 'transaction with id 1 not found' when it exists
+  IGNITE-6086  A=NON-BUG  B=NON-BUG  SQL: Create own parser for DDL and control statements        | write an own DDL parser
+  IGNITE-6747  A=NON-BUG  B=NON-BUG  Use _HOST instead of FDQN when configuring principal for Igf | use _HOST instead of FQDN, usability change
+  IGNITE-1980  A=BUG      B=BUG      Download button is available on empty Summary page           | download on empty page throws 'cluster is undefined'
+  IGNITE-15390 A=NON-BUG  B=NON-BUG  Info on free-lists omitted from Memory Architecture section  | documentation lost a section
+  IGNITE-9000  A=NON-BUG  B=NON-BUG  [Test Failed] IgniteServiceReassignmentTest.testZombieAssign | flaky test only, no product behaviour reported
+  IGNITE-19329 A=BUG      B=BUG      Tx. POSITIVE_INF inside SortedIndexLocker is not unique acro | shared POSITIVE_INF constant locks across partitions
+  IGNITE-9978  A=NON-BUG  B=NON-BUG  [ML] Implement Compound Naive Bayes classifier               | implement a classifier
+  IGNITE-13872 A=NON-BUG  B=NON-BUG  Hardcoded retry timeout in ZookeeperClient                   | hardcoded timeout should be computed
+  IGNITE-1490  A=BUG      B=BUG      Memory leaks during load testing (+ nearcache)               | memory leak and selector exception under load
+  IGNITE-6007  A=NON-BUG  B=NON-BUG  GridCacheBinaryObjectMetadataExchangeMultinodeTest.testSeque | intermittent NPE in a test, test-only report
+  IGNITE-13578 A=NON-BUG  B=NON-BUG  Update ignite-kafka dependencies to get rid of reported CVEs | update Kafka dependencies for CVEs
+  IGNITE-13424 A=NON-BUG  B=NON-BUG  Ignite Sink Task issue in Kafka integration                  | remove support missing in the sink, a missing feature
+  IGNITE-1792  A=NON-BUG  B=NON-BUG  ContinuousProcessor should use ALWAYS_TRUE predicate instead | use ALWAYS_TRUE instead of null for compatibility
+  IGNITE-5560  A=NON-BUG  B=NON-BUG  A failed service must be redeployed when possible            | should redeploy failed services, new behaviour
+  IGNITE-12371 A=NON-BUG  B=NON-BUG  Explicit method for starting client nodes                    | add a helper to the test framework
+  IGNITE-19212 A=NON-BUG  B=NON-BUG  ODBC 3.0: Implement basic query execution                    | implement ODBC query execution
+  IGNITE-8757  A=BUG      B=BUG      idle_verify utility doesn't show both update counter and has | idle_verify hides one of two conflict classes
+  IGNITE-2387  A=NON-BUG  B=NON-BUG  Ignite puzzle picture on readme.io has broken size in Firefo | image size broken on the docs site
+  IGNITE-15311 A=NON-BUG  B=NON-BUG  Broken links on download page                                | broken links on the download page
+  IGNITE-14281 A=BUG      B=BUG      Calcite. Colocated tables are considered non colocated       | co-located tables reported as non co-located
+
+  contingency: BUG/BUG 7, BUG/NON-BUG 0, NON-BUG/BUG 2, NON-BUG/NON-BUG 21
+  agreement 28/30 = 0.9333; expected by chance 0.6067; Cohen's kappa = 0.831; PABAK = 0.867
+  Krippendorff's alpha (nominal, expected disagreement 0.6023) = 0.889; alpha-kappa = +0.059
+  disagreements: ['IGNITE-2610 (A=NON-BUG, B=BUG)', 'IGNITE-8985 (A=NON-BUG, B=BUG)']

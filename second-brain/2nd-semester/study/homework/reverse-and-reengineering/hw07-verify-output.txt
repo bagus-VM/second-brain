@@ -1,0 +1,90 @@
+========================================================================
+Q1  z=&x; w=&a; if (a>b) { *z=&a; y=&b; } else { x=&b; y=w; }
+------------------------------------------------------------------------
+Andersen constraints:
+  pt(z) >= {&x}
+  pt(w) >= {&a}
+  pt(t1) >= {&a}
+  for every l in pt(z): pt(l) >= pt(t1)
+  pt(y) >= {&b}
+  pt(x) >= {&b}
+  pt(y) >= pt(w)
+Andersen fixed point after 2 sweeps:
+  pt(a) = {}
+  pt(b) = {}
+  pt(x) = {a, b}
+  pt(y) = {a, b}
+  pt(z) = {x}
+  pt(w) = {a}
+  pt(t1) = {a}
+Steensgaard: 3 unions
+  pt(a) = {}
+  pt(b) = {}
+  pt(x) = {a, b}
+  pt(y) = {a, b}
+  pt(z) = {t1, x}
+  pt(w) = {a, b}
+  pt(t1) = {a, b}
+========================================================================
+Q2  a=&c; c=&b; b=&a; b=a; *b=c; d=*a;
+------------------------------------------------------------------------
+Andersen constraints:
+  pt(a) >= {&c}
+  pt(c) >= {&b}
+  pt(b) >= {&a}
+  pt(b) >= pt(a)
+  for every l in pt(b): pt(l) >= pt(c)
+  for every l in pt(a): pt(d) >= pt(l)
+Andersen fixed point after 3 sweeps:
+  pt(a) = {b, c}
+  pt(b) = {a, b, c}
+  pt(c) = {b}
+  pt(d) = {a, b, c}
+Steensgaard: 3 unions
+  pt(a) = {a, b, c, d}
+  pt(b) = {a, b, c, d}
+  pt(c) = {a, b, c, d}
+  pt(d) = {a, b, c, d}
+========================================================================
+Q3  a=alloc; while (1==1) { b=&a; a=b; }
+------------------------------------------------------------------------
+Andersen constraints:
+  pt(a) >= {alloc-1}
+  pt(b) >= {&a}
+  pt(a) >= pt(b)
+Andersen fixed point after 2 sweeps:
+  pt(a) = {a, alloc-1}
+  pt(b) = {a}
+  pt(alloc-1) = {}
+Steensgaard: 2 unions
+  pt(a) = {a, alloc-1, b}
+  pt(b) = {a, alloc-1, b}
+  pt(alloc-1) = {a, alloc-1, b}
+========================================================================
+deck slide 10  p=alloc; x=y; x=z; *p=z; p=q; q=&y; x=*p; p=&z;
+------------------------------------------------------------------------
+Andersen constraints:
+  pt(p) >= {alloc-1}
+  pt(x) >= pt(y)
+  pt(x) >= pt(z)
+  for every l in pt(p): pt(l) >= pt(z)
+  pt(p) >= pt(q)
+  pt(q) >= {&y}
+  for every l in pt(p): pt(x) >= pt(l)
+  pt(p) >= {&z}
+Andersen fixed point after 3 sweeps:
+  pt(p) = {alloc-1, y, z}
+  pt(q) = {y}
+  pt(x) = {}
+  pt(y) = {}
+  pt(z) = {}
+  pt(alloc-1) = {}
+Steensgaard: 4 unions
+  pt(p) = {alloc-1, x, y, z}
+  pt(q) = {alloc-1, x, y, z}
+  pt(x) = {}
+  pt(y) = {}
+  pt(z) = {}
+  pt(alloc-1) = {}
+========================================================================
+ALL CHECKS PASSED

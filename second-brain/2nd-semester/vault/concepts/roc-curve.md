@@ -1,7 +1,7 @@
 ---
 title: "ROC Curve and AUC"
 tags: [concept, ml-security, semester-2, evaluation]
-course: "Machine Learning for Cybersecurity"
+course: "Introduction to Deep Learning"
 source_count: 1
 status: current
 last_updated: 2026-10-20

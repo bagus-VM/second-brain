@@ -56,7 +56,7 @@ Exercise Sheet 1, Topic 2(c): an online examination system with three profiles �
 - [[security-relationship-model]] — the assets, threats and safeguards vocabulary of the worked example.
 - [[defense-in-depth]] — the layered reading of the eleven approaches.
 - [[virtual-machines-and-runtime-systems]] — where virtualization as a security approach is studied in depth.
-- [[machine-learning-for-cybersecurity]] — the home of anomaly detection as a security mechanism.
+- [[ml-for-security-domains]] — the home of anomaly detection as a security mechanism.
 - [[advanced-it-security-exercise-1]] — Topic 2, the source of the examination scenario.
 
 ## Open Questions

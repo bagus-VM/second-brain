@@ -110,8 +110,6 @@ The full worked solution, with every number produced and finite-difference-check
   promise "next week: gradient descent in more detail". This is that week.
 - [[introduction-to-deep-learning-lecture-2]] — the foundations-of-ML lecture that introduced
   the metrics this sheet computes.
-- [[machine-learning-for-cybersecurity-lecture-3]] — the same metric family (precision, recall,
-  F1, ROC) from the other course; the definitions agree.
 - [[classification-metrics]], [[multiclass-evaluation-and-macro-averaging]],
   [[regression-evaluation-metrics]] — the concept pages behind tasks 2–4.
 - [[gradient-descent-step-mechanics]], [[derivatives-cheat-sheet]] — the concept pages behind

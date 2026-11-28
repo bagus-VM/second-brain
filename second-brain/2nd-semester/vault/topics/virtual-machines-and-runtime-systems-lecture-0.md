@@ -4,13 +4,15 @@ tags: [topic, virtual-machines, semester-2]
 course: "Virtual Machines and Runtime Systems"
 source_count: 1
 status: current
-last_updated: 2026-10-30
+last_updated: 2026-11-21
 prerequisites: []
 ---
 
 ## One-line Summary
-The seven-slide organizational deck: lecturer, rooms, the two exam dates, the lecture's full
+The seven-slide organizational deck: lecturer, rooms, the exam dates, the lecture's full
 contents map, the tutorial language policy (C/C++, maybe Rust), and the one course textbook.
+Re-downloaded 2026-11-21: the file `s00.pdf` now names **two** dates for the first exam
+(11.02.2027 and 18.02.2027); everything else in the deck is byte-identical in text.
 
 ## Core Map
 
@@ -24,6 +26,7 @@ s00.pdf — Organizational Matters (Dr. Armin Größlinger, WS 2026/27)
 │   └── Tutorial: Wednesdays 12:15–13:45, (IM) HS 12
 ├── Examination: written
 │   ├── 1st exam: Thursday, 11.02.2027, 14:00–15:30
+│   ├──           Thursday, 18.02.2027, 14:00–15:30  (added 2026-11-21)
 │   ├── 2nd exam: Thursday, 01.04.2027, 14:00–15:30
 │   ├── 90 minutes; rooms via Stud.IP
 │   └── register in time via Campus Portal
@@ -64,8 +67,9 @@ s00.pdf — Organizational Matters (Dr. Armin Größlinger, WS 2026/27)
 
 ## Exam-Relevant Points
 
-1. **Two exam dates, both Thursday 14:00–15:30**: **11.02.2027** and **01.04.2027**, 90 minutes
-   each, rooms announced in Stud.IP.
+1. **Three exam dates, all Thursday 14:00–15:30**: the **1st exam is offered on 11.02.2027
+   *and* 18.02.2027**, the **2nd exam on 01.04.2027**; 90 minutes each, rooms announced in
+   Stud.IP.
 2. **Registration via Campus Portal is mandatory and time-bound** — the one instruction the
    deck underlines.
 3. **The contents slide is the scope map**: everything from abstraction/virtualization to
@@ -86,6 +90,9 @@ s00.pdf — Organizational Matters (Dr. Armin Größlinger, WS 2026/27)
 
 ## Open Questions
 
+- **The deck now lists two dates for the 1st exam without saying what the second one is for** —
+  parallel sittings, a split by group, or a first attempt plus a retake. The distinction (which
+  date binds which students) is not stated in the ingested material; check Stud.IP.
 - The deck names **no attendance policy and no grading split** (exam only vs tutorials counted)
   — nothing here settles how much the exercises weigh.
 - "Maybe Rust" in the tutorials is never resolved in the material seen so far.

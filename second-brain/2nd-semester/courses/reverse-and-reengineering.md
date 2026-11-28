@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "two dates via Campus Portal; Term 1 window 08.02.–05.03.2027 (sign-up 16.11.–15.12.2026), Term 2 window 22.03.–09.04.2027 (sign-up 01.03.–18.03.2027)"
 credits: "6 ECTS"
 language: "English"
-source_count: 10
+source_count: 14
 status: active
-last_updated: 2026-11-12
+last_updated: 2026-11-28
 prerequisites: ["Compiler construction or software analysis (lexing, parsing, intermediate representation)"]
 ---
 
@@ -102,6 +102,10 @@ Overview pages:
 - [[reverse-and-reengineering-exercise-4]] — Homework 4 (10.11.2026): a pointer-based swap recovered
   from x86-64, and control-flow flattening of a `while` loop with its flattened CFG
 - [[reverse-and-reengineering-exercise-5]] — Homework 5 (17.11.2026): call-stack tracing and CFG structuring
+- [[reverse-and-reengineering-lecture-6]] — Static program analysis: TIP, AST/CFG, over-approximation, points-to and Andersen's constraints
+- [[reverse-and-reengineering-lecture-7]] — Pointer analysis: normalisation, the cubic bitvector solver, Steensgaard's unification, control-flow analysis
+- [[reverse-and-reengineering-exercise-6]] — Homework 6 (24.11.2026): identifier normalisation, pointer normalisation, address-taken and Andersen constraints
+- [[reverse-and-reengineering-exercise-7]] — Homework 7 (01.12.2026): Andersen vs Steensgaard on three snippets, solved and verified
 
 | # | Topic | Source | Status |
 |---|-------|--------|--------|
@@ -115,6 +119,10 @@ Overview pages:
 | H4 | Homework 4 — `void decode(long *xp, long *yp)` recovered from x86-64 assembly; control-flow flattening of `bar` plus its flattened CFG | `hw04.pdf` | ingested → [[reverse-and-reengineering-exercise-4]] |
 | 5 | Decompilation: intermediate representation, structural analysis, region matching and iterative refinement | `05-decompilation.pdf` (23 slides) | ingested → [[reverse-and-reengineering-lecture-5]] |
 | H5 | Program stack and goto-based CFG reconstruction; sheet is not for submission | `hw05.pdf` | task overview → [[reverse-and-reengineering-exercise-5]] |
+| 6 | Static program analysis: motivation, soundness/completeness, Rice's theorem, over-approximation, TIP, AST and CFG, points-to analysis and Andersen's constraints | `06-static_analysis.pdf` (35 slides) | ingested → [[reverse-and-reengineering-lecture-6]] |
+| H6 | Identifier normalisation, pointer normalisation into canonical forms, address-taken points-to sets, Andersen constraint generation | `hw06.pdf` | task note → [[reverse-and-reengineering-exercise-6]] + `study/homework/.../hw06.md`; sheet is not for submission |
+| 7 | Pointer analysis: normalisation into six forms, the cubic DAG/bitvector solver, cycle collapsing, Steensgaard's unification, control-flow analysis and the interprocedural CFG | `07-Pointer_Analysis.pdf` (43 slides) | ingested → [[reverse-and-reengineering-lecture-7]] |
+| H7 | Andersen's and Steensgaard's analyses on three snippets: constraints, solutions, efficiency, precision | `hw07.pdf` (2 pages, dated 01.12.2026) | task note + worked solutions → [[reverse-and-reengineering-exercise-7]] + `study/homework/.../hw07.md`; sheet is not for submission |
 
 ## Concept Pages
 
@@ -140,6 +148,8 @@ Overview pages:
 | [[dynamic-code-rewriting]] | Code that is not in the binary: runtime generation, self-modifying code, and unsetting W^X |
 | [[decompilation]] | A source-like reconstruction of binary behavior, limited by information discarded or transformed by compilation |
 | [[structural-analysis-decompilation]] | CFG region matching and edge refinement recover structured branches and loops |
+| [[pointer-normalization]] | Six canonical pointer statements plus temporaries, so constraint generation needs one case per shape |
+| [[cubic-constraint-solver]] | Include-constraints as a DAG of bitvectors with SCC merging; the `O(n^3)` machine behind Andersen's analysis |
 
 ## Homework
 
@@ -195,3 +205,13 @@ the problems and bring your solutions to the tutorials for discussion."
   together, which contradicts a fixed sheet-with-questions model; the two sheets in `raw/` are
   practice material with no submission channel.
 - **Whether the 90 points / 90 minutes split into a fixed number of questions** is not stated.
+- **Lecture 7's agenda still outruns its deck.** The pointer-analysis slides promise Steensgaard's
+  analysis, control-flow analysis, interprocedural points-to, null-pointer analysis and flow-sensitive
+  points-to analysis; the deck delivers the first three and stops at the interprocedural CFG, so
+  interprocedural points-to, null-pointer and flow-sensitive points-to are still untaught.
+- **`07-Pointer_Analysis.pdf` is damaged by symbol-font extraction.** Slide 11's definition of `pt(X)`
+  loses the `α` in both places, slide 27's `X = *Y` and `*X = Y` rows lose the `α` and the distinguished
+  term variable, slide 19 lists the tokens as `{&a, &y, &z}` while its own first constraint adds
+  `&alloc-1` (and `p`'s first bit is set), and slide 28's Steensgaard caption prints
+  `pt(p) = pt(q) = {alloc-1, y, z}` while the figure's unification result — recomputed, and correct —
+  is `{alloc-1, x, y, z}`.

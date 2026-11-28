@@ -144,7 +144,6 @@ the whole justification for the extra $N-1$ numbers in every message.
 - [[lamport-logical-clocks]] and [[vector-clocks]] — the two algorithms the sheet makes you run.
 - [[synchronous-vs-asynchronous-models]] — the model distinction behind 2.1.
 - [[failure-models]] — the taxonomy behind 2.2.
-- [[machine-learning-for-cybersecurity]] — the same weekly "present in class" obligation.
 
 ## Open Questions
 

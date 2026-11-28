@@ -112,8 +112,6 @@ Lecture 1 — Organisation, Introduction
 - [[dependable-distributed-systems]] — the course page.
 - [[dependable-distributed-systems-lecture-2]] — the models, time, and logical clocks.
 - [[dependable-distributed-systems-exercise-1]] — the exercise sheet that tests this lecture.
-- [[machine-learning-for-cybersecurity]] — the same instructor and the same "present in class"
-  obligation, in portfolio form.
 - [[cia-triad]] — the Semester 1 page on availability as a security property; this lecture
   re-derives availability as a quantitative ratio.
 - [[security-relationship-model]] — the Advanced IT Security vocabulary, which shares the

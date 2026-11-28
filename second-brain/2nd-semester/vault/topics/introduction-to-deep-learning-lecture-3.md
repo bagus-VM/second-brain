@@ -129,9 +129,6 @@ Lecture 3 — Single-Layer Neural Networks (63 slides)
 - [[introduction-to-deep-learning-exercise-3]] — the same material done by hand (evaluation metrics
   and gradient descent), so the exercise and the lecture reinforce each other.
 - [[deep-learning-course-roadmap]] — lecture 3's place in the fifteen-week plan.
-- [[machine-learning-for-cybersecurity-lecture-3]] — Reiser's course reaches logistic regression by
-  a different route (ROC and metrics first); the two treatments are complementary rather than
-  duplicates.
 - [[polynomial-regression-and-overfitting]], [[double-descent]] — lecture 2's generalisation
   material, which assumes the fitting machinery built here.
 - Lecture 4 does not exist in the vault yet: multi-layer networks, backpropagation and

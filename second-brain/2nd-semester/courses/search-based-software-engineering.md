@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "written or oral, depends on number of participants; no date stated in the ingested material"
 credits: "not stated in the ingested material"
 language: "English"
-source_count: 8
+source_count: 12
 status: active
-last_updated: 2026-11-07
+last_updated: 2026-11-28
 prerequisites: ["profound knowledge of Java", "software testing practice (JUnit 5, Mockito)", "version control with git", "basic algorithm and complexity theory (P, NP)"]
 ---
 
@@ -124,6 +124,11 @@ Overview pages:
   and the statistics for evaluating search algorithms
 - [[search-based-software-engineering-lecture-3]] — evolutionary algorithms: the biology deck, then
   evolution strategies and genetic algorithms in the lab
+- [[search-based-software-engineering-lecture-4]] — evolutionary algorithms part 2: representation,
+  selection, crossover and mutation operators, population topology, memetic algorithms, and the
+  software-module-clustering case study
+- [[search-based-software-engineering-lecture-5]] — multi-objective optimisation, part 1: the next
+  release problem, weighted sum and ε-constraint, Pareto optimality, NSGA-II, GD/IGD and hypervolume
 
 | # | Topic | Source | Status |
 |---|-------|--------|--------|
@@ -137,6 +142,10 @@ Overview pages:
 | 3b | Evolutionary algorithms lab | `Vorlesung/4_EvolutionaryAlgorithms_Jupyter_Part1.pdf` (48 pages) | ingested → [[search-based-software-engineering-lecture-3]] |
 | — | Link to the notebook repository | `Vorlesung/GitHub_repository_with_Jupyter_Notebook_sources.url` | a Stud.IP redirect to the GitHub repo, not a document |
 | A1–A4 | Assignment sheets | — | **not in `raw/`** — A1 releases 2026-11-10 |
+| 4 | Evolutionary algorithms part 2: representation, selection (tournament/roulette/rank/uniform), crossover and mutation operators, populations, cellular and island models, memetic algorithms, module clustering | `Vorlesung/5_EvolutionaryAlgorithms_Part2.pdf` | ingested → [[search-based-software-engineering-lecture-4]] |
+| 4b | Evolutionary algorithms lab, part 2: the operator and topology experiments on One Max, the hurdle problem and the email MDG | `Vorlesung/5_EvolutionaryAlgorithms_Jupyter_Part2.pdf` (55 pages) | ingested → [[search-based-software-engineering-lecture-4]] |
+| 5 | Multi-objective optimisation, part 1: next release problem, weighted sum, ε-constraint, Pareto optimality, NSGA-II, GD/IGD, hypervolume | `Vorlesung/6_MultiObjectiveOptimisation_Part1.pdf` (41 pages) | ingested → [[search-based-software-engineering-lecture-5]] |
+| 5b | Multi-objective lab, part 1: NRP on 140 requirements, fixed-weight GA vs NSGA-II over 30 runs, IGD and hypervolume, budget selection | `Vorlesung/6_MultiObjectiveOptimisation_Jupyter_Part1.pdf` (40 pages) | ingested → [[search-based-software-engineering-lecture-5]] |
 
 ## Concept Pages
 
@@ -150,6 +159,10 @@ Overview pages:
 | [[simulated-annealing]] | Accept worse moves with p = min(1, e^(−ΔE/T)) and cool on a schedule |
 | [[evolutionary-algorithm]] | Population, selection, recombination, mutation — the (μ/ρ ± λ) family |
 | [[search-algorithm-evaluation]] | Random runs make distributions: test, size the effect, correct the family |
+| [[pareto-optimality]] | Dominance and fronts as a partial order; the average hides weights |
+| [[multi-objective-optimisation]] | Weighted sum vs ε-constraint, and the NRP formulation they reduce |
+| [[nsga-ii]] | Rank first, crowding distance second, elitism; `O(MN²)` sorting |
+| [[generational-distance-and-igd]] | Scoring a front: GD, IGD, hypervolume, normalisation |
 
 ## Homework
 
@@ -169,8 +182,6 @@ implementation stays theirs.
 - [[mining-software-repositories]] — the sibling course: MSR measures software artifacts, SBSE
   optimises them; both insist on statistics over anecdotes (Herbold's and Fraser's methods
   lectures cover overlapping tests).
-- [[machine-learning-for-cybersecurity]] — another course where a proxy metric stands in for the
-  real objective, and where a single run of a stochastic method proves nothing.
 - [[reverse-and-reengineering]] — shares the Herbold/Fraser chair's taste for tool-driven work
   (Artemis, Maven, JUnit), and its notion of program structure is what test-case prioritisation
   operates on.
@@ -196,5 +207,7 @@ implementation stays theirs.
   when this material was ingested.
 - **Deck 3 ("Part 2" of local search) is a strict subset of deck 2** — whether it was a separate
   session or a re-export is not stated in the files.
-- **Lecture 4 onward (multi-objective optimisation, NSGA-II) is not in `raw/`** although A2 depends
-  on NSGA-II, so assignment 2 currently has no supporting slide material in the vault.
+- **Lecture 5 onward (multi-objective optimisation) is only half in `raw/`.** Part 1 (Pareto
+  optimality, NSGA-II, GD/IGD, hypervolume) is ingested as
+  [[search-based-software-engineering-lecture-5]], which is what A2 depends on; the second
+  multi-objective deck (constraints, other MOEAs) is not in `raw/`.

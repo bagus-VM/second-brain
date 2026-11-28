@@ -118,8 +118,6 @@ Chapter 1 — Introduction and Foundations
 - [[mining-software-repositories-lecture-7]] — the methods chapter that fills the analysis cell.
 - [[evidence-based-software-engineering]] — the medicine analogy and the three evidence methods.
 - [[msr-tool-building]] — the four-step approach for the "tools" output.
-- [[machine-learning-for-cybersecurity]] — the other course where repository-derived data trains
-  models, and where the same presenters insist on class presentation.
 
 ## Open Questions
 

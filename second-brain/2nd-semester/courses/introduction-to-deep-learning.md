@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "TBD"
 credits: "TBD"
 language: "English"
-source_count: 13
+source_count: 16
 status: active
-last_updated: 2026-11-14
+last_updated: 2026-11-28
 prerequisites: []
 ---
 
@@ -57,6 +57,9 @@ Overview pages:
 - [[introduction-to-deep-learning-exercise-3]] — Exercise 3: evaluation metrics and gradient descent
 - [[introduction-to-deep-learning-exercise-4]] — Exercise 4: computation graphs and backpropagation
 - [[introduction-to-deep-learning-exercise-1]] — Python on-ramp
+- [[introduction-to-deep-learning-lecture-4]] — Lecture 4: the XOR problem, multilayer perceptrons, expressivity and backpropagation
+- [[introduction-to-deep-learning-lecture-5]] — Lecture 5: output heads and losses, activation functions, preprocessing and initialisation, optimisers, regularisation
+- [[introduction-to-deep-learning-test-1]] — Test 1 (Winter 2026/27), worked and cross-checked against the official solutions
 - [[deep-learning-course-roadmap]] — the whole 15-week schedule
 
 | # | Topic | Source | Status |
@@ -72,6 +75,9 @@ Overview pages:
 | E2 | Coding homework: polynomial regression | `02-hw-intro-pytorch-tasks.ipynb` | solved and **run** → [[polynomial-regression-and-overfitting]] |
 | E3 | Evaluation metrics and gradient descent, pen-and-paper | `03-homework.pdf` + `derivatives_cheat_sheet.pdf` | solved and numerically checked → `study/homework/introduction-to-deep-learning/idl-exercise-03-solution.md` |
 | E4 | Computation graphs, backpropagation and scalar automatic differentiation | `04-homework.pdf` + `04_hw_tasks.ipynb` | solved; graph gradients checked and notebook implemented and run → [[introduction-to-deep-learning-exercise-4]] |
+| L4 | Multilayer perceptrons I: the XOR problem and linear separability, MLP architecture, expressivity and the universal approximation theorem, backpropagation through a 2-2-1 network | `04_multi_layer_nns_1.pdf` | ingested → [[introduction-to-deep-learning-lecture-4]] |
+| L5 | Multilayer feedforward networks II: output layers and losses (regression, learned-scale uncertainty, mixture density, cross-entropy and softmax), activation functions, preprocessing and initialisation, optimisers, capacity and regularisation, monitoring, batch normalisation | `05_multi_layer_nns_2.pdf` | ingested → [[introduction-to-deep-learning-lecture-5]], [[uncertainty-estimation-with-gaussian-outputs]], [[mixture-density-networks]], [[regularization-for-deep-networks]] |
+| T1 | Test 1: k-fold vs single split, ReLU6 forward pass and MSE, a computation graph, two gradient-descent steps, a PyTorch training-loop bug | `06-test1/test1.pdf` + `test1-solutions.pdf` | solved and numerically checked → [[introduction-to-deep-learning-test-1]] |
 
 ## The Exam Is Now Specified
 
@@ -158,6 +164,44 @@ single-layer-networks material will assume this lecture's formulas are already k
 The 12 concept pages this lecture produced are listed on
 [[introduction-to-deep-learning-lecture-2]].
 
+## Lecture 5 — what it adds
+
+The second half of the multilayer block, and the one that decides whether a network trains at all. It is
+not new architecture; it is the plumbing around it.
+
+- **§5.1 output layer and loss** is a single table of heads: maximum likelihood → Gaussian → L2,
+  Laplace → L1, a learned scale `g_w(x)` → aleatoric uncertainty, `M` weighted components → mixture
+  density, sigmoid → BCE, softmax → CE. The classification half already had a page before this deck
+  arrived ([[softmax-and-categorical-cross-entropy]]); the regression half did not, and now has
+  [[uncertainty-estimation-with-gaussian-outputs]] and [[mixture-density-networks]].
+- **§5.2 activation functions** closes four open questions left by lecture 3's
+  [[activation-functions]]: tanh's formula, ReLU/Leaky/PReLU/ELU definitions, the two *named* sigmoid
+  problems, and a selection heuristic ("ReLU by default").
+- **§5.3–5.4 initialisation and optimisers**: the three-picture variance argument, Xavier `1/D_in` vs
+  He `2/D_in`, then momentum, Nesterov, RMSProp and Adam.
+- **§5.5–5.7 capacity and regularisation**: L2 as weight decay, L1 as sparsity, early stopping,
+  ensembles, dropout, augmentation — collected on [[regularization-for-deep-networks]].
+- **§5.8–5.9** are four learning-curve diagnoses and two batch-norm slides. The deck ends there, without
+  a summary.
+
+Two structural notes. The deck cites Geiger's L04/L05/L06, so it compresses what was three lectures at
+Tübingen into one. And there is a stray slide (93, "Network Computations as Matrix Operations") inside
+the regularisation section that belongs to no argument on either side of it.
+
+## Test 1
+
+`06-test1` sits in the exercise folder because it is an in-class test run by the exercise team, not a
+lecture: 21 points, five questions, 2026/27. It is the first concrete sample of the course's exam style
+— arithmetic rather than proof, one PyTorch bug, no softmax and no output-head material beyond a bounded
+activation. The worked page with every number recomputed and the official solutions audited is
+[[introduction-to-deep-learning-test-1]]; it found one real error in the official answer to question 3
+(the computation graph's final sum uses `x²` instead of `x²z³`, which evaluates to `40.0000061` where
+the function is `144.000006`).
+
+The same folder ships `student_lecture_notes.pdf` (Tübingen), which the coordinator's `README.txt`
+describes as a reference "wiki/primer" for gaps — *"We don't expect you to work through this
+document!"* — after some students reported feeling left behind. It is not ingested.
+
 ## Open Questions
 
 - The exam **date** is not in the material (the format and length are, as of lecture 1). The exam
@@ -176,3 +220,18 @@ The 12 concept pages this lecture produced are listed on
 - Exercise 1's material said the course covers "the first (!) and last (!) lecture" for the exam
   before lecture 1 had even been read; that is now confirmed by the lecture slides themselves.
 - Exercise sessions 3 and 4 are now in `raw/` and ingested. Later exercise sheets are not present yet; the provisional course roadmap does not fix the contents or dates after the listed sessions.
+- **The exercise schedule is now three lectures ahead of the lecture schedule.** The exercise sheet's
+  week 6 "Loss functions", week 7 "Activation functions, parameter initialization" and week 8
+  "Improving training with optimizers and regularization" are §5.1, §5.2/§5.3 and §5.4–5.7 of the
+  *single* lecture-5 deck. So the offset noted above is not a one-week slip: three exercise weeks map
+  onto one lecture. Whether the exercise sessions will actually lag the lectures by that much is not
+  stated.
+- **The official Test 1 solutions contain one arithmetic error and no erratum exists in `raw/`.** The
+  question-3 computation graph sums `x²` instead of `x²z³`; at `(2, −1, 3)` that evaluates to
+  `40.0000061` against a true `f = 144.000006`. Whether the mark scheme was corrected is not in the
+  material — see [[introduction-to-deep-learning-test-1]].
+- **The Tübingen `student_lecture_notes.pdf` in `06-test1/` is unread.** The README calls it an optional
+  primer ("we don't expect you to work through this document"), so it is not in the vault; it remains the
+  only unused source in the course's `raw/` tree.
+- **Lecture 5 ends without a summary slide** and §5.9 (batch normalisation) is two slides: one idea, one
+  results plot, no derivation. How much of batch norm the exam can ask for is not stated.

@@ -1,7 +1,7 @@
 ---
 title: "Classification Metrics: Accuracy, Precision, Recall, F1"
 tags: [concept, ml-security, semester-2, evaluation]
-course: "Machine Learning for Cybersecurity"
+course: "Introduction to Deep Learning"
 source_count: 2
 status: current
 last_updated: 2026-10-20
@@ -51,7 +51,7 @@ The harmonic mean is background mathematics: it is dominated by the smaller valu
 | **4-R2L** | 14262 | 27 | 1 | 634 | 1265 | 0.078 |
 | **Precision** | 0.521 | 0.682 | 1.000 | 0.045 | 0.631 | |
 
-The diagonal is not the whole story. `2-DoS` is nearly perfect (precision 1.000, recall 0.822) because 188,984 of its samples land correctly, but `3-U2R` and `4-R2L` are almost undetectable (recall 0.175 and 0.078) and `4-R2L` is usually mistaken for `0-normal` (14,262 cases). A single overall accuracy over this matrix would be dominated by `2-DoS` and would hide both rare-class failures. This is the same imbalance argument as the credit-card example, one level up: see [[machine-learning-for-cybersecurity-lecture-3]].
+The diagonal is not the whole story. `2-DoS` is nearly perfect (precision 1.000, recall 0.822) because 188,984 of its samples land correctly, but `3-U2R` and `4-R2L` are almost undetectable (recall 0.175 and 0.078) and `4-R2L` is usually mistaken for `0-normal` (14,262 cases). A single overall accuracy over this matrix would be dominated by `2-DoS` and would hide both rare-class failures. This is the same imbalance argument as the credit-card example, one level up: see [[ml-pipeline-scikit-learn]].
 
 ## Key Properties
 
@@ -104,7 +104,7 @@ with
 weighted avg     0.9992    0.9992    0.9992     56962
 ```
 
-The support is identical to the slides' (56,864 / 98, total 56,962), so the two runs used the same split and the same test set. The notebook's run is better on *every* metric — accuracy 0.9992 vs 0.9989, precision 0.848 vs 0.787, recall 0.684 vs 0.490, F1 0.757 vs 0.604 — so they are not the same fit. **The discrepancy is unexplained**: neither the slides nor the notebook states a cause, and none is asserted here. It is recorded as an open question; the full notebook walkthrough is [[lab-1-basics]].
+The support is identical to the slides' (56,864 / 98, total 56,962), so the two runs used the same split and the same test set. The notebook's run is better on *every* metric — accuracy 0.9992 vs 0.9989, precision 0.848 vs 0.787, recall 0.684 vs 0.490, F1 0.757 vs 0.604 — so they are not the same fit. **The discrepancy is unexplained**: neither the slides nor the notebook states a cause, and none is asserted here. It is recorded as an open question; the full notebook walkthrough was removed with the ML-for-Cybersecurity course, dropped 2026-11-28.
 
 Two further notebook results belong on this page:
 
@@ -126,8 +126,7 @@ Two further notebook results belong on this page:
 - [[naive-bayes-text-classification]] — the classifier these metrics judge.
 - [[ml-pipeline-scikit-learn]] — where the four calls appear in code.
 - [[roc-curve]] — the threshold-sweeping view of the same confusion matrix; the AUC the assigned HyperVision paper reports is built from exactly these TPR/FPR pairs.
-- [[machine-learning-for-cybersecurity-lecture-3]] — where the multi-class matrix, support, macro average and weighted average are introduced.
-- [[lab-1-basics]] — the professor's Lab 1 notebook: the same metrics with executed outputs, plus the unexplained discrepancy against the slides.
+- The Lab 1 notebook (dropped with its course on 2026-11-28) ran the same metrics with executed outputs and left the discrepancy above unexplained.
 - [[security-terminology-and-risk-model]] — precision and recall are the technical form of the cost/benefit argument: false positives cost analyst time, false negatives cost incidents.
 
 ## Open Questions

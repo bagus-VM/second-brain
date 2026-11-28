@@ -138,9 +138,6 @@ Lecture 2 — Foundations of machine learning (44 slides)
 - **Next lecture:** single-layer neural networks — linear regression, gradient descent, SGD and
   mini-batches, the perceptron, logistic regression with cross-entropy, computation graphs. This
   lecture's loss and gradient-descent formulas are the setup for it.
-- **[[machine-learning-for-cybersecurity-lecture-3]]** covers the same evaluation material
-  (metrics, ROC, k-NN, regression) from the security side; the overlap is large and deliberate, so
-  one reading serves both courses.
 - **Exercise 2** (`02-homework.pdf`) is the paper half of this lecture's material: MML 2.4, matrix
   products, derivatives, probability. Solved in
   `study/homework/introduction-to-deep-learning/idl-exercise-02-solution.md`.

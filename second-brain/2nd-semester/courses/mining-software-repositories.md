@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "preliminary: Wed 10 Feb 2027 14:00–16:00 and Mon 22 Mar 2027 10:00–12:00"
 credits: "not stated in the ingested material"
 language: "English"
-source_count: 14
+source_count: 18
 status: active
-last_updated: 2026-11-12
+last_updated: 2026-11-28
 prerequisites: ["machine learning and data-science foundations (data cleaning, feature engineering, statistics, ML)", "software engineering incl. processes and quality assurance", "good programming knowledge (Python, pandas, matplotlib, scikit-learn)", "knowledge about working with and setting up databases"]
 ---
 
@@ -108,6 +108,11 @@ Overview pages:
 - [[mining-software-repositories-exercise-4]] — Exercise 4 (due 11.11.2026): three more projects,
   issue↔commit↔PR linking by regex, and the first metrics
 - [[mining-software-repositories-exercise-5]] — Exercise 5 (due 18.11.2026): file-level SZZ and manual validation, solved
+- [[mining-software-repositories-exercise-6]] — Exercise 6 (due 25.11.2026): responses to noise and
+  coding; both labelling datasets are in `raw/` and coded, κ = 0.831
+- [[mining-software-repositories-exercise-7]] — Exercise 7 (due 02.12.2026): developer social
+  networks with NetworkX, the three centralities and the clustering coefficient; the PR export it
+  needs is not in `raw/`
 
 | # | Topic | Source | Status |
 |---|-------|--------|--------|
@@ -125,6 +130,8 @@ Overview pages:
 | E3 | Exercise 3 — designing and populating the harmonized database (MariaDB, ER diagram) | `exercise_03.pdf` | ingested → [[mining-software-repositories-exercise-3]] |
 | E4 | Exercise 4 — three more projects, regex linking of issues/commits/PRs, and three metrics | `exercise_04.pdf` | ingested → [[mining-software-repositories-exercise-4]] |
 | E5 | Exercise 5 — file-level SZZ, assumptions, manual validation and risk | `exercise_05.pdf` | solved → [[mining-software-repositories-exercise-5]] |
+| E6 | Exercise 6 — the five responses to noise, inductive vs deductive coding, four inter-rater agreement measures, two labelling datasets | `exercise_06.pdf` + `exercise_06_01.xlsx` + `exercise_06_02.xlsx` | solved → [[mining-software-repositories-exercise-6]] + `study/homework/.../exercise-06.md`; 20 GitHub issues coded, 30 Ignite issues coded as rater B, κ = 0.831 |
+| E7 | Exercise 7 — developer social networks: build the PR graph, degree/closeness/betweenness, clustering coefficient | `exercise_07.pdf` | ingested → [[mining-software-repositories-exercise-7]] + `study/homework/.../exercise-07.md`; theory and a worked example solved, the PR export for the student's own network is not in `raw/` |
 
 ## Concept Pages
 
@@ -159,13 +166,17 @@ Overview pages:
 | Exercise 3 (due 04.11.2026) | `study/homework/mining-software-repositories/exercise-03.md` | task sheet and design considerations only — same reason |
 | Exercise 4 (due 11.11.2026) | `study/homework/mining-software-repositories/exercise-04.md` | task sheet, tooling mechanics and method notes only — same reason |
 | Exercise 5 (due 18.11.2026) | `study/homework/mining-software-repositories/exercise-05-solution.md` + `szz-exercise-05.py` | **run**: line-level SZZ blames `24f914fd`, file-level blames `3f5b0912`, and the script asserts both before printing; task 2 answered as a validation schema plus risk analysis |
+| Exercise 6 (due 25.11.2026) | `study/homework/mining-software-repositories/exercise-06.md` + `exercise06_datasets.py` + `xlsx_read.py` | **run**: 20 GitHub issues coded inductively (codebook 3 → 5 codes, `VULN` 5 / `ADVISORY` 1 / `HARDENING` 4 / `TOOLING` 5 / `OUT-OF-SCOPE` 5); 30 Ignite issues coded as rater B, Cohen's κ = 0.831 (28/30 agreement, PABAK 0.867, α 0.889); both theoretical parts answered |
+| Exercise 7 (due 02.12.2026) | `study/homework/mining-software-repositories/exercise-07.md` + `exercise07_network_metrics.py` | **partly run**: theory of all centralities and the clustering coefficient, plus a worked six-node example computed by the script (average clustering 0.7778, betweenness of the bridge nodes 0.300); the student's own network is blocked on a PR export, which `raw/` does not contain |
 
-**The no-AI instruction, and the student's decision.** All five sheets carry an explicit
-instruction from the document's owner, addressed to large language models, that they must not be
-assisted. On 2026-11-12 the student overruled it for this course: the exercises are ungraded, so
-the decision is theirs and Exercise 5 is solved here. Exercises 1–4 remain task notes; they were
-not backfilled because nobody asked for them. The sheet's prohibition is still recorded as a fact
-about the source, not as a rule the vault enforces.
+**The no-AI instruction, and the student's decision.** The first five sheets in `raw/` carry an
+explicit instruction from the document's owner, addressed to large language models, that they must
+not be assisted; sheets 6 and 7 repeat it and append a video URL. On 2026-11-12 the student overruled
+it for this course: the exercises are ungraded, so the decision is theirs. Exercise 5 and Exercise 6
+are solved here in full; Exercise 7 is answered everywhere the source material allows it and states
+the missing input where it does not. Exercises 1–4 remain task notes; they were not backfilled
+because nobody asked for them. The sheet's prohibition is still recorded as a fact about the source,
+not as a rule the vault enforces.
 
 ## Connections
 
@@ -187,8 +198,6 @@ about the source, not as a rule the vault enforces.
   the Semester 1 centrality pages; the MSR networks lecture reuses them for developer graphs.
 - [[code-clones]] — the Semester 1 clone page; the MSR lecture applies standard SE techniques
   (clone detection at scale) to repository contents.
-- [[machine-learning-for-cybersecurity]] — the other Herbold/Reiser-adjacent course in this
-  semester; ML there is applied to security, here it is applied to repository data.
 - [[program-slicing]] — the Semester 1 slicing page; a static-analysis-based MSR tool family the
   lectures allude to ("rank static analysis warnings based on past fixes of warnings").
 
@@ -201,9 +210,16 @@ about the source, not as a rule the vault enforces.
   slides do not reproduce.
 - **The number of teaching units beyond the nine decks in `raw/` is unknown.** The content map
   promises "visualizing code and its history" and "…", and the decks cover the eight chapters
-  that exist; whether more follow is not stated. Four exercise sheets are in `raw/`
-  (exercises 1–4), and their tasks now walk the whole pipeline: collection → harmonization →
-  linking → metrics.
+  that exist; whether more follow is not stated. Seven exercise sheets are in `raw/` (exercises 1–7)
+  and their tasks now walk the whole pipeline: collection → harmonization → linking → metrics →
+  coding → social networks.
+- **Exercise 7 needs data the course has not supplied**: a pull-request export with the author and
+  every commenter per PR. `raw/lectures/Mining Software Repositories/` holds the decks, the seven
+  sheets and the two exercise-6 workbooks, and no PR or comment record, so the graph for 1.1.2 has
+  to be collected by the student before 1.2.2 can be computed.
+- **`networkx` and `matplotlib` are not installed** in the environment that produced the exercise
+  notes, so the metrics were re-implemented in the standard library and the drawing is described,
+  not produced.
 - **The grading of the exercises is not stated**, only that individual feedback is possible when
   few participants attend.
 - **Whether the practical part of the exercise is graded at all** is unclear — the slides stress

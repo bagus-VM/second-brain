@@ -12,10 +12,10 @@ OUT = os.path.join(SEM, "index.md")
 COURSE_ORDER = [
     "Search-Based Software Engineering",
     "Introduction to Deep Learning",
-    "Machine Learning for Cybersecurity",
     "Dependable Distributed Systems",
     "Virtual Machines and Runtime Systems",
     "Advanced IT Security",
+    "Bitcoin and Cryptocurrencies Technologies",
     "Reverse- and Reengineering",
     "Mining Software Repositories",
     "AI Engineering Lab (Block Seminar)",
@@ -85,7 +85,8 @@ lines.append("---")
 lines.append('title: "Semester 2 — Master Index"')
 lines.append("tags: [meta, index, semester-2]")
 lines.append("status: current")
-lines.append("last_updated: 2026-11-14")
+import datetime as _dt
+lines.append("last_updated: " + _dt.date.today().isoformat())
 lines.append("---")
 lines.append("")
 lines.append("# Semester 2 — Master Index")
@@ -102,9 +103,8 @@ lines.append("| Course | Professor | Exam | Page |")
 lines.append("|--------|-----------|------|------|")
 exam = {
     "Introduction to Deep Learning": "TBD",
-    "Machine Learning for Cybersecurity": "portfolio",
     "Dependable Distributed Systems": "TBD",
-    "Virtual Machines and Runtime Systems": "11.02.2027 / 01.04.2027",
+    "Virtual Machines and Runtime Systems": "1st: 11.02.2027 and 18.02.2027 / 2nd: 01.04.2027",
     "Advanced IT Security": "05.04.2027",
     "Reverse- and Reengineering": "two dates via Campus Portal (90 points / 90 min)",
     "Mining Software Repositories": "10.02.2027 / 22.03.2027 (preliminary)",
@@ -114,7 +114,6 @@ exam = {
 }
 prof = {
     "Introduction to Deep Learning": "Lemmerich",
-    "Machine Learning for Cybersecurity": "Reiser",
     "Dependable Distributed Systems": "Reiser",
     "Virtual Machines and Runtime Systems": "Größlinger",
     "Advanced IT Security": "Posegga",
@@ -156,18 +155,19 @@ if topics:
     lines.append("")
 lines.append("## Gaps")
 lines.append("")
-lines.append("- Bitcoin and Cryptocurrencies Technologies: `raw/` folder empty, no page.")
-lines.append("- Search-Based Software Engineering (new registration, first ingested 2026-11-07, replacing Energy Informatics 1): organisation deck + lecture 1 (introduction, search spaces and fitness landscapes), lecture 2 (hill climbing, tabu search, simulated annealing, statistical evaluation) and the two Jupyter lab notebooks; lecture 3 is the evolutionary-algorithms deck, its Part 1 stopping at the history of evolutionary computation. Registration closed 2026-11-03 and is binding. Four Java assignments (Artemis, individual work) and a written-or-oral exam are the assessment.")
+lines.append("- Bitcoin and Cryptocurrencies Technologies (first ingested 2026-11-28): one 187-slide deck plus a 65-question pub quiz. The deck covers UTXO, Script/P2PKH/P2SH, SegWit, Schnorr/Taproot, fork resolution, Lightning, Ark, Spark, stablecoins and MuSig2, and its speaker notes carry the P2PKH stack walkthrough that the slide itself lacks. Professor, exam format, credits and registration are absent from the material; slide 2 promises Ethereum, altcoins and DeFi that the deck never delivers.")
+lines.append("- Search-Based Software Engineering (new registration, first ingested 2026-11-07, replacing Energy Informatics 1): organisation deck + L1 introduction + L2 local search + L3/L4 evolutionary algorithms + L5 multi-objective optimisation, each with its lab notebook. Note the file numbering runs one ahead of the teaching units: 6_MultiObjectiveOptimisation is unit 5, as 5_EvolutionaryAlgorithms was unit 4. No assignment sheets are in `raw/`. Registration closed 2026-11-03 and is binding; four Java assignments (Artemis, individual work) and a written-or-oral exam are the assessment.")
+lines.append("- Dropped on 2026-11-28: Machine Learning for Cybersecurity — course page, 3 lecture pages, homework folder and 4 raw sources removed (raw was git-tracked, so recoverable). Its 13 concept pages survive under other courses, which cite them.")
 lines.append("- Dropped on 2026-11-07: Energy Informatics 1 — course page, 6 concept pages, 1 lecture page, 1 tutorial page and the 4 raw PDFs removed (raw was git-tracked, so recoverable).")
-lines.append("- Introduction to Deep Learning: lectures 1-3 and exercise sets 1-4 ingested; exercise 4 arrived 2026-11-11 and covers computation graphs, backpropagation and scalar automatic differentiation.")
+lines.append("- Introduction to Deep Learning: lectures 1-5, exercise sets 1-4 and Test 1 with the professor's own solutions are ingested. Lecture 5 (arrived 2026-11-28) is 'Multilayer Feedforward Networks II': regression and uncertainty output heads, mixture density networks, categorical cross-entropy and softmax, then activation functions and the regularisation/optimiser chapters. The official Test-1 solutions contain one real error: question 3's final computation graph node adds x^2 where the expression needs x^2*z^3, so its printed value 40.0000061 should be 144.000006 at the test point; at z = +/-1 the mistake is invisible.")
 lines.append("- Dropped on 2026-10-20: Hardware-Oriented Security — all pages and raw sources removed.")
-lines.append("- Reverse- and Reengineering was dropped on 2026-10-20 and has since been re-registered; lectures 1-5 and homework 1-5 are ingested (lecture 5 and homework 5 arrived 2026-11-12). The Term 2 exam timeframe is printed as '22.03.-09.04.2025' and is flagged as a typo on the course page.")
-lines.append("- Mining Software Repositories (new registration, ingested 2026-10-22): 9 lecture decks and 5 exercise sheets (exercise 5 arrived 2026-11-12 and is solved; the student overruled the sheets' no-AI instruction on 2026-11-12 because they are ungraded).")
+lines.append("- Reverse- and Reengineering was dropped on 2026-10-20 and has since been re-registered; lectures 1-7 and homework 1-7 are ingested (lecture 7 'Pointer Analysis' and homework 7 arrived 2026-11-28; homework 6 and 7 are task notes, the sheets say not for submission). Lecture 7 adds pointer normalisation, the cubic worklist/bitvector solver with cycle collapsing, and Steensgaard's unification-based analysis; the deck's own worked example contradicts its caption on one points-to set ({alloc-1,y,z} vs the recomputed {alloc-1,x,y,z}). Lecture 6's agenda items (control-flow analysis, interprocedural points-to, null-pointer analysis, flow-sensitive points-to) are still not developed.")
+lines.append("- Mining Software Repositories (new registration, ingested 2026-10-22): 9 lecture decks and 7 exercise sheets. Every sheet carries an instruction against AI assistance; the student overruled it for the ungraded sheets on 2026-11-12, so E5, E6 and E7 are solved and E1-E4 remain task notes. Exercise 6's two datasets (exercise_06_01.xlsx, exercise_06_02.xlsx) arrived 2026-11-25 and are now coded: two raters, 30 rows, Cohen's kappa = 0.831. Exercise 7's three GitHub-measurement tasks still need a PR export (author and commenter logins per PR) that is not in `raw/`.")
 lines.append("- Dropped on 2026-10-21: Scaling Database Systems — all pages and raw sources removed.")
-lines.append("- Advanced IT Security: lectures 0, 0b, 1-3 and exercise sheets 0-4 are ingested; official solution PDFs for sheets 1-3 are recorded, and sheet 4 has no official solution in `raw/`. The sheet-3 solution PDF includes questions absent from its task sheet. Public-key cryptography, signatures, key establishment and later agenda topics remain absent.")
-lines.append("- Virtual Machines and Runtime Systems: lectures 0-3, the `s02` example programs, and exercise sheets 1-3 are ingested. Lecture 3 introduces C abstract-machine semantics and the Prolog/WAM execution model.")
-lines.append("- Dependable Distributed Systems: lectures 1-5 and exercises 1-5 ingested; official exercise-3 solutions cross-checked (their 3.3(a) arithmetic is wrong: the mean is 04:00, not 05:00). The semester plan is preliminary, so topics 6-12 have no slides in `raw/` yet; lecture 5 introduces broadcast and consensus but the separately announced consensus/failure-detectors topic is still forthcoming.")
-lines.append("- The five Mining Software Repositories exercise sheets carry an instruction from their owner against AI assistance; the student overruled it for this course on 2026-11-12 (ungraded), so exercise 5 is solved and 1-4 remain task notes.")
+lines.append("- Advanced IT Security: lectures 0, 0b, 1-6 and exercise sheets 0-6 are ingested, with official solutions for sheets 1-5 (sheet 6 has none in `raw/`). Lecture 5 (slides 127-146) is the randomness block - natural sources, PRNG/CSPRNG, the LCG, Blum Blum Shub, then keys and key management - and it is image-heavy: 13 of its 18 slides carry no text layer. Lecture 6 is public-key cryptography and PKI (Merkle-Hellman knapsack, elliptic curves, digital and electronic signatures, non-repudiation, certificates, CAs, X.509, the PKI life cycle, revocation and OCSP), delivered as two non-overlapping PDFs (1119 = slides 2-30, 1124 = 32-78); slides 1, 16, 18-29 and 31 are in neither. Remaining gaps: no slide material on key establishment or the later agenda topics.")
+lines.append("- Virtual Machines and Runtime Systems: lectures 0-4, the `s02` example programs, and exercise sheets 1-5 are ingested. Lecture 4 (s04, 109 slides) delivers all three agenda parts - VM taxonomy, the JVM (class file, bytecode, frames, method calls), interpretation, and garbage collection (reference counting, mark and sweep, two-space copying, conservative, concurrent, generational), ending on the GC cost model - but never gives JIT a chapter, never gives the verification algorithm, and leaves class loading, exceptions, threads and modern collectors out. Sheet 5's MiniVM cannot be executed here: no JDK or cmake is installed, so its traces are hand-executed against the shipped C++ source. `s00.pdf` was re-downloaded on 2026-11-21 and names two dates for the first exam (11.02.2027 and 18.02.2027); what distinguishes them is not stated.")
+lines.append("- Dependable Distributed Systems: lectures 1-7 and exercises 1-7 ingested; official exercise-3 solutions cross-checked (their 3.3(a) arithmetic is wrong: the mean is 04:00, not 05:00). Lecture 7 (arrived 2026-11-28) is 'State machine replication and Paxos' - active replication, replica determinism, atomic broadcast, then Paxos with PREPARE/ACCEPT and VIEW-CHANGE and a table over five variants; three slides (throughput/latency) are figures with no numbers. The semester plan is still labelled preliminary, so later planned topics have no slides in `raw/`.")
+lines.append("- The first five Mining Software Repositories exercise sheets carry an instruction from their owner against AI assistance; the student overruled it for this course on 2026-11-12 (ungraded), so exercise 5 is solved and 1-4 remain task notes.")
 lines.append("- Seminar on Hardware Security Solutions for the Internet of Things (ingested 2026-11-02): no lecture slides exist, only the kick-off deck and Overleaf guide. The deck forbids ChatGPT or any other automatic text generation, twice, and grades significant plagiarism 5,0. Whether the complete draft in `raw/.../paper/` is reused is undecided; the active repo is `projects/Seminar/` (skeleton only).")
 lines.append("- Exam formats/dates marked TBD were not in the source material and are not guessed.")
 lines.append("")

@@ -135,8 +135,6 @@ only thing tying the variants together is the measurable objective.
 - [[search-based-software-engineering-lecture-1]] — the deck this page summarises.
 - [[mining-software-repositories]] — the sibling course that also turns software artifacts into
   measurable data; MSR measures, SBSE optimises.
-- [[machine-learning-for-cybersecurity]] — another course where a proxy metric (classification
-  accuracy, ROC) stands in for the real objective.
 - [[evidence-based-software-engineering]] — the same insistence that decisions be measurable.
 
 ## Open Questions

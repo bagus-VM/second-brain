@@ -159,8 +159,6 @@ open.
   verbatim, so this lecture adds no new content there.
 - [[security-policy-mechanism-assurance]] — policy as a deliverable; this deck adds the
   policy-specification slide.
-- [[machine-learning-for-cybersecurity]] — the other course covering the same vocabulary from a
-  detection angle; the attacker classes come from the same IBM Systems Journal source.
 - [[advanced-it-security-exercise-1]] — the sheet's Question 3(a) is the deck's signed-broken-sensor
   question restated as a graded task.
 

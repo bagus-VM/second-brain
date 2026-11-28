@@ -1,7 +1,7 @@
 ---
 title: "ML for Security Domains: Network, Endpoint, Application, User and Process"
 tags: [concept, ml-security, semester-2, security-domains]
-course: "Machine Learning for Cybersecurity"
+course: "Advanced IT Security"
 source_count: 1
 status: current
 last_updated: 2026-10-19

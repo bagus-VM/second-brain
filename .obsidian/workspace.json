@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "second-brain/2nd-semester/projects/prompt1.md",
+                "file": "second-brain/2nd-semester/projects/Seminar/build-plan.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "prompt1"
+              "title": "build-plan"
             }
           }
         ]
@@ -179,6 +179,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-excalidraw-plugin:New drawing": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -190,6 +191,41 @@
   },
   "active": "2dfc2120a5313936",
   "lastOpenFiles": [
-    "second-brain/2nd-semester/projects/prompt1.md"
+    "second-brain/2nd-semester/raw/lectures/Mining Software Repositories/Ubung/exercise_07.pdf",
+    "second-brain/2nd-semester/raw/lectures/Mining Software Repositories/Ubung/exercise_06_02.xlsx",
+    "second-brain/2nd-semester/raw/lectures/Mining Software Repositories/Ubung/exercise_06_01.xlsx",
+    "second-brain/2nd-semester/raw/lectures/Mining Software Repositories/Ubung/Exercises_6124U_Mining_Software_Repositories.zip",
+    "second-brain/2nd-semester/raw/lectures/Introduction to Deep Learning/Ubung/06-test1/test1.pdf",
+    "second-brain/2nd-semester/raw/lectures/Introduction to Deep Learning/Ubung/06-test1/test1-solutions.pdf",
+    "second-brain/2nd-semester/raw/lectures/Introduction to Deep Learning/Ubung/06-test1.zip",
+    "second-brain/2nd-semester/raw/lectures/Dependable Distributed Systems/Ubung/dds26-exercise07.pdf",
+    "second-brain/2nd-semester/raw/lectures/Reverse and Re-Engineering/Ubung/hw07.pdf",
+    "second-brain/2nd-semester/raw/lectures/Advanced IT Security/Ubung/Exercise_5_with_solutions.pdf",
+    "second-brain/2nd-semester/raw/lectures/Advanced IT Security/Ubung/Advanced_IT_Sec_Exercise_6.pdf",
+    "second-brain/2nd-semester/raw/lectures/Bitcoin and Cryptocurrencies Technologies/Vorlesung/pubquiz-1.md",
+    "second-brain/2nd-semester/projects/Seminar/AGENTS.md",
+    "second-brain/2nd-semester/projects/Seminar/build-plan.md",
+    "second-brain/2nd-semester/vault/topics/search-based-software-engineering-lecture-4.md",
+    "second-brain/2nd-semester/vault/concepts/software-module-clustering.md",
+    "second-brain/2nd-semester/vault/concepts/memetic-algorithm.md",
+    "second-brain/2nd-semester/vault/concepts/population-topology.md",
+    "second-brain/2nd-semester/vault/concepts/mutation-operators.md",
+    "second-brain/2nd-semester/vault/concepts/wired-equivalent-privacy.md",
+    "second-brain/2nd-semester/vault/concepts/data-encryption-standard.md",
+    "second-brain/2nd-semester/vault/concepts/block-cipher-modes.md",
+    "second-brain/2nd-semester/vault/concepts/block-cipher.md",
+    "second-brain/2nd-semester/vault/topics/advanced-it-security-lecture-4.md",
+    "second-brain/2nd-semester/vault/concepts/crossover-operators.md",
+    "second-brain/2nd-semester/vault/concepts/parent-selection.md",
+    "second-brain/2nd-semester/study/homework/reverse-and-reengineering/hw06.md",
+    "second-brain/2nd-semester/vault/topics/reverse-and-reengineering-exercise-6.md",
+    "second-brain/2nd-semester/vault/topics/reverse-and-reengineering-lecture-6.md",
+    "second-brain/2nd-semester/study/homework/dependable-distributed-systems/dds-exercise-06-solution.md",
+    "second-brain/2nd-semester/vault/concepts/points-to-analysis.md",
+    "second-brain/2nd-semester/vault/concepts/tip-language.md",
+    "second-brain/2nd-semester/vault/topics/dependable-distributed-systems-lecture-6.md",
+    "second-brain/2nd-semester/vault/topics/dependable-distributed-systems-exercise-6.md",
+    "second-brain/2nd-semester/study/homework/mining-software-repositories/exercise-06.md",
+    "second-brain/2nd-semester/vault/topics/mining-software-repositories-exercise-6.md"
   ]
 }

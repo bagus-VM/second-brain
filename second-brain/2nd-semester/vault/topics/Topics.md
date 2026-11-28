@@ -2,7 +2,7 @@
 title: "Topics — Semester 2"
 tags: [meta, vault, semester-2]
 status: current
-last_updated: 2026-11-14
+last_updated: 2026-11-28
 ---
 
 # Topics — Semester 2
@@ -38,9 +38,6 @@ one used in `courses/<slug>.md`, so both layers sort together.
 | Introduction to Deep Learning | Exercise 2 — PyTorch | [[introduction-to-deep-learning-exercise-2]] | 4 |
 | Introduction to Deep Learning | Exercise 3 — evaluation metrics, gradient descent by hand | [[introduction-to-deep-learning-exercise-3]] | 3 |
 | Introduction to Deep Learning | Exercise 4 — computation graphs and scalar autodiff | [[introduction-to-deep-learning-exercise-4]] | 2 updated |
-| Machine Learning for Cybersecurity | L1 Organisation, Security, ML basics | [[machine-learning-for-cybersecurity-lecture-1]] | 5 |
-| Machine Learning for Cybersecurity | L2 Simple classification, spam | [[machine-learning-for-cybersecurity-lecture-2]] | 3 |
-| Machine Learning for Cybersecurity | L3 Metrics, ROC, KNN, regressions | [[machine-learning-for-cybersecurity-lecture-3]] | 5 |
 | Dependable Distributed Systems | L1 Introduction and fault tolerance basics | [[dependable-distributed-systems-lecture-1]] | 7 |
 | Dependable Distributed Systems | L2 Models, time, logical clocks | [[dependable-distributed-systems-lecture-2]] | 7 |
 | Dependable Distributed Systems | L3 Physical clock synchronization, CNV, NTP | [[dependable-distributed-systems-lecture-3]] | 6 |
@@ -92,9 +89,33 @@ one used in `courses/<slug>.md`, so both layers sort together.
 | Advanced IT Security | Exercise 3 — hash functions and symmetric cryptography | [[advanced-it-security-exercise-3]] | 4 updated |
 | Advanced IT Security | Exercise 4 — attack models and classical ciphers | [[advanced-it-security-exercise-4]] | 2 updated |
 | Reverse- and Reengineering | L5 — decompilation and structural analysis | [[reverse-and-reengineering-lecture-5]] | 2 |
+| Virtual Machines and Runtime Systems | L0 — organisational matters (re-downloaded 2026-11-21: a second first-exam date) | [[virtual-machines-and-runtime-systems-lecture-0]] | — |
 | Reverse- and Reengineering | Homework 5 — stack frames and CFG structuring | [[reverse-and-reengineering-exercise-5]] | — |
 | Mining Software Repositories | Exercise 5 — SZZ and manual validation (task overview only; no AI solution) | [[mining-software-repositories-exercise-5]] | — |
 | Virtual Machines and Runtime Systems | L3 — abstract C machine and Warren Abstract Machine | [[virtual-machines-and-runtime-systems-lecture-3]] | 4 |
+| Virtual Machines and Runtime Systems | L4 Virtual machines for high-level languages — JVM, bytecode, interpretation, GC | [[virtual-machines-and-runtime-systems-lecture-4]] | 3 |
+| Virtual Machines and Runtime Systems | Exercise Sheet 4 — Prolog and logic programming in Java | [[virtual-machines-and-runtime-systems-exercise-4]] | — |
+| Virtual Machines and Runtime Systems | Exercise Sheet 5 — Java bytecode and the MiniVM | [[virtual-machines-and-runtime-systems-exercise-5]] | — |
+| Reverse- and Reengineering | L6 — static program analysis: TIP, points-to, Andersen's constraints | [[reverse-and-reengineering-lecture-6]] | 2 (1 + the Andersen material folded into the page) |
+| Reverse- and Reengineering | Homework 6 — identifier and pointer normalisation, address-taken and Andersen constraints | [[reverse-and-reengineering-exercise-6]] | — |
+| Reverse- and Reengineering | L7 Pointer analysis — normalisation, Andersen solver, Steensgaard | [[reverse-and-reengineering-lecture-7]] | 2 |
+| Reverse- and Reengineering | Exercise 7 — Andersen vs Steensgaard on three snippets | [[reverse-and-reengineering-exercise-7]] | — |
+| Mining Software Repositories | Exercise 6 — noise responses and coding (two datasets not in `raw/`) | [[mining-software-repositories-exercise-6]] | — |
+| Mining Software Repositories | Exercise 7 — repository networks and their metrics | [[mining-software-repositories-exercise-7]] | — |
+| Introduction to Deep Learning | L4 — multilayer perceptrons, the XOR problem, expressivity, backpropagation | [[introduction-to-deep-learning-lecture-4]] | 3 |
+| Introduction to Deep Learning | L5 Multilayer feedforward networks II — output heads, softmax, activations, regularisation | [[introduction-to-deep-learning-lecture-5]] | 4 |
+| Search-Based Software Engineering | L4 — evolutionary algorithms part 2: operators, population topology, memetic algorithms, module clustering | [[search-based-software-engineering-lecture-4]] | 6 |
+| Search-Based Software Engineering | L5 Multi-objective optimisation — Pareto, ε-constraint, NSGA-II, GD/IGD | [[search-based-software-engineering-lecture-5]] | 4 |
+| Advanced IT Security | L4 — WLAN and WEP, block ciphers, modes, DES/3DES, Feistel, AES | [[advanced-it-security-lecture-4]] | 4 |
+| Advanced IT Security | L5 Randomness — natural sources, PRNGs, CSPRNGs, LCG, Blum Blum Shub, key management | [[advanced-it-security-lecture-5]] | — |
+| Advanced IT Security | L6 Public-key cryptography and PKI — knapsack, elliptic curves, signatures, X.509, revocation | [[advanced-it-security-lecture-6]] | 3 |
+| Advanced IT Security | Exercise 5 — block vs stream ciphers, OTP, key material | [[advanced-it-security-exercise-5]] | — |
+| Advanced IT Security | Exercise 6 — ECB/CBC by hand, random numbers, CSPRNGs | [[advanced-it-security-exercise-6]] | — |
+| Dependable Distributed Systems | L6 — FLP impossibility and failure detectors | [[dependable-distributed-systems-lecture-6]] | 2 |
+| Dependable Distributed Systems | Exercise 6 — consensus with faults, failure detectors, rbcast with a failure detector | [[dependable-distributed-systems-exercise-6]] | — |
+| Dependable Distributed Systems | L7 State machine replication and Paxos | [[dependable-distributed-systems-lecture-7]] | 3 |
+| Dependable Distributed Systems | Exercise 7 — consensus with failure detectors, leader election | [[dependable-distributed-systems-exercise-7]] | — |
+| Bitcoin and Cryptocurrencies Technologies | L1 The whole deck — UTXO, Script, SegWit/Taproot, Lightning, Ark/Spark, stablecoins, MuSig2 | [[bitcoin-and-cryptocurrencies-technologies-lecture-1]] | 5 |
 
 Lectures not yet held or not yet in `raw/` have no page — see the Gaps section of
 [[2nd-semester/index|the semester index]].

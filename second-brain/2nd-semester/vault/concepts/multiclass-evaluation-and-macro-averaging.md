@@ -85,7 +85,6 @@ The same three lines give class 1 (TP = 766, FN = 195, FP = 202 → 0.791322 / 0
 
 - [[classification-metrics]] — the binary definitions applied C times here; the confusion matrix, precision, recall, accuracy and F1 are defined there and not repeated on this page.
 - [[class-imbalance]] — the prior form of the same failure: a metric that reports the majority class and calls it performance.
-- [[machine-learning-for-cybersecurity-lecture-3]] — a five-class matrix with macro and weighted averages among its reported rows: the same construction on real data.
 - [[soft-classification-and-calibration]] — where the scores behind these hard labels come from.
 - [[regression-evaluation-metrics]] — the other half of the same exercise's evaluation section, MAE and MSE.
 - [[introduction-to-deep-learning-exercise-3]] — the session this page belongs to; tasks 3 and 4 are the binary and multi-class evaluation tasks.

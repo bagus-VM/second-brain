@@ -1125,7 +1125,7 @@ prerequisites: [{prerequisites}]
 
 - **`format_concept_note(...)`** (L74-137) is the helper agents must use — never hand-roll
   frontmatter. Defaults: `status="current"`, `tags = f"concept, {course.lower().replace(' ', '-')}"`,
-  `last_updated = date.today().isoformat()`, connections render as `- [[x]] — Relationship description.`,
+  `last_updated = date.today().isoformat()`, connections render as `- `[[x]]` — Relationship description.`,
   open questions as `- [ ] q`.
 - `LECTURE_TEMPLATE` (`title`, `course`, `date`, `tags: [lecture, ...]` + Key Takeaways / Linked
   Concepts / Detailed Synthesis) and `FLASHCARD_TEMPLATE` (`# Flashcards: {topic}` + `{cards}`).

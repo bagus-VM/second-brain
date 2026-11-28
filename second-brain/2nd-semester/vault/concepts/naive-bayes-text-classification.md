@@ -1,7 +1,7 @@
 ---
 title: "Naive Bayes Text Classification"
 tags: [concept, ml-security, semester-2, text-classification]
-course: "Machine Learning for Cybersecurity"
+course: "Introduction to Deep Learning"
 source_count: 1
 status: current
 last_updated: 2026-10-19

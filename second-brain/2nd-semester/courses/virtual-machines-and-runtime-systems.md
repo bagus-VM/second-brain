@@ -3,12 +3,12 @@ title: "Virtual Machines and Runtime Systems"
 tags: [course, semester-2, virtual-machines]
 professor: "Armin Größlinger"
 semester: "WS 2026/27"
-exam_date: "2027-02-11"
+exam_date: "1st: 2027-02-11 and 2027-02-18; 2nd: 2027-04-01"
 credits: "6 ECTS"
 language: "English"
-source_count: 8
+source_count: 11
 status: active
-last_updated: 2026-11-12
+last_updated: 2026-11-28
 prerequisites: []
 ---
 
@@ -21,7 +21,7 @@ What sits between your program and the hardware: the C runtime system, processes
 - **Lecture:** Tuesday 16:00–17:30, (IM) SR 007
 - **Tutorial:** Wednesday 12:15–13:45, (IM) HS 12
 - **Credits:** 6 ECTS — Master Informatik, Modulgruppe "Programmierung und Softwaresysteme"
-- **Exam:** written, 90 minutes — 1st: Thursday 11.02.2027, 14:00–15:30; 2nd: Thursday 01.04.2027, 14:00–15:30 (rooms via Stud.IP). Register via Campus Portal in time.
+- **Exam:** written, 90 minutes — 1st exam: Thursday **11.02.2027** and Thursday **18.02.2027**, both 14:00–15:30; 2nd exam: Thursday 01.04.2027, 14:00–15:30 (rooms via Stud.IP). Register via Campus Portal in time. The two 1st-exam dates were both confirmed by the re-downloaded `s00.pdf` on 2026-11-21; what distinguishes them is not stated.
 - **Literature:** J. Smith, R. Nair, *Virtual Machines*, Morgan Kaufmann, 2005
 
 ## Syllabus
@@ -49,13 +49,16 @@ Overview pages:
 - [[virtual-machines-and-runtime-systems-lecture-1]] — Introduction to virtualization
 - [[virtual-machines-and-runtime-systems-lecture-2]] — The C runtime system
 - [[virtual-machines-and-runtime-systems-lecture-3]] — Abstract C machine, undefined behavior, Prolog and the Warren Abstract Machine
+- [[virtual-machines-and-runtime-systems-lecture-4]] — VM taxonomy, the Java VM (class file, bytecode, interpretation, type inference, dispatch), garbage collection
 - [[virtual-machines-and-runtime-systems-exercise-1]] — Sheet 1 (dynamic libraries, JIT)
 - [[virtual-machines-and-runtime-systems-exercise-2]] — Sheet 2 (signals, threads, `printf` race)
 - [[virtual-machines-and-runtime-systems-exercise-3]] — Sheet 3 (exceptions, memory management, `LD_PRELOAD` allocator)
+- [[virtual-machines-and-runtime-systems-exercise-4]] — Sheet 4 (Prolog predicates, logic programming in Java)
+- [[virtual-machines-and-runtime-systems-exercise-5]] — Sheet 5 (jasmin sieve, `invokespecial`, MiniVM)
 
 | # | Topic | Source | Status |
 |---|-------|--------|--------|
-| 0 | Organisation | `s00.pdf` | ingested → [[virtual-machines-and-runtime-systems-lecture-0]] |
+| 0 | Organisation | `s00.pdf` (re-downloaded 2026-11-21: second 1st-exam date added) | ingested → [[virtual-machines-and-runtime-systems-lecture-0]] |
 | 1 | Virtualization vs. abstraction, emulation vs. simulation, runtime system, VM | `s01.pdf` | ingested → 2 pages |
 | 2 | C runtime system: libraries, memory layout, errno, longjmp, signals, exceptions | `s02.pdf` | ingested → 6 pages |
 | 2 | Example programs for `s02`: the two exception strategies (`dyn_ex.c`, `static_ex.c`) and a complete `sbrk` allocator (`libmemory.c`) | `Example_programs_for_s02/exception/`, `.../mem/` | ingested, built and run → [[virtual-machines-and-runtime-systems-lecture-2]] |
@@ -63,6 +66,9 @@ Overview pages:
 | S2 | Signals, reentrancy, `longjmp` threads | `02.pdf`, skeleton sources | ingested as practice → [[virtual-machines-and-runtime-systems-exercise-2]] |
 | S3 | Exceptions (complexity of entry, handler search, `finally` rewrite) and memory management (`malloc`/`calloc`/`realloc`/`free` over `sbrk`) | `03.pdf`, `mymalloc.c` | ingested, implemented and run → [[virtual-machines-and-runtime-systems-exercise-3]] |
 | 3 | Abstract C machine and undefined behavior; Prolog semantics and Warren Abstract Machine | `s03.pdf` | ingested → [[virtual-machines-and-runtime-systems-lecture-3]] |
+| 4 | VM taxonomy (process/system, same/different ISA); Java class file, bytecode and instruction families; interpretation (FDE, threading, predecoding, super instructions, stack caching); stack type inference; vtables and `invokeinterface`; garbage collection (reference counting, mark and sweep, two-space copying, conservative, concurrent, generational, cost model) | `s04.pdf`, 109 slides | ingested → [[virtual-machines-and-runtime-systems-lecture-4]] |
+| S4 | Prolog: `leq`/`allleq`/`sorted` over Peano numerals and `cons` lists, then the same three clauses in the Java CPS engine. **Not executed**: `swipl` exists only in the CIP pool and there is no JDK here, so every answer is hand-executed and checked against a Python port | `04.pdf`, `prolog.zip` | ingested → [[virtual-machines-and-runtime-systems-exercise-4]] |
+| S5 | Java bytecode by hand: sieve of Eratosthenes in jasmin; `invokespecial` vs `invokenonvirtual`; MiniVM frame layout and `startMethod`/`returnFromMethod`. **Not executed**: no JDK/jasmin/cmake on this host, traces are hand-executed | `05.pdf`, `A.j`, `SumUp.j`, `Primes.j`, `minivm.zip` | ingested → [[virtual-machines-and-runtime-systems-exercise-5]] |
 
 ## Exercise Sheet 1 (due 22.10.2026, discussion 23.10.2026)
 
@@ -71,5 +77,6 @@ Overview pages:
 
 ## Open Questions
 
-- Garbage collection and container internals are in the syllabus but not yet taught.
+- Garbage collection is now taught ([[virtual-machines-and-runtime-systems-lecture-4]]); container internals (namespaces, Kubernetes) are still open in the syllabus.
+- JIT compilation is only a comparison row in `s04.pdf` (slide 56/109) — whether a full JIT deck follows is unknown, and no `.class`-producing toolchain (JDK, jasmin) exists on this host for the sheet-5 programs.
 - No exam date for a possible oral component — the source says written only.

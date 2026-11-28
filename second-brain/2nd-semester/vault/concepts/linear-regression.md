@@ -1,7 +1,7 @@
 ---
 title: "Linear Regression"
 tags: [concept, ml-security, semester-2, supervised-learning]
-course: "Machine Learning for Cybersecurity"
+course: "Introduction to Deep Learning"
 source_count: 1
 status: current
 last_updated: 2026-10-20

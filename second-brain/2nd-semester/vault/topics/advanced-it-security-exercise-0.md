@@ -49,7 +49,6 @@ Advanced IT Security
 - [[advanced-it-security]] — course page (exam date, contact, exercise rules).
 - [[advanced-it-security-lecture-0]] — the lecture that has since arrived: Basics, with the risk
   model, the CIA definitions, and the exam question about the signed-but-wrong sensor reading.
-- [[machine-learning-for-cybersecurity]] — the same department's ML-for-security course.
 
 ## Open Questions
 

@@ -1,7 +1,7 @@
 ---
 title: "The ML Pipeline in scikit-learn: Credit-Card Fraud Walkthrough"
 tags: [concept, ml-security, semester-2, tooling]
-course: "Machine Learning for Cybersecurity"
+course: "Introduction to Deep Learning"
 source_count: 2
 status: current
 last_updated: 2026-10-20
@@ -30,7 +30,7 @@ The pipeline is a sequence of contracts, not of function calls. `fit` learns par
 | 8 | Predict and score | `model.predict`, `confusion_matrix`, seaborn `heatmap` | errors by type, not a percentage |
 | 9 | Scale | `StandardScaler`: `fit_transform` on train, `transform` on test | `Amount` is in currency units, the `V` columns are not |
 | 10 | Rebalance | shuffle, take `num_fraud` non-fraud rows, `concat`, shuffle | 492 : 284,315 is 0.17% positives |
-| 10b | Rebalance (corrected, in the Lab 1 notebook) | `train_test_split(..., stratify=y)`, undersample **the training set only**, evaluate on the untouched imbalanced test set | the professor's own corrected version of step 10 — see [[lab-1-basics]] |
+| 10b | Rebalance (corrected, in the Lab 1 notebook) | `train_test_split(..., stratify=y)`, undersample **the training set only**, evaluate on the untouched imbalanced test set | the professor's own corrected version of step 10 — see the Lab 1 notebook (dropped with its course, 2026-11-28) |
 
 ```python
 x = df.drop("Class", axis=1)
@@ -86,7 +86,7 @@ The test set keeps its natural 0.17% prevalence, so the score is the one a deplo
 
 The heatmap is annotated with raw counts, axes labelled False/True. From L2's metrics the matrix is TN 56,851 · FP 13 · FN 50 · TP 48. The plot makes the imbalance visible in a way accuracy hides: the top-left cell dwarfs everything, so a model predicting "never fraud" looks almost identical on the diagonal. That is why the four metric calls follow the plot.
 
-**A second run of the same pipeline.** The Lab 1 notebook repeats the whole workflow on the same dataset and prints different numbers: Accuracy 0.9992451107756047, Precision 0.8481012658227848, Recall 0.6836734693877551, F1 0.7570621468926554, with a classification report whose positive class has support 98 and precision 0.8481 / recall 0.6837 / F1 0.7571. The notebook's run is better on *every* metric than the slides' run, including much higher recall (0.684 vs 0.490), so the two are not the same fit. **Neither source states why.** The difference is recorded as an open question rather than explained; see [[classification-metrics]] and [[lab-1-basics]].
+**A second run of the same pipeline.** The Lab 1 notebook repeats the whole workflow on the same dataset and prints different numbers: Accuracy 0.9992451107756047, Precision 0.8481012658227848, Recall 0.6836734693877551, F1 0.7570621468926554, with a classification report whose positive class has support 98 and precision 0.8481 / recall 0.6837 / F1 0.7571. The notebook's run is better on *every* metric than the slides' run, including much higher recall (0.684 vs 0.490), so the two are not the same fit. **Neither source states why.** The difference is recorded as an open question rather than explained; see [[classification-metrics]]; the Lab 1 notebook was removed with its course on 2026-11-28.
 
 ## Common Pitfalls
 
@@ -100,7 +100,7 @@ The heatmap is annotated with raw counts, axes labelled False/True. From L2's me
 ## Connections
 
 - [[classification-metrics]] — the four numbers step 8 produces.
-- [[lab-1-basics]] — the professor's own Lab 1 notebook: the same pipeline with executed outputs, a second (different) metric set, the surviving `ConvergenceWarning`, and the corrected balancing procedure.
+- The Lab 1 notebook (removed with the dropped course on 2026-11-28) ran the same pipeline with executed outputs, a second metric set, the surviving `ConvergenceWarning` and the corrected balancing procedure.
 - [[naive-bayes-text-classification]] — same split discipline, different representation.
 - [[ml-learning-paradigms]] — supervised learning, instantiated.
 - [[ml-for-security-domains]] — process behaviour is where this fraud example belongs.
