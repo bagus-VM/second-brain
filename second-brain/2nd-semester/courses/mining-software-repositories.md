@@ -3,7 +3,7 @@ title: "Mining Software Repositories"
 tags: [course, semester-2, mining-software-repositories]
 professor: "Prof. Dr. Steffen Herbold"
 semester: "WS 2026/27"
-exam_date: "preliminary: Wed 10 Feb 2027 14:00–16:00 and Mon 22 Mar 2027 10:00–12:00"
+exam_date: "Wed 10 Feb 2027 14:00–16:00 (student-confirmed 2026-12-02) and Mon 22 Mar 2027 10:00–12:00 (preliminary)"
 credits: "not stated in the ingested material"
 language: "English"
 source_count: 18

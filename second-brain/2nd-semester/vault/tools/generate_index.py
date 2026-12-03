@@ -102,13 +102,14 @@ lines.append("")
 lines.append("| Course | Professor | Exam | Page |")
 lines.append("|--------|-----------|------|------|")
 exam = {
-    "Introduction to Deep Learning": "TBD",
-    "Dependable Distributed Systems": "TBD",
-    "Virtual Machines and Runtime Systems": "1st: 11.02.2027 and 18.02.2027 / 2nd: 01.04.2027",
-    "Advanced IT Security": "05.04.2027",
-    "Reverse- and Reengineering": "two dates via Campus Portal (90 points / 90 min)",
-    "Mining Software Repositories": "10.02.2027 / 22.03.2027 (preliminary)",
-    "Search-Based Software Engineering": "written or oral, depends on participants; registration closed 03.11.2026",
+    "Introduction to Deep Learning": "05.02.2027",
+    "Dependable Distributed Systems": "16.02.2027",
+    "Bitcoin and Cryptocurrencies Technologies": "12.02.2027",
+    "Virtual Machines and Runtime Systems": "18.02.2027 (sole date)",
+    "Advanced IT Security": "11.02.2027 (sheet said 05.04.2027 — retake unresolved)",
+    "Reverse- and Reengineering": "23.02.2027 (Campus Portal, 90 points / 90 min)",
+    "Mining Software Repositories": "10.02.2027 / 22.03.2027 (2nd preliminary)",
+    "Search-Based Software Engineering": "08.02.2027; written or oral depends on participant count",
     "AI Engineering Lab (Block Seminar)": "report-based",
     "Seminar on Hardware Security Solutions for the Internet of Things": "04.01.2027 paper / 15.02.2027 talk",
 }

@@ -2,7 +2,7 @@
 title: "Semester 2 — Master Index"
 tags: [meta, index, semester-2]
 status: current
-last_updated: 2026-11-28
+last_updated: 2026-12-03
 ---
 
 # Semester 2 — Master Index
@@ -17,16 +17,16 @@ last_updated: 2026-11-28
 
 | Course | Professor | Exam | Page |
 |--------|-----------|------|------|
-| [[advanced-it-security]] | Posegga | 05.04.2027 | active |
+| [[advanced-it-security]] | Posegga | 11.02.2027 (sheet said 05.04.2027 — retake unresolved) | active |
 | [[ai-engineering-lab]] | — | report-based | active |
-| [[bitcoin-and-cryptocurrencies-technologies]] | — | — | active |
-| [[dependable-distributed-systems]] | Reiser | TBD | active |
-| [[introduction-to-deep-learning]] | Lemmerich | TBD | active |
-| [[mining-software-repositories]] | Herbold | 10.02.2027 / 22.03.2027 (preliminary) | active |
-| [[reverse-and-reengineering]] | Hammer | two dates via Campus Portal (90 points / 90 min) | active |
-| [[search-based-software-engineering]] | Fraser | written or oral, depends on participants; registration closed 03.11.2026 | active |
+| [[bitcoin-and-cryptocurrencies-technologies]] | — | 12.02.2027 | active |
+| [[dependable-distributed-systems]] | Reiser | 16.02.2027 | active |
+| [[introduction-to-deep-learning]] | Lemmerich | 05.02.2027 | active |
+| [[mining-software-repositories]] | Herbold | 10.02.2027 / 22.03.2027 (2nd preliminary) | active |
+| [[reverse-and-reengineering]] | Hammer | 23.02.2027 (Campus Portal, 90 points / 90 min) | active |
+| [[search-based-software-engineering]] | Fraser | 08.02.2027; written or oral depends on participant count | active |
 | [[seminar-hardware-security-iot]] | Anagnostopoulos | 04.01.2027 paper / 15.02.2027 talk | active |
-| [[virtual-machines-and-runtime-systems]] | Größlinger | 1st: 11.02.2027 and 18.02.2027 / 2nd: 01.04.2027 | active |
+| [[virtual-machines-and-runtime-systems]] | Größlinger | 18.02.2027 (sole date) | active |
 
 ## Concept Pages by Course
 

@@ -3,7 +3,7 @@ title: "Bitcoin and Cryptocurrencies Technologies"
 tags: [course, semester-2, bitcoin-and-cryptocurrencies-technologies]
 professor: "not stated in the ingested material"
 semester: "WS 2026/27"
-exam_date: "not stated in the ingested material"
+exam_date: "2027-02-12 (student, 2026-12-02; not stated in the ingested material)"
 credits: "not stated in the ingested material"
 language: "English"
 source_count: 2

@@ -3,7 +3,7 @@ title: "Search-Based Software Engineering"
 tags: [course, semester-2, search-based-software-engineering]
 professor: "Prof. Dr. Gordon Fraser"
 semester: "WS 2026/27"
-exam_date: "written or oral, depends on number of participants; no date stated in the ingested material"
+exam_date: "2027-02-08 (student, 2026-12-02); format still open — written or oral, depends on number of participants; no date in the ingested material"
 credits: "not stated in the ingested material"
 language: "English"
 source_count: 12

@@ -3,7 +3,7 @@ title: "Virtual Machines and Runtime Systems"
 tags: [course, semester-2, virtual-machines]
 professor: "Armin Größlinger"
 semester: "WS 2026/27"
-exam_date: "1st: 2027-02-11 and 2027-02-18; 2nd: 2027-04-01"
+exam_date: "2027-02-18 (student, 2026-12-02; sole exam date — the 11.02.2027 and 01.04.2027 printed in s00.pdf are superseded)"
 credits: "6 ECTS"
 language: "English"
 source_count: 11
@@ -21,7 +21,7 @@ What sits between your program and the hardware: the C runtime system, processes
 - **Lecture:** Tuesday 16:00–17:30, (IM) SR 007
 - **Tutorial:** Wednesday 12:15–13:45, (IM) HS 12
 - **Credits:** 6 ECTS — Master Informatik, Modulgruppe "Programmierung und Softwaresysteme"
-- **Exam:** written, 90 minutes — 1st exam: Thursday **11.02.2027** and Thursday **18.02.2027**, both 14:00–15:30; 2nd exam: Thursday 01.04.2027, 14:00–15:30 (rooms via Stud.IP). Register via Campus Portal in time. The two 1st-exam dates were both confirmed by the re-downloaded `s00.pdf` on 2026-11-21; what distinguishes them is not stated.
+- **Exam:** written, 90 minutes — Thursday **18.02.2027**, 14:00–15:30, room via Stud.IP. This is the first and only exam date the course lists (student, 2026-12-02). The re-downloaded `s00.pdf` (2026-11-21) had printed a second 1st-exam date (11.02.2027) and a 2nd exam on 01.04.2027, without saying how the two 1st-exam dates differed; both are superseded. Register via Campus Portal in time.
 - **Literature:** J. Smith, R. Nair, *Virtual Machines*, Morgan Kaufmann, 2005
 
 ## Syllabus

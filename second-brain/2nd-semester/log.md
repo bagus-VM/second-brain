@@ -166,3 +166,44 @@ Sources: everything under `raw/lectures/` with a modification time from 2026-11-
 **Two fixes to the tooling and to my own work.** The deep linter counted `[[X]]` inside code spans as broken links (146 false findings from the pointer-analysis notices), which contradicts the vault rule that code spans are not parsed; the script now strips inline code and fences before scanning, and the pages keep their exact notation. Separately, a bulk backtick pass I ran created nested spans in four RRE pages; those lines were rewritten by hand and the broken count is now 0.
 
 **Still open.** AITS slide 1, 16, 18-29 and 31 exist in neither PKI PDF; AITS lecture 5 is image-only for 13 of 18 slides; the AITS key-length table needs a lecturer's eye. SBSE's numbers were hand-computed because Python execution was blocked in that worker — they agree with the notebook's printed output but nothing there was machine-verified. MSR exercise 7 needs the PR export. VMRS sheets 4 and 5 remain unexecuted. Bitcoin has no stated professor or exam format.
+
+---
+
+## [2026-12-02] REGISTRY | Semester-2 exam dates | 8 course pages + index
+
+The student supplied the exam dates for the eight written/oral courses (given 2026-12-02),
+so the `exam_date` frontmatter, the affected body lines, `generate_index.py`'s hardcoded
+`exam` dict and the regenerated `index.md` Courses table now carry them instead of `TBD`:
+
+| Course | Date | Was |
+|---|---|---|
+| Introduction to Deep Learning | 05.02.2027 | TBD |
+| Search-Based Software Engineering | 08.02.2027 | no date in the material |
+| Mining Software Repositories | 10.02.2027 | preliminary already had it |
+| Advanced IT Security | 11.02.2027 | **05.04.2027** |
+| Bitcoin and Cryptocurrencies | 12.02.2027 | not stated in the material |
+| Dependable Distributed Systems | 16.02.2027 | TBD |
+| Virtual Machines and Runtime Systems | 18.02.2027 | 11.02 and 18.02 already listed |
+| Reverse- and Reengineering | 23.02.2027 | two dates via Campus Portal, no day |
+
+These dates are student-reported, not from `raw/`, so each frontmatter value says so and no
+page claims the slides printed them. Two open points: **Advanced IT Security** — the lecture-0
+organisation sheet prints 05.04.2027 and the student reports 11.02.2027, which also collides
+with the first Virtual Machines sitting; which is the first sitting is unresolved and recorded
+in that page's Open Questions. **Virtual Machines** — `s00` offers 11.02 and 18.02 without
+saying how they differ; the student's 18.02 is recorded as the sitting, 11.02 as still offered.
+No new pages and no concept changes.
+
+---
+
+## [2026-12-02] REGISTRY | correction — Virtual Machines has one exam date
+
+The student corrected the Virtual Machines and Runtime Systems entry: **18.02.2027 is the first
+and only examination**, not one of two offered dates. Course page frontmatter and body line, the
+`generate_index.py` exam dict and `index.md` now say 18.02.2027 alone; the 11.02.2027 second
+1st-exam date and the 01.04.2027 2nd exam that `s00.pdf` printed are recorded as superseded
+rather than deleted, so the deck's text is still auditable.
+
+Consequence: the Advanced IT Security 11.02.2027 no longer collides with a Virtual Machines
+sitting, and that sentence was removed from its Open Questions. The AITS 11.02 vs the sheet's
+05.04.2027 discrepancy is still open.

@@ -3,7 +3,7 @@ title: "Advanced IT Security"
 tags: [course, semester-2, advanced-it-security]
 professor: "Prof. Dr. Joachim Posegga"
 semester: "WS 2026/27"
-exam_date: "2027-04-05"
+exam_date: "2027-02-11 (student, 2026-12-02; lecture-0 sheet said 2027-04-05 — retake date unresolved)"
 credits: "TBD"
 language: "English"
 source_count: 19
@@ -22,7 +22,7 @@ A Master's-level security lecture (Posegga) whose exercise course prepares you f
 - **Exercise slots:** Thursdays, 10:00–12:00, 12:00–14:00, 14:00–16:00, 16:00–18:00 — room assignments in Stud.IP
 - **First exercise:** 29.10.2026
 - **Language:** English
-- **Exam:** written, 05.04.2027, 10:00–12:00
+- **Exam:** written, 11.02.2027 (student, 2026-12-02) — the lecture-0 organisation sheet prints 05.04.2027, so one of the two is the retake; 10:00–12:00 comes from the sheet
 
 ## Exercise Rules (from the intro sheet)
 
@@ -99,7 +99,7 @@ signed-but-wrong temperature reading — so the exam is not going to be about re
 - **Authentication, access control and protocols remain absent.** Public-key cryptography, signatures and PKI are now ingested (lecture 6), but agenda items 3–6 — authentication, access control, cryptographic protocols and real-life protocols (SSL/SSH) — have no material yet. The two-padlock key exchange at the end of lecture 5 is explicitly deferred to the protocols lecture.
 - **Two slide blocks are missing from the PKI deck itself.** Slides 16, 18–29 and 31 appear in neither export, and 51–53 are absent from the 1124 file; deterministic-encryption and padding detail may sit there.
 - Which of the four Thursday slots is the "real" one? The sheet lists all four with "check rooms in Stud.IP" — the slot structure is unresolved.
-- The lecture-0 slides name the exam date (05.04.2027) via the course organisation sheet; whether the written exam's duration and any sub-parts are specified anywhere is not stated.
+- The lecture-0 slides name the exam date (05.04.2027) via the course organisation sheet, but the student reports 11.02.2027 (2026-12-02) — which date is the first sitting is unresolved. Whether the written exam's duration and any sub-parts are specified anywhere is not stated.
 - Sheet 4's official solution does not match the task sheet's question set: the official Q5–Q6 are Caesar and Vigenère classroom exercises, while the sheet's Q5 (columnar transposition) has no official answer. Whether both versions were assigned is not stated.
 
 ## Connections

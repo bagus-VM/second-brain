@@ -3,7 +3,7 @@ title: "Introduction to Deep Learning"
 tags: [course, semester-2, deep-learning]
 professor: "Prof. Dr. Florian Lemmerich"
 semester: "WS 2026/27"
-exam_date: "TBD"
+exam_date: "2027-02-05 (student, 2026-12-02; no date in the ingested material)"
 credits: "TBD"
 language: "English"
 source_count: 16
@@ -90,7 +90,7 @@ Lecture 1 settles what exercise 1 left open. The exam is:
 - Explicitly **includes the first and the last lecture** — so the history lecture and the
   explainability wrap-up are both in scope.
 - A **resit** is offered before the start of the next semester.
-- Dates for both exams will be announced; the date is not yet in the material.
+- Dates for both exams will be announced; the material gives none. Student reports the first sitting as 05.02.2027 (2026-12-02); the retake date is still unknown.
 
 The slides also carry two warnings that shape how to study: *"no intentional omissions, but
 completeness of the slides is not guaranteed"* and *"the spoken word counts"* for exam content.

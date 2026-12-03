@@ -3,7 +3,7 @@ title: "Reverse- and Reengineering"
 tags: [course, semester-2, reverse-and-reengineering]
 professor: "Prof. Dr.-Ing. Christian Hammer"
 semester: "WS 2026/27"
-exam_date: "two dates via Campus Portal; Term 1 window 08.02.–05.03.2027 (sign-up 16.11.–15.12.2026), Term 2 window 22.03.–09.04.2027 (sign-up 01.03.–18.03.2027)"
+exam_date: "2027-02-23 (student, 2026-12-02; Term 1 window 08.02.–05.03.2027, sign-up 16.11.–15.12.2026; Term 2 window 22.03.–09.04.2027, sign-up 01.03.–18.03.2027); signed up via Campus Portal"
 credits: "6 ECTS"
 language: "English"
 source_count: 14

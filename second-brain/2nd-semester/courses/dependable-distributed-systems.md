@@ -3,7 +3,7 @@ title: "Dependable Distributed Systems"
 tags: [course, semester-2, dependable-distributed-systems]
 professor: "Prof. Dr. Hans P. Reiser"
 semester: "WS 2026/27"
-exam_date: "TBD"
+exam_date: "2027-02-16 (student, 2026-12-02; no date in the ingested material)"
 credits: "TBD"
 language: "English"
 source_count: 15
