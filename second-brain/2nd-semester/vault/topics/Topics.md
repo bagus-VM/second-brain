@@ -115,7 +115,16 @@ one used in `courses/<slug>.md`, so both layers sort together.
 | Dependable Distributed Systems | Exercise 6 — consensus with faults, failure detectors, rbcast with a failure detector | [[dependable-distributed-systems-exercise-6]] | — |
 | Dependable Distributed Systems | L7 State machine replication and Paxos | [[dependable-distributed-systems-lecture-7]] | 3 |
 | Dependable Distributed Systems | Exercise 7 — consensus with failure detectors, leader election | [[dependable-distributed-systems-exercise-7]] | — |
+| Dependable Distributed Systems | L8 Byzantine Paxos — validity variants, Bracha randomized agreement, PBFT | [[dependable-distributed-systems-lecture-8]] | 2 |
+| Dependable Distributed Systems | Exercise 8 — Paxos Made Live, Paxos/PBFT fault bounds, Byzantine quorums | [[dependable-distributed-systems-exercise-8]] | — |
+| Reverse- and Reengineering | L8 Dataflow analysis — CHA/RTA, lattices, monotone framework, sign analysis | [[reverse-and-reengineering-lecture-8]] | 2 |
+| Reverse- and Reengineering | Homework 8 — function-pointer CFA, lattice bounds, sign fixpoint | [[reverse-and-reengineering-exercise-8]] | — |
 | Bitcoin and Cryptocurrencies Technologies | L1 The whole deck — UTXO, Script, SegWit/Taproot, Lightning, Ark/Spark, stablecoins, MuSig2 | [[bitcoin-and-cryptocurrencies-technologies-lecture-1]] | 5 |
+| Advanced IT Security | L7 Authentication — factors, address trust, password hashing and salt, web activation | [[advanced-it-security-lecture-7]] | 2 |
+| Advanced IT Security | Exercise 7 — RSA arithmetic, textbook-RSA limits, low-exponent attack | [[advanced-it-security-exercise-7]] | — |
+| Introduction to Deep Learning | Exercise 7 — activation functions and initialization | [[introduction-to-deep-learning-exercise-7]] | 2 |
+| Mining Software Repositories | Exercise 8 — community smells on communication and collaboration graphs | [[mining-software-repositories-exercise-8]] | — |
+| Virtual Machines and Runtime Systems | Exercise Sheet 6 — interpreter variants, superinstructions, type inference | [[virtual-machines-and-runtime-systems-exercise-6]] | 2 |
 
 Lectures not yet held or not yet in `raw/` have no page — see the Gaps section of
 [[2nd-semester/index|the semester index]].

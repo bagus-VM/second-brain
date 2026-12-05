@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "2027-02-16 (student, 2026-12-02; no date in the ingested material)"
 credits: "TBD"
 language: "English"
-source_count: 15
+source_count: 17
 status: active
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 prerequisites: []
 ---
 
@@ -85,6 +85,8 @@ Overview pages:
 - [[dependable-distributed-systems-lecture-7]] — State machine replication, replica determinism,
   passive replication, Paxos (quorums, view change, safety/liveness)
 - [[dependable-distributed-systems-exercise-7]] — Exercise 7 (25 Nov 2026)
+- [[dependable-distributed-systems-lecture-8]] — Byzantine Paxos: validity variants, Bracha's randomized binary agreement, PBFT normal case, checkpoints and view change
+- [[dependable-distributed-systems-exercise-8]] — Exercise 8 (02 Dec 2026): Paxos Made Live reading, Paxos/PBFT fault bounds and Byzantine quorums
 
 | # | Topic | Source | Status |
 |---|-------|--------|--------|
@@ -105,6 +107,8 @@ Overview pages:
 | E6 | Exercise 6: consensus with one pre-start crash and in a synchronous model, failure detectors, rbcast with a perfect vs eventually perfect FD | `dds26-exercise06.pdf` | solved → [[dependable-distributed-systems-exercise-6]], `study/homework/.../dds-exercise-06-solution.md` |
 | 7 | State machine replication (active and passive), replica determinism, atomic broadcast as the ordering layer, Paxos: quorums, view change, safety and liveness | `Vorlesung/dds26w-07-repl-paxos.pdf` | ingested → [[dependable-distributed-systems-lecture-7]] |
 | E7 | Exercise 7: consensus with `S` and `⋄S` (round analysis, two proofs, one counterexample), leader election from `P`, eventual leader election from `⋄P`, Paxos quorum arithmetic | `dds26-exercise07.pdf` | solved → [[dependable-distributed-systems-exercise-7]], `study/homework/.../dds-exercise-07-solution.md` |
+| 8 | Byzantine Paxos: Byzantine faults and validity variants, Bracha randomized binary agreement, PBFT normal case (pre-prepare/prepare/commit), prepared/committed predicates, checkpoints, view change, optimizations | `dds2026w-08-bft.pdf` (34 content slides) | ingested → [[dependable-distributed-systems-lecture-8]] |
+| E8 | Exercise 8: Paxos Made Live (Chubby, disk corruption, leases, epochs, testing, production failures) + Paxos/PBFT fault bounds and Byzantine dissemination quorums | `dds26-exercise08.pdf` | solved → [[dependable-distributed-systems-exercise-8]] + `dds-exercise-08-solution.md` + `dds-exercise-08-quorums.py`; paper read from the public Google Research copy, not in `raw/` |
 
 ## The official solutions, and what they changed
 

@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "2027-02-11 (student, 2026-12-02; lecture-0 sheet said 2027-04-05 — retake date unresolved)"
 credits: "TBD"
 language: "English"
-source_count: 19
+source_count: 22
 status: active
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 prerequisites: []
 ---
 
@@ -47,7 +47,9 @@ Overview pages:
 - [[advanced-it-security-lecture-5]] — Lecture 5: randomness, PRNG/CSPRNG, LCG and Blum Blum Shub, keys and key management
 - [[advanced-it-security-lecture-6]] — Lecture 6: public-key cryptography, RSA pitfalls, signatures, certificates, X.509 and PKI
 - [[advanced-it-security-exercise-5]] — Sheet 5: block vs stream, OTP arithmetic, substitution, transposition, Enigma cribs (official solutions)
-- [[advanced-it-security-exercise-6]] — Sheet 6: ECB vs CBC on a 4-bit cipher, CSPRNGs, an LCG, key management
+- [[advanced-it-security-exercise-6]] — Sheet 6: ECB vs CBC on a 4-bit cipher, CSPRNGs, an LCG, key management (official solutions arrived 2026-12-04)
+- [[advanced-it-security-lecture-7]] — Lecture 7: authentication, password storage and salt, address-based trust, web activation
+- [[advanced-it-security-exercise-7]] — Sheet 7: symmetric vs public key, RSA arithmetic and the low-exponent attack
 
 | # | Topic | Source | Status |
 |---|-------|--------|--------|
@@ -63,7 +65,9 @@ Overview pages:
 | E3 | Hash functions, birthday work, symmetric encryption and relay confidentiality — discussion 12.11.2026 | `Advanced_IT_Sec_Exercise_3.pdf` + `Exercise_3_with_solutions.pdf` | answered + officially cross-checked → [[advanced-it-security-exercise-3]]; solution PDF adds questions absent from the task sheet |
 | E4 | Attack models, substitution, Caesar, Vigenère and transposition — discussion 19.11.2026 | `Advanced_IT_Sec_Exercise_4.pdf` + `Exercise_4_with_solutions.pdf` (official answers) | answered + officially cross-checked → [[advanced-it-security-exercise-4]]; official PDF confirms Q1–Q4 but its Q5–Q6 are extra classroom questions and it has no transposition answer |
 | E5 | Block vs stream ciphers, 1000-bit block arithmetic, keystream reuse, OTP conditions and 2048/512-byte key-bit arithmetic, monoalphabetic substitution, reused 8-bit pad, columnar transposition, Enigma cribs — discussion 26.11.2026 | `Exercise_5_with_solutions.pdf` (official solutions inline) | answered and cross-checked → [[advanced-it-security-exercise-5]]; every printed number recomputed, all agree |
-| E6 | ECB vs CBC (a 4-bit substitution cipher, blocks 1,1,4,1, IV = 0), CSPRNGs and the next-bit test, an LCG with period 16, key management and key agreement — discussion 03.12.2026 | `Advanced_IT_Sec_Exercise_6.pdf` | solved → [[advanced-it-security-exercise-6]] + `ecb_cbc_modes.py`; no official solution PDF in `raw/` |
+| E6 | ECB vs CBC (a 4-bit substitution cipher, blocks 1,1,4,1, IV = 0), CSPRNGs and the next-bit test, an LCG with period 16, key management and key agreement — discussion 03.12.2026 | `Advanced_IT_Sec_Exercise_6.pdf` + `Exercise_6_with_solutions.pdf` (official answers; header mislabels it Sheet 7) | solved and officially cross-checked → [[advanced-it-security-exercise-6]] + `ecb_cbc_modes.py`; all answers agree |
+| 7 | Authentication: identification vs authentication, four factor classes, address-based trust (`.rhosts`, `hosts.equiv`), password hashing and 12-bit salt, shadow passwords, web activation, the 2003 Passport .NET reset flaw | `20261201_3_Authentication.pdf` (16 slides) | ingested → [[advanced-it-security-lecture-7]]; slides 5 and 12 have no text layer |
+| E7 | Symmetric vs public key, one-way and trapdoor functions, RSA key generation/encryption/decryption, textbook-RSA limits, the `m^3 < n` low-exponent attack — discussion 10.12.2026 | `Advanced_IT_Sec_Exercise_7.pdf` | solved → [[advanced-it-security-exercise-7]] + `advanced-it-security-exercise-07-solution.md`; no official solution in `raw/` |
 | 4 | WLAN threat model and WEP (RC4 as a Vernam cipher, 24-bit IV reuse, the birthday-collision attack), block ciphers, cipher modes (ECB/CBC/OFB/CFB/CTR), product ciphers and the avalanche effect, DES/2DES/3DES, Feistel, AES | `20261117_1_Symmetric.pdf` (slides 94–126) | ingested → [[advanced-it-security-lecture-4]]; slides 103–116 are image-only and the deck ends mid-topic at slide 126 |
 | 5 | Randomness: natural sources, PRNGs, CSPRNGs, the LCG `x_{n+1} = (a·x_n + c) mod m`, Blum Blum Shub, browser noise; then keys, Kerckhoffs' principle, the six key-management questions, keyloggers and the WHID-Elite implant, non-unique device certificates, and why symmetric key distribution forces public key | `20261119_1_Symmetric.pdf` (slides 127–144) | ingested → [[advanced-it-security-lecture-5]]; slides 127–134 are image-only titles, 137/138/140/141/142 have no usable text |
 | 6 | Public-key cryptography: Diffie–Hellman 1976, one-way and trapdoor functions, RSA construction/correctness/pitfalls, NIST key-length table; then Merkle–Hellman knapsack, elliptic curves, signatures, electronic signatures, non-repudiation, certificates, CAs, X.509, PKI life cycle, revocation, OCSP, validation, PKI incidents, conclusions | `20261119_2_PKI.pdf` (slides 2–15, 17, 30) + `20261124_2_PKI.pdf` (slides 32–78, minus 51–53) | ingested → [[advanced-it-security-lecture-6]]; the two files are sequential parts of one deck, not two versions of it |
@@ -96,7 +100,7 @@ signed-but-wrong temperature reading — so the exam is not going to be about re
 
 ## Open Questions
 
-- **Authentication, access control and protocols remain absent.** Public-key cryptography, signatures and PKI are now ingested (lecture 6), but agenda items 3–6 — authentication, access control, cryptographic protocols and real-life protocols (SSL/SSH) — have no material yet. The two-padlock key exchange at the end of lecture 5 is explicitly deferred to the protocols lecture.
+- **Authentication is now ingested; access control and protocols remain absent.** Lecture 7 covers authentication (agenda item 3). Agenda items 4–6 — access control, cryptographic protocols and real-life protocols (SSL/SSH) — still have no material. The two-padlock key exchange at the end of lecture 5 is explicitly deferred to the protocols lecture.
 - **Two slide blocks are missing from the PKI deck itself.** Slides 16, 18–29 and 31 appear in neither export, and 51–53 are absent from the 1124 file; deterministic-encryption and padding detail may sit there.
 - Which of the four Thursday slots is the "real" one? The sheet lists all four with "check rooms in Stud.IP" — the slot structure is unresolved.
 - The lecture-0 slides name the exam date (05.04.2027) via the course organisation sheet, but the student reports 11.02.2027 (2026-12-02) — which date is the first sitting is unresolved. Whether the written exam's duration and any sub-parts are specified anywhere is not stated.

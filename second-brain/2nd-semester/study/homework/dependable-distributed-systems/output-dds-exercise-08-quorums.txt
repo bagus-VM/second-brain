@@ -1,0 +1,18 @@
+Paxos n=7: quorum=4, permanent failures with safety+liveness=3
+temporary crashes: safety is independent of how many replicas are down;
+liveness needs a live majority: 4
+  down=0: alive=7, progress_possible=True
+  down=1: alive=6, progress_possible=True
+  down=2: alive=5, progress_possible=True
+  down=3: alive=4, progress_possible=True
+  down=4: alive=3, progress_possible=False
+  down=5: alive=2, progress_possible=False
+  down=6: alive=1, progress_possible=False
+  down=7: alive=0, progress_possible=False
+PBFT n=4, f=1: quorum=3, minimum pairwise intersection=2 >= f+1=2
+PBFT n=7, f=2: quorum=5, minimum pairwise intersection=3 >= f+1=3
+PBFT n=10, f=3: quorum=7, minimum pairwise intersection=4 >= f+1=4
+PBFT n=13, f=4: quorum=9, minimum pairwise intersection=5 >= f+1=5
+PBFT n=16, f=5: quorum=11, minimum pairwise intersection=6 >= f+1=6
+PBFT n=7, f=2, faulty=[0, 3]: every quorum pair intersects in a correct node
+all exercise-8 quorum checks passed

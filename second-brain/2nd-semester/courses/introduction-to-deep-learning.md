@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "2027-02-05 (student, 2026-12-02; no date in the ingested material)"
 credits: "TBD"
 language: "English"
-source_count: 16
+source_count: 20
 status: active
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 prerequisites: []
 ---
 
@@ -60,6 +60,7 @@ Overview pages:
 - [[introduction-to-deep-learning-lecture-4]] — Lecture 4: the XOR problem, multilayer perceptrons, expressivity and backpropagation
 - [[introduction-to-deep-learning-lecture-5]] — Lecture 5: output heads and losses, activation functions, preprocessing and initialisation, optimisers, regularisation
 - [[introduction-to-deep-learning-test-1]] — Test 1 (Winter 2026/27), worked and cross-checked against the official solutions
+- [[introduction-to-deep-learning-exercise-7]] — Exercise 7: activation functions and initialization (ReLU/tanh variance, softmax, sigmoid), with the demo notebook
 - [[deep-learning-course-roadmap]] — the whole 15-week schedule
 
 | # | Topic | Source | Status |
@@ -78,6 +79,7 @@ Overview pages:
 | L4 | Multilayer perceptrons I: the XOR problem and linear separability, MLP architecture, expressivity and the universal approximation theorem, backpropagation through a 2-2-1 network | `04_multi_layer_nns_1.pdf` | ingested → [[introduction-to-deep-learning-lecture-4]] |
 | L5 | Multilayer feedforward networks II: output layers and losses (regression, learned-scale uncertainty, mixture density, cross-entropy and softmax), activation functions, preprocessing and initialisation, optimisers, capacity and regularisation, monitoring, batch normalisation | `05_multi_layer_nns_2.pdf` | ingested → [[introduction-to-deep-learning-lecture-5]], [[uncertainty-estimation-with-gaussian-outputs]], [[mixture-density-networks]], [[regularization-for-deep-networks]] |
 | T1 | Test 1: k-fold vs single split, ReLU6 forward pass and MSE, a computation graph, two gradient-descent steps, a PyTorch training-loop bug | `06-test1/test1.pdf` + `test1-solutions.pdf` | solved and numerically checked → [[introduction-to-deep-learning-test-1]] |
+| E7 | Activation functions and initialization: ReLU and tanh variance derivations, softmax shift invariance, sigmoid derivative; demo notebook with the depth table and dead-neuron measurements | `07_homeworkw.pdf` + `07_homework_solutions.pdf` + `07_demo.ipynb` + `07_blackboard_notes.pdf` (handwritten, transcribed 2026-12-05) + 3 `.pt` checkpoints | solved → [[introduction-to-deep-learning-exercise-7]] + `idl-exercise-07-solution.md`; official solution leaves Q3 (tanh) unanswered; notebook not re-run (no PyTorch) |
 
 ## The Exam Is Now Specified
 

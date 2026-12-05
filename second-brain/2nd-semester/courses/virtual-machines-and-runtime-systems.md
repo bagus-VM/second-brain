@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "2027-02-18 (student, 2026-12-02; sole exam date — the 11.02.2027 and 01.04.2027 printed in s00.pdf are superseded)"
 credits: "6 ECTS"
 language: "English"
-source_count: 11
+source_count: 12
 status: active
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 prerequisites: []
 ---
 
@@ -55,6 +55,7 @@ Overview pages:
 - [[virtual-machines-and-runtime-systems-exercise-3]] — Sheet 3 (exceptions, memory management, `LD_PRELOAD` allocator)
 - [[virtual-machines-and-runtime-systems-exercise-4]] — Sheet 4 (Prolog predicates, logic programming in Java)
 - [[virtual-machines-and-runtime-systems-exercise-5]] — Sheet 5 (jasmin sieve, `invokespecial`, MiniVM)
+- [[virtual-machines-and-runtime-systems-exercise-6]] — Sheet 6 (interpreter variants, superinstructions, JVM type inference)
 
 | # | Topic | Source | Status |
 |---|-------|--------|--------|
@@ -69,6 +70,7 @@ Overview pages:
 | 4 | VM taxonomy (process/system, same/different ISA); Java class file, bytecode and instruction families; interpretation (FDE, threading, predecoding, super instructions, stack caching); stack type inference; vtables and `invokeinterface`; garbage collection (reference counting, mark and sweep, two-space copying, conservative, concurrent, generational, cost model) | `s04.pdf`, 109 slides | ingested → [[virtual-machines-and-runtime-systems-lecture-4]] |
 | S4 | Prolog: `leq`/`allleq`/`sorted` over Peano numerals and `cons` lists, then the same three clauses in the Java CPS engine. **Not executed**: `swipl` exists only in the CIP pool and there is no JDK here, so every answer is hand-executed and checked against a Python port | `04.pdf`, `prolog.zip` | ingested → [[virtual-machines-and-runtime-systems-exercise-4]] |
 | S5 | Java bytecode by hand: sieve of Eratosthenes in jasmin; `invokespecial` vs `invokenonvirtual`; MiniVM frame layout and `startMethod`/`returnFromMethod`. **Not executed**: no JDK/jasmin/cmake on this host, traces are hand-executed | `05.pdf`, `A.j`, `SumUp.j`, `Primes.j`, `minivm.zip` | ingested → [[virtual-machines-and-runtime-systems-exercise-5]] |
+| S6 | Interpreter variants (threaded, direct threaded, two superinstructions) and JVM bytecode type inference | `06.pdf`, `interp.cc`, `Makefile` | ingested, implemented and **run** → [[virtual-machines-and-runtime-systems-exercise-6]]; medians 0.339/0.312/0.164/0.126 s for FDE/threaded/direct/super, traces equivalent; type inference hand-derived (no JDK) |
 
 ## Exercise Sheet 1 (due 22.10.2026, discussion 23.10.2026)
 

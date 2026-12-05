@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "2027-02-23 (student, 2026-12-02; Term 1 window 08.02.–05.03.2027, sign-up 16.11.–15.12.2026; Term 2 window 22.03.–09.04.2027, sign-up 01.03.–18.03.2027); signed up via Campus Portal"
 credits: "6 ECTS"
 language: "English"
-source_count: 14
+source_count: 16
 status: active
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 prerequisites: ["Compiler construction or software analysis (lexing, parsing, intermediate representation)"]
 ---
 
@@ -106,6 +106,8 @@ Overview pages:
 - [[reverse-and-reengineering-lecture-7]] — Pointer analysis: normalisation, the cubic bitvector solver, Steensgaard's unification, control-flow analysis
 - [[reverse-and-reengineering-exercise-6]] — Homework 6 (24.11.2026): identifier normalisation, pointer normalisation, address-taken and Andersen constraints
 - [[reverse-and-reengineering-exercise-7]] — Homework 7 (01.12.2026): Andersen vs Steensgaard on three snippets, solved and verified
+- [[reverse-and-reengineering-lecture-8]] — Dataflow analysis: OO call resolution (CHA/RTA/VTA), lattices, monotone framework, sign analysis and worklists
+- [[reverse-and-reengineering-exercise-8]] — Homework 8 (08.12.2026): function-pointer CFA, lattice bounds, sign-analysis fixpoint, solved and verified
 
 | # | Topic | Source | Status |
 |---|-------|--------|--------|
@@ -123,6 +125,8 @@ Overview pages:
 | H6 | Identifier normalisation, pointer normalisation into canonical forms, address-taken points-to sets, Andersen constraint generation | `hw06.pdf` | task note → [[reverse-and-reengineering-exercise-6]] + `study/homework/.../hw06.md`; sheet is not for submission |
 | 7 | Pointer analysis: normalisation into six forms, the cubic DAG/bitvector solver, cycle collapsing, Steensgaard's unification, control-flow analysis and the interprocedural CFG | `07-Pointer_Analysis.pdf` (43 slides) | ingested → [[reverse-and-reengineering-lecture-7]] |
 | H7 | Andersen's and Steensgaard's analyses on three snippets: constraints, solutions, efficiency, precision | `hw07.pdf` (2 pages, dated 01.12.2026) | task note + worked solutions → [[reverse-and-reengineering-exercise-7]] + `study/homework/.../hw07.md`; sheet is not for submission |
+| 8 | Dataflow analysis: the inc/dec/ide CFA example, OO call resolution (simple/CHA/RTA/VTA), flow-sensitivity, lattices, monotone functions, fixed-point theorem, naive and worklist solvers, sign analysis | `08-DataflowAnalysis.pdf` (45 slides) | ingested → [[reverse-and-reengineering-lecture-8]]; formula text layer damaged in places |
+| H8 | Function-pointer CFA constraints and cubic solution, powerset and bounded-number lattice bounds, sign-analysis CFG/transfer functions/worklist fixpoint | `hw08.pdf` (2 pages, dated 08.12.2026) | task note + worked solutions → [[reverse-and-reengineering-exercise-8]] + `study/homework/.../hw08.md` + `hw08-verify.py`; sheet is not for submission |
 
 ## Concept Pages
 

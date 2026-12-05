@@ -1,0 +1,13 @@
+f(4) = 4^3 mod 33 = 64 mod 33 = 31
+f(5) = 5^3 mod 33 = 125 mod 33 = 26
+n = 187, phi = 160, d = 23, e*d mod phi = 1
+public key = (187, 7), private key = (187, 23)
+c = 42^7 mod 187 = 15
+m' = 15^23 mod 187 = 42
+m^3 = 27, m = 3; no private key needed
+LCG (5x+3) mod 16: [13, 4, 7, 6, 1, 8, 11, 10]
+LCG (3x+5) mod 16: [11, 6, 7, 10, 3, 14, 15, 2]
+LCG (3x+5) mod 17: [11, 4, 0, 5, 3, 14, 13, 10]
+blocks=[1, 1, 4, 1] IV=0: ECB=[11, 11, 12, 11] CBC=[11, 2, 14, 1] dec=[1, 1, 4, 1]
+blocks=[2, 2, 5, 2] IV=3: ECB=[0, 0, 3, 0] CBC=[11, 15, 2, 6] dec=[2, 2, 5, 2]
+all exercise-7 and official-sheet-6 checks passed

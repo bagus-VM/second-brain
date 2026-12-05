@@ -207,3 +207,118 @@ rather than deleted, so the deck's text is still auditable.
 Consequence: the Advanced IT Security 11.02.2027 no longer collides with a Virtual Machines
 sitting, and that sentence was removed from its Open Questions. The AITS 11.02 vs the sheet's
 05.04.2027 discrepancy is still open.
+
+## [2026-12-04] INGEST | this week's lecture and exercise material across six courses | 10 concepts, 9 topic pages, 6 homework notes
+
+**Advanced IT Security.** Lecture 7 (file `20261201_3_Authentication.pdf`, agenda item 3) →
+[[advanced-it-security-lecture-7]] with [[password-based-authentication]] and
+[[address-based-authentication]]: identification vs authentication, the four factor classes,
+`.rhosts`/`hosts.equiv` and transitive trust, the 1979 Bell Labs password study, hash storage,
+12-bit salt, shadow passwords, the PHP activation flow and the 2003 Passport .NET reset flaw.
+Slides 5 and 12 have no text layer. Sheet 7 → [[advanced-it-security-exercise-7]] and a worked
+solution: `n=187`, `phi=160`, `d=23`, `c=15`, decryption returns 42, and the `m^3<n`
+low-exponent attack recovers `m=3`; `advanced-it-security-exercise-07.py` asserts every number.
+The official sheet-6 PDF arrived and was cross-checked against the existing solution: every answer
+agrees, including the classroom ECB/CBC instance and all three LCGs. Its header is a template
+error ("Sheet 7, 10 December") while the content is sheet 6. One extra observation: the classroom
+`(3x+5) mod 16` generator has period 8, not 16.
+
+**Dependable Distributed Systems.** Lecture 8 (Byzantine Paxos) →
+[[dependable-distributed-systems-lecture-8]] with [[practical-byzantine-fault-tolerance]] and
+[[byzantine-consensus]]: Byzantine validity variants, Bracha's randomized binary agreement, PBFT
+pre-prepare/prepare/commit, prepared/committed predicates, checkpoints and view change. Exercise
+8 → [[dependable-distributed-systems-exercise-8]] and a full solution. The paper is not in
+`raw/`; 8.1–8.8 were read from the authors' public Google Research PDF with section references,
+and 8.9–8.10 are answered from the lectures. `dds-exercise-08-quorums.py` checks the 7-server
+Paxos bounds, PBFT `f=2`, and all 441 quorum pairs for `n=7, f=2` intersect in a correct node.
+The re-downloaded `dds2026w-07-repl-paxos.pdf` is byte-identical (same MD5) to the already
+ingested tracked `dds26w-07-repl-paxos.pdf`, so it was not ingested twice; both remain in `raw/`.
+
+**Introduction to Deep Learning.** Exercise 7 →
+[[introduction-to-deep-learning-exercise-7]] with [[weight-initialization]] and
+[[vanishing-and-exploding-gradients]]. The solution supplies the tanh derivation the official PDF
+omits, proves softmax shift invariance and the sigmoid maximum 0.25, and records the notebook's
+depth table and dead-neuron experiment as source-reported: there is no PyTorch on this host, so
+the notebook was not re-run. `07_blackboard_notes.pdf` is six handwritten image pages; the vision
+backend rejects the images and tesseract produces no usable text, so nothing is attributed to it.
+The three `.pt` files are valid PyTorch zip archives and were inspected, not executed.
+
+**Mining Software Repositories.** Exercise 8 →
+[[mining-software-repositories-exercise-8]] and a task/method note. The theory is answered:
+black cloud = bottleneck + the temporal condition, lone wolf = silo + a collaboration edge, and
+the detection loop tests `has_path` on the communication graph for pairs from the collaboration
+graph. Graph construction, detection and drawing are blocked on an issue export, a commit export
+and the Tamburri paper, none of which is in `raw/`. The sheet's LLM-directed instruction and
+video URL are recorded as a source fact and not followed; the student's standing decision for
+ungraded sheets applies.
+
+**Reverse- and Reengineering.** Lecture 8 →
+[[reverse-and-reengineering-lecture-8]] with [[class-hierarchy-analysis]] and
+[[rapid-type-analysis]]: the inc/dec/ide CFA example, OO call resolution, flow-sensitivity, the
+lattice/monotone framework and sign analysis. The general theory already existed in Semester 1
+(`data-flow-analysis`, `lattice`, `monotone-framework`, `sign-analysis`,
+`iterative-data-flow-analysis`), so no duplicate pages were made. Homework 8 →
+[[reverse-and-reengineering-exercise-8]] and `hw08.md` + `hw08-verify.py`: the CFA least solution
+is `[[y]]={g}` with direct targets `f,f` and computed target `g`, the lattice bounds are
+`{1,2,3}` and `{2}` (and `max`/`min` on `N_k`), and the sign worklist reaches `(?,?,?)` at the
+loop head and exit because `i = - + + = ?` and the join with the back edge lifts `x` and `y` to
+top. The sheet is not for submission.
+
+**Virtual Machines and Runtime Systems.** Sheet 6 →
+[[virtual-machines-and-runtime-systems-exercise-6]] with [[interpreter-dispatch-techniques]] and
+[[jvm-bytecode-type-inference]]. All four interpreters were implemented and **run** on this Linux
+host: FDE, threaded and direct-threaded debug traces are byte-identical, the superinstruction
+trace is shorter and ends in the same state, and 100,000,000-iteration medians are 0.339 s
+(FDE), 0.312 s (threaded), 0.164 s (direct) and 0.126 s (two superinstructions). The type
+inference half is hand-derived because there is no JDK: the original code underflows at the first
+`iadd` and reads uninitialized local 0; the repair initializes local 0 and pushes the counter.
+
+**Registries and verification.** Six course pages updated, `Topics.md` gained 9 rows,
+`Homework.md` gained 6 deliverable rows and 11 coverage rows, `Courses.md` counts were recomputed
+from frontmatter (AITS 30, DDS 34, IDL 49, MSR 19, RRE 25, VMRS 21), and `generate_index.py`'s
+gap paragraphs were refreshed before regenerating `index.md`: **201 concepts / 96 topics / 10
+courses**. Deep lint: 201 concept pages, 0 truncated sections, 0 missing frontmatter, 0 broken
+wikilinks, 0 index gaps, 1 hard finding — the long-standing out-of-scope `course.md` pair in
+`1st-semester/courses/{introduction-to-microelectronics,iot-security}/`. The old `lint_vault.py`
+additionally prints the `[[f]]`, `[[y]]`, `[[C1]]`-style CFA notation in `hw08.md` as broken
+links; those literals are inside code spans, which the deep linter strips, so they are false
+positives of the old linter, not broken notes.
+
+**Still open.** IDL exercise 7's notebook was not re-run (no PyTorch) and its blackboard PDF is
+unreadable; MSR exercise 8 needs the issue/commit exports and the Tamburri paper; DDS exercise
+8's paper is external to `raw/`; VMRS sheet 6's bytecode half was not assembled (no JDK). The
+AITS lecture-0 exam date (05.04.2027) vs the student-reported 11.02.2027 remains unresolved.
+IDL `05-mlp` was already in `raw/` before this batch and is the one exercise unit still without a
+task note; it is now recorded as a pre-existing gap in `Homework.md` rather than silently
+overlooked.
+
+## [2026-12-05] INGEST | Image-only sources from the 2026-12-04 batch, re-read with vision | 5 pages
+
+The 2026-12-04 batch ran on a text-only model. `07_blackboard_notes.pdf` is six photographed
+panels of handwriting with no text layer; `tesseract` returns noise, and that batch recorded the
+file as unreadable in four places instead of guessing at it. It was transcribed today with a
+vision model (symbols re-checked on the two math panels against the derivation the sheet asks
+for), and the content is not a duplicate of the sheet: the board supplies the PnP setup — why
+hidden units need non-linearity and what the output layer needs instead, the sigmoid *sign*
+problem (all-positive outputs force every gradient into one sign, so the 2-D update zig-zags),
+tanh/ReLU/Leaky ReLU with the bias-above-zero dead-unit mitigation, the "ReLU with a small
+learning rate, tanh over sigmoid in RNNs" rule of thumb, Xavier versus He — and it derives
+`Var(y) = D_in·Var(x)·Var(w)` generically, so `Var(w) = 1/D_in` preserves the variance across
+layers. That generic proof is the board's version of the sheet's question 3(a).
+
+Pages: [[introduction-to-deep-learning-exercise-7]] (Core Map branch + the open question about
+the PDF resolved), [[weight-initialization]] (board proof recorded; a real arithmetic error
+fixed — `4/(128+1024)` was printed as `0.003478`, it is `0.003472`), [[activation-functions]]
+(the sign problem added to Common Pitfalls, and its open question "no guidance on choosing an
+activation" answered from the board's rule of thumb), `idl-exercise-07-solution.md` (caveat
+corrected and a six-panel board section added), and the IDL course page's E7 row.
+
+**Advanced IT Security.** [[advanced-it-security-lecture-7]] listed slides 5 and 12 as unread.
+Slide 5 is not a figure: it is the NSC TG-017 factor table (knowledge / ownership /
+characteristic), now transcribed into the Lecture Structure. Slide 12 is genuinely empty apart
+from the header bar — a section divider, so nothing was lost.
+
+Not re-run: the demo notebook and the three `.pt` checkpoints still need PyTorch, which is not
+installed here. Unchanged: the VMRS, DDS, MSR, RRE and AITS pages from the 2026-12-04 batch,
+which were audited against their extracted text today — every number traces to a source, a
+printed percentage or a computation, and the figure-only slides are already flagged as such.

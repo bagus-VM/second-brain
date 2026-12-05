@@ -2,14 +2,14 @@
 title: "Semester 2 — Master Index"
 tags: [meta, index, semester-2]
 status: current
-last_updated: 2026-12-03
+last_updated: 2026-12-05
 ---
 
 # Semester 2 — Master Index
 
 > Maintained by Professor White. Generated from note frontmatter; re-run `vault/tools/generate_index.py` after an ingest.
 
-**Courses:** 10 registered · **Concept pages:** 191 · **Topic pages:** 87
+**Courses:** 10 registered · **Concept pages:** 201 · **Topic pages:** 96
 
 ---
 
@@ -57,7 +57,7 @@ last_updated: 2026-12-03
 
 | Page | Summary | Sources | Status |
 |------|---------|---------|--------|
-| [[activation-functions]] | An activation function replaces the perceptron's step with a differentiable non-linearity — sigmoid, tanh, ReLU, Leaky ReLU or GELU — whi… | 1 | current |
+| [[activation-functions]] | An activation function replaces the perceptron's step with a differentiable non-linearity — sigmoid, tanh, ReLU, Leaky ReLU or GELU — whi… | 2 | current |
 | [[backpropagation]] | Backpropagation is the efficient computation of ∂L/∂w for an arbitrary network by walking the computation graph backward: each node multi… | 1 | current |
 | [[binary-cross-entropy]] | Binary cross-entropy is the negative log-likelihood of a Bernoulli model — L = −y log ŷ − (1−y) log(1−ŷ) — and it is the right loss for a… | 1 | current |
 | [[class-imbalance]] | When the positive class is rare, accuracy is a base-rate artefact rather than a result — the classifier that never says "positive" scores… | 1 | current |
@@ -104,6 +104,8 @@ last_updated: 2026-12-03
 | [[support-vector-machines]] | Of all the hyperplanes that separate two classes, take the one with the widest margin to the closest points — and if no hyperplane can do… | 1 | current |
 | [[uncertainty-estimation-with-gaussian-outputs]] | Let the network predict the *spread* of its own noise as well as its mean — a second output `g_w(x)` in place of the fixed `σ` — and the… | 1 | current |
 | [[universal-approximation-theorem]] | The universal approximation theorem says a single hidden layer with enough neurons can approximate any continuous function on a compact d… | 1 | current |
+| [[vanishing-and-exploding-gradients]] | Vanishing and exploding gradients are the two failure modes of a deep product of Jacobians: when each layer shrinks the gradient, early l… | 2 | current |
+| [[weight-initialization]] | Weight initialization chooses the variance of each layer's initial weights so that activations and backpropagated gradients neither vanis… | 3 | current |
 
 ### Dependable Distributed Systems
 
@@ -111,6 +113,7 @@ last_updated: 2026-12-03
 |------|---------|---------|--------|
 | [[atomic-broadcast]] | Atomic broadcast reliably delivers messages in the same total order at every correct process, but choosing that order is difficult when p… | 1 | current |
 | [[broadcast-order-semantics]] | Reliable broadcast orders nothing; FIFO, causal and total order are three independent add-ons, and the specification slide assembles them… | 1 | current |
+| [[byzantine-consensus]] | Byzantine consensus keeps agreement and termination but has to redefine validity, because a faulty proposer can claim to have proposed an… | 1 | current |
 | [[byzantine-reliable-broadcast]] | Bracha reliable broadcast uses echo and ready votes so Byzantine processes cannot make correct processes deliver different values or leav… | 1 | current |
 | [[causal-broadcast-history-algorithm]] | Attach to every broadcast the list of messages you delivered since your last one, and deliver a message only after everything in its hist… | 1 | current |
 | [[clock-synchronization-problem]] | Physical clocks never agree, they only disagree at different rates — and the first thing that breaks when they disagree is any snapshot o… | 1 | current |
@@ -131,6 +134,7 @@ last_updated: 2026-12-03
 | [[ntp-clock-discipline]] | Once the peers have agreed on an offset, something still has to apply it to a running clock: NTP runs a phase-locked loop to absorb short… | 1 | current |
 | [[paxos]] | Paxos fixes the order of client requests by having a leader attach sequence numbers and a majority accept each one, with a preparation ph… | 2 | current |
 | [[physical-clock-drift]] | No two physical clocks start at the same reading or run at the same rate, so without synchronisation the difference between them grows wi… | 1 | current |
+| [[practical-byzantine-fault-tolerance]] | PBFT is a state-machine-replication protocol that stays safe with up to `f` Byzantine replicas when `\|R\| = 3f+1`, using three all-to-al… | 1 | current |
 | [[redundancy-forms]] | Redundancy comes in exactly three flavours — extra copies, extra tries, and extra information — and every dependable technique in the cou… | 2 | current |
 | [[reliable-broadcast-and-echo-algorithm]] | Reliable broadcast is best-effort broadcast plus three named properties, and the echo algorithm achieves it with one rule: relay to every… | 1 | current |
 | [[resilience-vs-dependability]] | Dependability is the quality of a service you can justifiably rely on, while resilience adds the requirement that this reliability surviv… | 3 | current |
@@ -151,7 +155,9 @@ last_updated: 2026-12-03
 | [[errno-error-handling]] | C has no exceptions, so functions report failure through their return value and stash the reason in the global `errno` — and the two must… | 1 | current |
 | [[exception-handling-implementation]] | Exceptions are implemented so that code which never throws pays nothing: hardware and kernel raise `SIGSEGV`/`SIGFPE`, and the runtime fi… | 1 | current |
 | [[garbage-collection]] | Garbage collection frees heap chunks the program can no longer reach, and the three classic algorithms — reference counting, mark and swe… | 1 | current |
+| [[interpreter-dispatch-techniques]] | Fetch-decode-execute interpretation, computed-goto threading, direct threading with predecoding, and superinstructions attack different p… | 4 | current |
 | [[java-bytecode]] | Java bytecode is the instruction set of a stack machine in which every operation is typed, every operand is named by a constant-pool inde… | 1 | current |
+| [[jvm-bytecode-type-inference]] | JVM bytecode type inference is a control-flow analysis that assigns an abstract operand-stack shape and local-variable types to every pro… | 2 | current |
 | [[jvm-memory-areas]] | A JVM owns five memory areas — heap, per-thread stacks, method area, runtime constant pool, native method stack — and only the heap and t… | 1 | current |
 | [[ld-preload-symbol-interposition]] | `LD_PRELOAD` names shared libraries the loader maps *before* the ones the program asked for, so the symbols they define win the global lo… | 2 | current |
 | [[process-memory-layout]] | A process is a program in execution — text plus data, where data splits into data, BSS, heap and stack — laid out in a *virtual* address… | 2 | current |
@@ -170,6 +176,7 @@ last_updated: 2026-12-03
 
 | Page | Summary | Sources | Status |
 |------|---------|---------|--------|
+| [[address-based-authentication]] | Address-based authentication treats a network location as proof of identity, and it fails whenever the address can be spoofed or the trus… | 1 | current |
 | [[attacker-classification]] | Abraham et al. (1991) sort attackers into three classes by knowledge of the system and equipment they can afford — and that class, not th… | 1 | current |
 | [[birthday-bound]] | For an n-bit hash, finding a pre-image costs about 2ⁿ work but finding *a* collision costs only about 2^(n/2) — the birthday paradox — so… | 4 | current |
 | [[block-cipher-modes]] | A mode of operation wraps a fixed-block cipher so it can encrypt more than one block, and the mode — not the cipher — fixes the security… | 1 | current |
@@ -187,6 +194,7 @@ last_updated: 2026-12-03
 | [[merkle-hellman-knapsack]] | Encrypt a bit string as the sum of a chosen subset of published weights; the subset-sum problem is hard in general but trivial if the wei… | 1 | current |
 | [[ml-for-security-domains]] | L1 maps the same three tasks — regression, classification, clustering — onto five security domains, showing that the tasks transfer while… | 1 | current |
 | [[one-time-pad]] | A one-time pad encrypts each message bit by XORing it with a uniformly random secret key bit, giving perfect secrecy only when the key is… | 2 | current |
+| [[password-based-authentication]] | Password authentication verifies a shared secret, and its security depends less on the hash function than on password entropy, salted sto… | 1 | current |
 | [[risk-perception-and-dread-risk]] | People judge risk by feeling, not by statistics — so the numbers that should govern a security decision are systematically the numbers th… | 1 | current |
 | [[security-approaches-taxonomy]] | The Basics deck maps security onto five sub-fields of computer science and eleven example approaches from a SIGARCH piece, and Exercise S… | 2 | current |
 | [[security-cost-benefit-optimum]] | The optimal security level is the point where the cost of security-enhancing mechanisms and the expected cost of violations cross — and i… | 1 | current |
@@ -216,6 +224,7 @@ last_updated: 2026-12-03
 | [[architecture-smell]] | An architecture smell is a structural weakness at the level of the software architecture itself, and its remedy is architecture refactori… | 1 | current |
 | [[binary-packing]] | A packer compresses or encrypts the program after linking and prepends a stub that reverses the transformation in memory, so the file on… | 1 | current |
 | [[binary-reverse-engineering]] | Binary reverse engineering is the analysis of a program when the artefact available is machine code rather than source, spanning the abst… | 2 | current |
+| [[class-hierarchy-analysis]] | Class Hierarchy Analysis resolves a virtual call `x.m(a)` by taking every implementation of `m` with the right arity in the part of the c… | 1 | current |
 | [[code-obfuscation]] | Obfuscation rewrites a program so it keeps doing exactly the same thing while becoming harder to understand — and since no perfect scheme… | 1 | current |
 | [[control-flow-obfuscation]] | Control-flow obfuscation destroys the shape of the program — which block runs next — while leaving the set of instructions alone, so the… | 1 | current |
 | [[cubic-constraint-solver]] | A cubic-time solver for constraint systems of the form `t ∈ x` and `t ∈ x ⇒ y ⊆ z`: one DAG node per set variable, one bitvector per node… | 1 | current |
@@ -228,6 +237,7 @@ last_updated: 2026-12-03
 | [[legacy-system-renewal]] | The lecture names three procedures for renewing a legacy system — packing it behind a modern shell, migrating it component by component,… | 1 | current |
 | [[legacy-systems]] | A legacy system is an old, poorly documented, often enormous piece of software whose handling and architecture nobody at the company unde… | 1 | current |
 | [[pointer-normalization]] | Pointer normalization rewrites every pointer statement into one of six canonical shapes — `X = alloc`, `X = &Y`, `X = Y`, `X = *Y`, `*X =… | 1 | current |
+| [[rapid-type-analysis]] | Rapid Type Analysis refines CHA by keeping only the classes that the program actually instantiates with `new`, so a call through an `A` r… | 1 | current |
 | [[reengineering-vs-maintenance]] | Maintenance adapts the software to the customer's wishes; reengineering reconstitutes the system so the developer can work on it again —… | 1 | current |
 | [[reengineering]] | Reengineering is the examination and alteration of an existing system in order to reconstitute it in a new form — the full round trip fro… | 2 | current |
 | [[refactoring-and-code-smells]] | Refactoring is the restructuring of a program's inner shape while keeping its outer behaviour exactly the same, and a code smell is the o… | 1 | current |
@@ -272,7 +282,8 @@ last_updated: 2026-12-03
 | [[advanced-it-security-exercise-3]] | Exercise 3 asks students to explain cryptographic hashes versus CRCs, compare pre-image and birthday collision work, and reason about con… | 2 | current |
 | [[advanced-it-security-exercise-4]] | Exercise 4 tests how an attacker's access changes the security question, then makes substitution, Vigenère and transposition ciphers conc… | 2 | current |
 | [[advanced-it-security-exercise-5]] | Eleven questions that pin down the difference between block and stream ciphers, the arithmetic of one-time pads (block counts, key length… | 1 | current |
-| [[advanced-it-security-exercise-6]] | Five questions that make modes of operation concrete — a 4-bit substitution cipher encrypted in ECB and CBC by hand — and then test the r… | 1 | current |
+| [[advanced-it-security-exercise-6]] | Five questions that make modes of operation concrete — a 4-bit substitution cipher encrypted in ECB and CBC by hand — and then test the r… | 2 | current |
+| [[advanced-it-security-exercise-7]] | Five questions that turn public-key cryptography from a slogan into arithmetic: RSA key generation with `p=11, q=17`, a low-exponent atta… | 1 | current |
 | [[advanced-it-security-lecture-0]] | The lecture that fixes the vocabulary: what "secure" means, what a security solution is made of, what risk actually is — and why every on… | 1 | current |
 | [[advanced-it-security-lecture-0b]] | The second half of the Basics material: the security properties that sit *beyond* the CIA triad, the three classes of attacker, the catal… | 1 | current |
 | [[advanced-it-security-lecture-1]] | The deck that opens cryptography proper: what cryptology is and is not, the old and the new paradigm (mutually trusting parties vs commer… | 2 | current |
@@ -281,6 +292,7 @@ last_updated: 2026-12-03
 | [[advanced-it-security-lecture-4]] | The lecture covers WLAN security — the WEP design and its keystream-reuse and birthday failures — then turns to block ciphers: product ci… | 1 | current |
 | [[advanced-it-security-lecture-5]] | The deck's "Random Numbers" section finally arrives — natural sources, PRNGs, CSPRNGs, linear congruential generators and Blum Blum Shub… | 1 | current |
 | [[advanced-it-security-lecture-6]] | The PKI deck moves from "how do we avoid sharing a secret" to the machinery that makes public keys usable: knapsack as the failed attempt… | 2 | current |
+| [[advanced-it-security-lecture-7]] | Authentication is proof of a claimed identity, and this lecture shows why the proof is usually the weakest part of a system: human passwo… | 1 | current |
 | [[bitcoin-and-cryptocurrencies-technologies-lecture-1]] | One 187-slide deck carries the whole course: fiat money and why Bitcoin exists, the UTXO/script/signature machinery, fork resolution and… | 2 | current |
 | [[deep-learning-course-roadmap]] | Fifteen weeks from Python syntax to graph neural networks, where each week's homework is either a pen-and-paper derivation or a coding ta… | 1 | current |
 | [[dependable-distributed-systems-exercise-1]] | Six tasks that turn lecture 1 into something you have to argue: pick the right property, pick the right attribute, separate dependability… | 1 | current |
@@ -290,6 +302,7 @@ last_updated: 2026-12-03
 | [[dependable-distributed-systems-exercise-5]] | Three tasks connect the new consensus and Byzantine-broadcast material: build consensus when nobody fails, prove Bracha's remaining lemma… | 1 | current |
 | [[dependable-distributed-systems-exercise-6]] | Five tasks push the FLP material into practice: consensus with an initial crash, consensus under synchrony, four failure-detector model c… | 1 | current |
 | [[dependable-distributed-systems-exercise-7]] | Four tasks: pick apart one round of the ⋄S consensus algorithm and prove it correct for `S`, for `⋄S`, and wrong when the two conditions… | 1 | current |
+| [[dependable-distributed-systems-exercise-8]] | A reading exercise on what Paxos looks like in production — Chubby, disk corruption, leases, epochs, testing and real outages — followed… | 2 | current |
 | [[dependable-distributed-systems-lecture-1]] | The first lecture does two jobs: it establishes what a distributed system is and what it therefore cannot have, then it builds the vocabu… | 1 | current |
 | [[dependable-distributed-systems-lecture-2]] | One lecture, three movements: what a model is and why you need one that is both faithful and analysable, the taxonomy of failures and cha… | 1 | current |
 | [[dependable-distributed-systems-lecture-3]] | Lecture 2 said physical clocks cannot order events and handed the ordering job to logical clocks; this lecture goes back and makes the ph… | 1 | current |
@@ -297,10 +310,12 @@ last_updated: 2026-12-03
 | [[dependable-distributed-systems-lecture-5]] | The lecture strengthens broadcast against Byzantine senders, surveys ways to impose total order, defines consensus, and shows that atomic… | 1 | current |
 | [[dependable-distributed-systems-lecture-6]] | The lecture proves that deterministic consensus is impossible in an asynchronous crash-prone system (FLP), then shows what failure detect… | 1 | current |
 | [[dependable-distributed-systems-lecture-7]] | Replication turns one crashing server into an unavailable service and `f+1` servers into a tolerant one; state machine replication does i… | 1 | current |
+| [[dependable-distributed-systems-lecture-8]] | Lecture 8 drops the crash-only assumption: it restates consensus validity for Byzantine proposers, gives Bracha's randomized binary agree… | 1 | current |
 | [[introduction-to-deep-learning-exercise-1]] | The first session is not deep learning: it is the Python on-ramp the whole course stands on, plus an opinionated toolchain (`uv`, VS Code… | 5 | current |
 | [[introduction-to-deep-learning-exercise-2]] | The first week in which the course stops being about Python: PyTorch's tensors and autograd on one side, the fact that a network's loss c… | 3 | current |
 | [[introduction-to-deep-learning-exercise-3]] | The session the last one promised: gradient descent in detail, done by hand on paper, and the evaluation metrics — MAE/MSE for regressors… | 3 | current |
 | [[introduction-to-deep-learning-exercise-4]] | Exercise 4 turns the chain rule into a reverse traversal of an explicit computation graph, then asks for a small scalar automatic-differe… | 2 | current |
+| [[introduction-to-deep-learning-exercise-7]] | A pen-and-paper derivation of why deep networks need their activation and initialization variance chosen together, backed by a notebook t… | 5 | current |
 | [[introduction-to-deep-learning-lecture-1]] | The opening lecture: what deep learning is, how the field got here in eighty years, and what is still unsolved — plus the course organisa… | 1 | current |
 | [[introduction-to-deep-learning-lecture-2]] | The classical machine-learning course the deep-learning course assumes you already had: what a task is, what training actually minimises,… | 1 | current |
 | [[introduction-to-deep-learning-lecture-3]] | One lecture builds the whole single-layer stack in order — linear regression, gradient descent, perceptron, logistic regression, computat… | 2 | current |
@@ -313,6 +328,7 @@ last_updated: 2026-12-03
 | [[mining-software-repositories-exercise-5]] | Exercise 5 asks students to implement file-level SZZ, reason about its assumptions on a supplied commit/issue history, and design manual… | 1 | current |
 | [[mining-software-repositories-exercise-6]] | Exercise 6 asks how to handle noise you cannot remove (choose two of the five responses and plan them against a fuzzy GitHub-API search),… | 3 | current |
 | [[mining-software-repositories-exercise-7]] | Exercise 7 makes you build a developer social network out of pull requests — discussants as nodes pointing at reporters — and then read i… | 1 | current |
+| [[mining-software-repositories-exercise-8]] | Build the communication and collaboration graphs of a project, then detect the four community smells on them — with the theory answerable… | 1 | current |
 | [[mining-software-repositories-lecture-0]] | The organizational deck fixes the frame for the whole course: two lecturers, a Monday lecture and a Wednesday exercise slot, two prelimin… | 1 | current |
 | [[mining-software-repositories-lecture-1]] | Chapter 1 argues that software development is decided by anecdote where it could be decided by evidence, defines what a software reposito… | 1 | current |
 | [[mining-software-repositories-lecture-2]] | Chapter 2 is the data-source catalogue: it argues that any tool a developer uses is a potential MSR source, walks each family of sources… | 1 | current |
@@ -329,6 +345,7 @@ last_updated: 2026-12-03
 | [[reverse-and-reengineering-exercise-5]] | Homework 5 asks students to trace x86-64 stack arguments and reconstruct structured control flow from a goto-based intermediate program. | 1 | current |
 | [[reverse-and-reengineering-exercise-6]] | Homework 6 asks students to normalise identifiers and pointers and to run address-taken and Andersen's points-to analyses on small TIP pr… | 1 | current |
 | [[reverse-and-reengineering-exercise-7]] | Homework 7 runs Andersen's and Steensgaard's analyses by hand on three small programs and asks for the efficiency comparison; the sheet i… | 1 | current |
+| [[reverse-and-reengineering-exercise-8]] | Three exercises that make the lecture's machinery concrete: a function-pointer CFA solved to a call target, two lattice bound computation… | 1 | current |
 | [[reverse-and-reengineering-lecture-1]] | Software ages, reengineering is the response, and control-flow graphs, dependence graphs and slicing are the analysis machinery that make… | 1 | current |
 | [[reverse-and-reengineering-lecture-2]] | Lecture 2 gives reverse engineering its definition, its ladder of artefacts, its static and dynamic toolkits, and the x86 instruction set… | 1 | current |
 | [[reverse-and-reengineering-lecture-3]] | From *what a binary is* to *what it leaks*: the executable file format as a first-class analysis target, the symbol tables as the analyst… | 2 | current |
@@ -336,6 +353,7 @@ last_updated: 2026-12-03
 | [[reverse-and-reengineering-lecture-5]] | Decompilation reconstructs a plausible high-level program from machine code by translating instructions to an intermediate representation… | 1 | current |
 | [[reverse-and-reengineering-lecture-6]] | Lecture 6 introduces static program analysis, motivates it as a decided over-approximation of undecidable questions, and defines the TIP… | 1 | current |
 | [[reverse-and-reengineering-lecture-7]] | Lecture 7 takes the pointer setting from lecture 6 and finishes it: pointers are normalised into six statement forms, Andersen's subset c… | 1 | current |
+| [[reverse-and-reengineering-lecture-8]] | Lecture 8 turns the pointer/call-graph machinery of lectures 6–7 into a general dataflow framework: constraints over a CFG, lattices and… | 1 | current |
 | [[search-based-software-engineering-lecture-0]] | The organisational deck: Fraser lectures, Feldmeier runs the exercises, four individually-written Java assignments on Artemis plus a writ… | 1 | current |
 | [[search-based-software-engineering-lecture-1]] | The first content lecture builds the whole frame: optimisation problems and why they are hard, metaheuristics as smart trial and error, S… | 2 | current |
 | [[search-based-software-engineering-lecture-2]] | Three local-search algorithms on one template — hill climbing (always uphill), tabu search (always best non-forbidden), simulated anneali… | 3 | current |
@@ -347,6 +365,7 @@ last_updated: 2026-12-03
 | [[virtual-machines-and-runtime-systems-exercise-3]] | Two halve-less problems: the exception machinery from lecture 2, measured in time complexity (entering a `try`, finding a handler, emulat… | 3 | current |
 | [[virtual-machines-and-runtime-systems-exercise-4]] | Three Prolog predicates over Peano numerals and `cons` lists — `leq`, `allleq`, `sorted` — and then the same three written as clauses in… | 2 | current |
 | [[virtual-machines-and-runtime-systems-exercise-5]] | Three problems that all sit on the same object: write a real Java bytecode program by hand (a sieve in jasmin), explain why `invokespecia… | 2 | current |
+| [[virtual-machines-and-runtime-systems-exercise-6]] | Sheet 6 has two complementary tasks: remove interpreter overhead by implementing computed-goto threading, predecoded direct threading and… | 3 | current |
 | [[virtual-machines-and-runtime-systems-lecture-0]] | The seven-slide organizational deck: lecturer, rooms, the exam dates, the lecture's full contents map, the tutorial language policy (C/C+… | 1 | current |
 | [[virtual-machines-and-runtime-systems-lecture-1]] | Three definitions that the rest of the course leans on: abstraction (loses detail) versus virtualization (preserves state transitions), e… | 1 | current |
 | [[virtual-machines-and-runtime-systems-lecture-2]] | Everything the C runtime system does at run time: process memory layout and the loader, dynamic libraries and `dlopen`, error handling wi… | 3 | current |
@@ -359,14 +378,14 @@ last_updated: 2026-12-03
 - Search-Based Software Engineering (new registration, first ingested 2026-11-07, replacing Energy Informatics 1): organisation deck + L1 introduction + L2 local search + L3/L4 evolutionary algorithms + L5 multi-objective optimisation, each with its lab notebook. Note the file numbering runs one ahead of the teaching units: 6_MultiObjectiveOptimisation is unit 5, as 5_EvolutionaryAlgorithms was unit 4. No assignment sheets are in `raw/`. Registration closed 2026-11-03 and is binding; four Java assignments (Artemis, individual work) and a written-or-oral exam are the assessment.
 - Dropped on 2026-11-28: Machine Learning for Cybersecurity — course page, 3 lecture pages, homework folder and 4 raw sources removed (raw was git-tracked, so recoverable). Its 13 concept pages survive under other courses, which cite them.
 - Dropped on 2026-11-07: Energy Informatics 1 — course page, 6 concept pages, 1 lecture page, 1 tutorial page and the 4 raw PDFs removed (raw was git-tracked, so recoverable).
-- Introduction to Deep Learning: lectures 1-5, exercise sets 1-4 and Test 1 with the professor's own solutions are ingested. Lecture 5 (arrived 2026-11-28) is 'Multilayer Feedforward Networks II': regression and uncertainty output heads, mixture density networks, categorical cross-entropy and softmax, then activation functions and the regularisation/optimiser chapters. The official Test-1 solutions contain one real error: question 3's final computation graph node adds x^2 where the expression needs x^2*z^3, so its printed value 40.0000061 should be 144.000006 at the test point; at z = +/-1 the mistake is invisible.
+- Introduction to Deep Learning: lectures 1-5, exercise sets 1-4 and 7, and Test 1 with the professor's own solutions are ingested. Exercise 7 (arrived 2026-12-04) is activation functions and initialization: ReLU/tanh variance derivations, softmax shift invariance, the sigmoid derivative, and a notebook with the depth table and dead-neuron measurements. The official solution leaves the tanh question unanswered; the notebook was not re-run because PyTorch is not installed. The six blackboard pages are handwritten photographs; they were transcribed on 2026-12-05 and carry the PnP setup and the general Var(w)=1/D_in proof. Lecture 5 (arrived 2026-11-28) is 'Multilayer Feedforward Networks II': regression and uncertainty output heads, mixture density networks, categorical cross-entropy and softmax, then activation functions and the regularisation/optimiser chapters. The official Test-1 solutions contain one real error: question 3's final computation graph node adds x^2 where the expression needs x^2*z^3, so its printed value 40.0000061 should be 144.000006 at the test point; at z = +/-1 the mistake is invisible.
 - Dropped on 2026-10-20: Hardware-Oriented Security — all pages and raw sources removed.
-- Reverse- and Reengineering was dropped on 2026-10-20 and has since been re-registered; lectures 1-7 and homework 1-7 are ingested (lecture 7 'Pointer Analysis' and homework 7 arrived 2026-11-28; homework 6 and 7 are task notes, the sheets say not for submission). Lecture 7 adds pointer normalisation, the cubic worklist/bitvector solver with cycle collapsing, and Steensgaard's unification-based analysis; the deck's own worked example contradicts its caption on one points-to set ({alloc-1,y,z} vs the recomputed {alloc-1,x,y,z}). Lecture 6's agenda items (control-flow analysis, interprocedural points-to, null-pointer analysis, flow-sensitive points-to) are still not developed.
-- Mining Software Repositories (new registration, ingested 2026-10-22): 9 lecture decks and 7 exercise sheets. Every sheet carries an instruction against AI assistance; the student overruled it for the ungraded sheets on 2026-11-12, so E5, E6 and E7 are solved and E1-E4 remain task notes. Exercise 6's two datasets (exercise_06_01.xlsx, exercise_06_02.xlsx) arrived 2026-11-25 and are now coded: two raters, 30 rows, Cohen's kappa = 0.831. Exercise 7's three GitHub-measurement tasks still need a PR export (author and commenter logins per PR) that is not in `raw/`.
+- Reverse- and Reengineering was dropped on 2026-10-20 and has since been re-registered; lectures 1-8 and homework 1-8 are ingested (lecture 7 'Pointer Analysis' and homework 7 arrived 2026-11-28; homework 6, 7 and 8 are task notes, the sheets say not for submission). Lecture 7 adds pointer normalisation, the cubic worklist/bitvector solver with cycle collapsing, and Steensgaard's unification-based analysis; the deck's own worked example contradicts its caption on one points-to set ({alloc-1,y,z} vs the recomputed {alloc-1,x,y,z}). Lecture 8 adds OO call resolution (CHA/RTA/VTA), the lattice and monotone framework, sign analysis and the worklist algorithm; its formula text layer is damaged in places. Lecture 6's agenda items (control-flow analysis, interprocedural points-to, null-pointer analysis, flow-sensitive points-to) are still not developed.
+- Mining Software Repositories (new registration, ingested 2026-10-22): 9 lecture decks and 8 exercise sheets. Every sheet carries an instruction against AI assistance; the student overruled it for the ungraded sheets on 2026-11-12, so E5-E7 are solved, E8 has its theory answered and its graph tasks blocked, and E1-E4 remain task notes. Exercise 6's two datasets (exercise_06_01.xlsx, exercise_06_02.xlsx) arrived 2026-11-25 and are now coded: two raters, 30 rows, Cohen's kappa = 0.831. Exercise 7's three GitHub-measurement tasks still need a PR export (author and commenter logins per PR) that is not in `raw/`. Exercise 8 (arrived 2026-12-04) needs an issue export, a commit export and the Tamburri paper for its graph construction and detection run; its theory is answered.
 - Dropped on 2026-10-21: Scaling Database Systems — all pages and raw sources removed.
-- Advanced IT Security: lectures 0, 0b, 1-6 and exercise sheets 0-6 are ingested, with official solutions for sheets 1-5 (sheet 6 has none in `raw/`). Lecture 5 (slides 127-146) is the randomness block - natural sources, PRNG/CSPRNG, the LCG, Blum Blum Shub, then keys and key management - and it is image-heavy: 13 of its 18 slides carry no text layer. Lecture 6 is public-key cryptography and PKI (Merkle-Hellman knapsack, elliptic curves, digital and electronic signatures, non-repudiation, certificates, CAs, X.509, the PKI life cycle, revocation and OCSP), delivered as two non-overlapping PDFs (1119 = slides 2-30, 1124 = 32-78); slides 1, 16, 18-29 and 31 are in neither. Remaining gaps: no slide material on key establishment or the later agenda topics.
-- Virtual Machines and Runtime Systems: lectures 0-4, the `s02` example programs, and exercise sheets 1-5 are ingested. Lecture 4 (s04, 109 slides) delivers all three agenda parts - VM taxonomy, the JVM (class file, bytecode, frames, method calls), interpretation, and garbage collection (reference counting, mark and sweep, two-space copying, conservative, concurrent, generational), ending on the GC cost model - but never gives JIT a chapter, never gives the verification algorithm, and leaves class loading, exceptions, threads and modern collectors out. Sheet 5's MiniVM cannot be executed here: no JDK or cmake is installed, so its traces are hand-executed against the shipped C++ source. `s00.pdf` was re-downloaded on 2026-11-21 and names two dates for the first exam (11.02.2027 and 18.02.2027); what distinguishes them is not stated.
-- Dependable Distributed Systems: lectures 1-7 and exercises 1-7 ingested; official exercise-3 solutions cross-checked (their 3.3(a) arithmetic is wrong: the mean is 04:00, not 05:00). Lecture 7 (arrived 2026-11-28) is 'State machine replication and Paxos' - active replication, replica determinism, atomic broadcast, then Paxos with PREPARE/ACCEPT and VIEW-CHANGE and a table over five variants; three slides (throughput/latency) are figures with no numbers. The semester plan is still labelled preliminary, so later planned topics have no slides in `raw/`.
+- Advanced IT Security: lectures 0, 0b, 1-7 and exercise sheets 0-7 are ingested, with official solutions for sheets 1-6. Sheet 6's official PDF arrived 2026-12-04 and confirms every answer; its header mislabels it Sheet 7. Lecture 7 (Authentication) covers identification vs authentication, the four factor classes, address-based trust, password hashing and salt, shadow passwords, web activation and the 2003 Passport .NET reset flaw. Sheet 7 is RSA and public-key cryptography and has no official solution yet. Lecture 5 (slides 127-146) is the randomness block - natural sources, PRNG/CSPRNG, the LCG, Blum Blum Shub, then keys and key management - and it is image-heavy: 13 of its 18 slides carry no text layer. Lecture 6 is public-key cryptography and PKI (Merkle-Hellman knapsack, elliptic curves, digital and electronic signatures, non-repudiation, certificates, CAs, X.509, the PKI life cycle, revocation and OCSP), delivered as two non-overlapping PDFs (1119 = slides 2-30, 1124 = 32-78); slides 1, 16, 18-29 and 31 are in neither. Remaining gaps: no slide material on key establishment or the later agenda topics.
+- Virtual Machines and Runtime Systems: lectures 0-4, the `s02` example programs, and exercise sheets 1-6 are ingested. Sheet 6 (arrived 2026-12-04) is implemented and run on this Linux host: threaded, direct-threaded and two-superinstruction interpreters, with identical FDE/threaded/direct traces and medians 0.339/0.312/0.164/0.126 s. Its JVM type-inference half is hand-derived because no JDK is installed. Lecture 4 (s04, 109 slides) delivers all three agenda parts - VM taxonomy, the JVM (class file, bytecode, frames, method calls), interpretation, and garbage collection (reference counting, mark and sweep, two-space copying, conservative, concurrent, generational), ending on the GC cost model - but never gives JIT a chapter, never gives the verification algorithm, and leaves class loading, exceptions, threads and modern collectors out. Sheet 5's MiniVM cannot be executed here: no JDK or cmake is installed, so its traces are hand-executed against the shipped C++ source. `s00.pdf` was re-downloaded on 2026-11-21 and names two dates for the first exam (11.02.2027 and 18.02.2027); what distinguishes them is not stated.
+- Dependable Distributed Systems: lectures 1-8 and exercises 1-8 ingested; official exercise-3 solutions cross-checked (their 3.3(a) arithmetic is wrong: the mean is 04:00, not 05:00). Lecture 7 (arrived 2026-11-28) is 'State machine replication and Paxos' - active replication, replica determinism, atomic broadcast, then Paxos with PREPARE/ACCEPT and VIEW-CHANGE and a table over five variants; three slides (throughput/latency) are figures with no numbers. Lecture 8 (arrived 2026-12-04) is Byzantine Paxos: Byzantine validity variants, Bracha randomized binary agreement, PBFT normal case, checkpoints and view change. Exercise 8 reads Paxos Made Live (the paper is not in `raw/`; the public Google Research copy was used) and adds the Paxos/PBFT fault bounds and Byzantine dissemination quorums. The semester plan is still labelled preliminary, so later planned topics have no slides in `raw/`.
 - The first five Mining Software Repositories exercise sheets carry an instruction from their owner against AI assistance; the student overruled it for this course on 2026-11-12 (ungraded), so exercise 5 is solved and 1-4 remain task notes.
 - Seminar on Hardware Security Solutions for the Internet of Things (ingested 2026-11-02): no lecture slides exist, only the kick-off deck and Overleaf guide. The deck forbids ChatGPT or any other automatic text generation, twice, and grades significant plagiarism 5,0. Whether the complete draft in `raw/.../paper/` is reused is undecided; the active repo is `projects/Seminar/` (skeleton only).
 - Exam formats/dates marked TBD were not in the source material and are not guessed.

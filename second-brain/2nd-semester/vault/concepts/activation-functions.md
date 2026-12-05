@@ -2,9 +2,9 @@
 title: "Activation Functions"
 tags: [concept, introduction-to-deep-learning, semester-2, neural-networks]
 course: "Introduction to Deep Learning"
-source_count: 1
+source_count: 2
 status: current
-last_updated: 2026-11-07
+last_updated: 2026-12-05
 prerequisites: ["[[perceptron]]", "[[derivatives-cheat-sheet]]"]
 ---
 
@@ -113,6 +113,10 @@ is the motivation for binary cross-entropy over squared error (see [[binary-cros
   at least a factor of 4 per sigmoid layer; deep stacks of sigmoids are the classic failure case.
 - **Mixing output ranges.** Sigmoid outputs (0, 1) with labels {0, 1}; the perceptron used {−1, 1}.
   Applying a {0, 1} loss to {−1, 1} labels silently trains the wrong thing.
+- **Ignoring the sign problem, which saturation does not cover.** A sigmoid emits only positive
+  values, so every gradient arriving at a unit has the same sign and a 2-D update can only move
+  into one quadrant — the zig-zag the Exercise 7 board draws next to the direct path. Zero-centring
+  the activation (tanh) removes this; unbounded above (ReLU) removes saturation instead.
 - **Assuming ReLU/GELU behave like sigmoids.** They are not bounded, not probabilistic, and not
   zero-centred; the lecture names them but does not analyse them here.
 
@@ -138,4 +142,7 @@ is the motivation for binary cross-entropy over squared error (see [[binary-cros
   practically important part) are deferred entirely.
 - **The calibration requirement is stated as a slogan** ("not every certainty score is a
   probability") with no method attached — whether it is examinable in this course is unclear.
-- **No guidance on choosing an activation for a given layer** appears in the lecture material.
+- **Choosing an activation for a layer** is not argued in the lecture, but the Exercise 7 board
+  gives the course's rule of thumb: ReLU with a small learning rate as the default, `tanh` over
+  sigmoid and used in RNNs, Leaky ReLU — `max(0.01x, x)`, or a learned `α` — when dead units are
+  the problem, and trial and error beyond that. See [[introduction-to-deep-learning-exercise-7]].

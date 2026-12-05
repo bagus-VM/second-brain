@@ -6,9 +6,9 @@ semester: "WS 2026/27"
 exam_date: "Wed 10 Feb 2027 14:00–16:00 (student-confirmed 2026-12-02) and Mon 22 Mar 2027 10:00–12:00 (preliminary)"
 credits: "not stated in the ingested material"
 language: "English"
-source_count: 18
+source_count: 19
 status: active
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 prerequisites: ["machine learning and data-science foundations (data cleaning, feature engineering, statistics, ML)", "software engineering incl. processes and quality assurance", "good programming knowledge (Python, pandas, matplotlib, scikit-learn)", "knowledge about working with and setting up databases"]
 ---
 
@@ -113,6 +113,9 @@ Overview pages:
 - [[mining-software-repositories-exercise-7]] — Exercise 7 (due 02.12.2026): developer social
   networks with NetworkX, the three centralities and the clustering coefficient; the PR export it
   needs is not in `raw/`
+- [[mining-software-repositories-exercise-8]] — Exercise 8 (due 09.12.2026): community-smell
+  detection on communication and collaboration graphs; theory answered, graph construction blocked
+  on the same missing GitHub data
 
 | # | Topic | Source | Status |
 |---|-------|--------|--------|
@@ -132,6 +135,7 @@ Overview pages:
 | E5 | Exercise 5 — file-level SZZ, assumptions, manual validation and risk | `exercise_05.pdf` | solved → [[mining-software-repositories-exercise-5]] |
 | E6 | Exercise 6 — the five responses to noise, inductive vs deductive coding, four inter-rater agreement measures, two labelling datasets | `exercise_06.pdf` + `exercise_06_01.xlsx` + `exercise_06_02.xlsx` | solved → [[mining-software-repositories-exercise-6]] + `study/homework/.../exercise-06.md`; 20 GitHub issues coded, 30 Ignite issues coded as rater B, κ = 0.831 |
 | E7 | Exercise 7 — developer social networks: build the PR graph, degree/closeness/betweenness, clustering coefficient | `exercise_07.pdf` | ingested → [[mining-software-repositories-exercise-7]] + `study/homework/.../exercise-07.md`; theory and a worked example solved, the PR export for the student's own network is not in `raw/` |
+| E8 | Exercise 8 — DSNs for community smells: communication and collaboration graphs, Black Clouds/Bottlenecks equivalence, Organizational Silos and Lone Wolves | `exercise_08.pdf` | ingested → [[mining-software-repositories-exercise-8]] + `study/homework/.../exercise-08.md`; theory answered, graph construction and detection blocked on missing issue/commit exports and the Tamburri paper |
 
 ## Concept Pages
 

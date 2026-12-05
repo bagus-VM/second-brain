@@ -2,15 +2,24 @@
 title: "Advanced IT Security — Exercise 6 Solution"
 tags: [homework, advanced-it-security, semester-2, exercise, cryptography]
 course: "Advanced IT Security"
-source_count: 1
+source_count: 2
 status: current
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 prerequisites: ["[[block-cipher-modes]]", "[[random-number-generator]]"]
 ---
 
 # Exercise Sheet 6 — Worked Solution
 
-Discussion 03.12.2026, supervisor Emiliia Gelóczi. No official solution PDF exists in `raw/`; everything below is derived here and the arithmetic is checked by `ecb_cbc_modes.py` in this folder (ECB/CBC) and by hand (LCG).
+Discussion 03.12.2026, supervisor Emiliia Gelóczi. The official solution PDF
+(`Exercise_6_with_solutions.pdf`) arrived on 2026-12-04 and is cross-checked below: every
+printed answer agrees with the independent computation. Its header is a template error — it says
+"Exercise Sheet 7, 10. December 2026", while the content is exactly sheet 6 (block modes, the
+`1,1,4,1` instance, randomness, the `(5x+3) mod 16` LCG and key management). The PDF also adds
+three classroom items that the task sheet does not print: Q3 (the `2,2,5,2`, `IV = 3` instance),
+Q6 (`(3x+5) mod 16`) and Q7 (`(3x+5) mod 17`). Their answers are recomputed here as well.
+
+The arithmetic is checked by `ecb_cbc_modes.py` (ECB/CBC) and by
+`advanced-it-security-exercise-07.py` (both classroom ECB/CBC instances and all three LCGs).
 
 The companion pages are [[advanced-it-security-exercise-6]] (the answer summary), [[block-cipher-modes]] and [[advanced-it-security-lecture-5]].
 
@@ -249,3 +258,34 @@ The catch, and the reason lecture 6 exists: plain Diffie–Hellman is unauthenti
 | `X1…X8` | 13, 4, 7, 6, 1, 8, 11, 10 | recomputed by hand and by script |
 | LCG period | 16 (maximal, all residues once) | full cycle listed |
 | `X4` from `X3 = 7` | 6 | `38 mod 16` |
+
+---
+
+## Official Solution Cross-Check (arrived 2026-12-04)
+
+`Exercise_6_with_solutions.pdf` is the official answer set for this sheet, despite its header
+reading "Exercise Sheet 7 / 10. December 2026". The header is a template error: every question in
+the file belongs to sheet 6. The comparison below was recomputed independently, not transcribed.
+
+| Item | Official answer | Recomputed | Verdict |
+|---|---|---|---|
+| Q1 ECB/CBC, IV, parallelism | ECB independent; CBC chains; IV not secret; ECB/CTR parallel, CBC encryption serial | same | agree |
+| Q2 ECB on `1,1,4,1` | `11, 11, 12, 11` | `11, 11, 12, 11` | agree |
+| Q2 CBC on `1,1,4,1`, `IV=0` | `11, 2, 14, 1` | `11, 2, 14, 1` | agree |
+| Q2 CBC decryption | `1, 1, 4, 1` | `1, 1, 4, 1` | agree |
+| Q3 classroom ECB/CBC on `2,2,5,2`, `IV=3` | ECB `0, 0, 3, 0`; CBC `11, 15, 2, 6` | identical | agree |
+| Q4 physical/PRNG/CSPRNG, next-bit test, examples | as printed | same | agree |
+| Q5 `X1…X8` for `(5x+3) mod 16` | `13, 4, 7, 6, 1, 8, 11, 10` | identical | agree |
+| Q5 prediction from `X3=7` | `X4 = 6` | `6` | agree |
+| Q5 period | `16` | `16` | agree |
+| Q6 classroom `(3x+5) mod 16` | `11, 6, 7, 10, 3, 14, 15, 2` | identical | agree |
+| Q7 classroom `(3x+5) mod 17` | `11, 4, 0, 5, 3, 14, 13, 10` | identical | agree |
+| Q8 key management | algorithm alone insufficient; four design questions; in-person/trusted courier | same | agree |
+
+Two facts worth recording rather than correcting:
+
+- The classroom `(3x+5) mod 16` generator has period **8**, not 16: its sequence returns to
+  `X0 = 2` at `X8`. The sheet does not ask for the period, so the official answer is not wrong,
+  but it is a useful contrast to the maximal-period `(5x+3) mod 16` generator.
+- The official Q1(b) says a CBC IV "normally needs to be unpredictable and unique"; the lecture
+  states the requirement as random/unpredictable per message. Both agree that it is not secret.

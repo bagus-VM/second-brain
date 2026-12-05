@@ -2,9 +2,9 @@
 title: "Advanced IT Security — Exercise 6: Block Cipher Modes, ECB/CBC and Randomness"
 tags: [topic, advanced-it-security, semester-2, exercise, cryptography]
 course: "Advanced IT Security"
-source_count: 1
+source_count: 2
 status: current
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 prerequisites: ["[[block-cipher-modes]]", "[[random-number-generator]]", "[[advanced-it-security-lecture-5]]"]
 ---
 
@@ -15,7 +15,7 @@ Five questions that make modes of operation concrete — a 4-bit substitution ci
 ## Core Map
 
 ```
-Exercise Sheet 6 (discussion 03.12.2026) — no official solutions in raw/
+Exercise Sheet 6 (discussion 03.12.2026) — official solutions arrived 2026-12-04
 ├── Q1 modes: ECB vs CBC, the IV, dependency/parallelism table
 ├── Q2 4-bit block cipher, P = 1,1,4,1, IV = 0
 │   ├── ECB  → 11, 11, 12, 11   (repetition visible)
@@ -161,7 +161,12 @@ Computations: `5·2+3 = 13`; `5·13+3 = 68 = 4 mod 16`; `5·4+3 = 23 = 7`; `5·7
 
 ## Open Questions
 
-- **No official solution exists in `raw/`.** The answers above are derived; the discussion on 03.12.2026 may correct the expected phrasing, especially for Q1c, whose mode-comparison slides are image-only in the lecture deck.
+- **The official PDF arrived on 2026-12-04 and confirms every answer.** `Exercise_6_with_solutions.pdf`
+  carries a template header ("Sheet 7, 10. December") but its content is exactly sheet 6. It adds
+  three classroom items the task sheet does not print: the `2,2,5,2`/`IV=3` instance (ECB
+  `0,0,3,0`, CBC `11,15,2,6`), `(3x+5) mod 16`, and `(3x+5) mod 17`. All are recomputed in the
+  solution note. One extra observation: `(3x+5) mod 16` has period **8**, unlike the maximal-period
+  `(5x+3) mod 16` generator.
 - **Q1c's table is textbook, not course-verified.** Slides 103–116 of the lecture deck (mode comparisons, OFB/CTR advantages) carry no text layer, so the course's own wording for OFB's parallelism is not in the ingested material.
 - **Q5b asks for four questions; the lecture lists six.** Which four the marker expects is not stated in the ingested material.
 - **The sheet gives no IV-generation rule** beyond "use IV = 0", so whether the course requires a random IV or accepts a counter is not stated.
